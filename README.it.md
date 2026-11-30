@@ -12,9 +12,11 @@ Questo repository pubblico contiene guide, esempi inventati e un loader d'integr
 
 ## Versione attuale
 
-**Toolavio 10.2.4 · Build 1 e TAE 0.1.1 · Build 2** sono disponibili su Toolavio.com. **Pubblicazione: 30 novembre 2026, ore 16:30 UTC.** [Leggi le note ufficiali](https://toolavio.com/it/updates.html).
+**Toolavio 10.3.0 · Build 1 e TAE 0.2.0 · Build 1** sono disponibili su Toolavio.com. **Pubblicazione: 30 novembre 2026, ore 21:15 UTC.** [Leggi le note ufficiali](https://toolavio.com/it/updates.html).
 
-L'aggiornamento spiega strumenti selezionati con input completi e risultati attesi: **203 esempi controllati con i rispettivi motori**, oltre a **354 equazioni ricavate dalle conversioni di unità configurate**. Sono verifiche diverse: non certificano ogni operazione e non costituiscono una calibrazione indipendente delle conversioni.
+L’aggiornamento semplifica l’installazione TAE: l’operatore dedicato autorizza esplicitamente l’esatta origine HTTPS e attiva il sito, senza record DNS. Puoi provare i cinque strumenti PDF online senza configurare un dominio. L’operatore può preparare una bozza email con il codice ed eliminare definitivamente un sito dopo conferma. Nessuna email viene inviata automaticamente.
+
+La piattaforma conserva anche spiegazioni di strumenti selezionati con input completi e risultati attesi: **203 esempi controllati con i rispettivi motori**, oltre a **354 equazioni ricavate dalle conversioni di unità configurate**. Sono verifiche diverse: non certificano ogni operazione e non costituiscono una calibrazione indipendente delle conversioni.
 
 I collegamenti del footer sono raggruppati per la navigazione, compresi TAE e la sua amministrazione protetta separata. TAE conserva cinque operazioni locali sulle pagine PDF; l'autorizzazione delle installazioni richiede una connessione. Salva i risultati importanti prima di ricaricare una pagina già aperta dopo un aggiornamento.
 
@@ -53,7 +55,7 @@ La demo non concede l'accesso a pagamento. Le firme visibili non sono firme digi
 
 ## Toolavio Action Engine — strumenti nel tuo sito
 
-Il servizio [Toolavio Action Engine](https://toolavio.com/tae/?lang=it) permette di **unire, estrarre, eliminare, ruotare e riordinare pagine PDF**. Un sito autorizzato può incorporare gli strumenti mediante il codice fornito dall'operatore Toolavio dedicato. Ogni installazione richiede la verifica e l'abilitazione dell'esatta origine HTTPS.
+Il servizio [Toolavio Action Engine](https://toolavio.com/tae/?lang=it) permette di **unire, estrarre, eliminare, ruotare e riordinare pagine PDF**. Un sito autorizzato può incorporare gli strumenti mediante il codice fornito dall'operatore Toolavio dedicato. Ogni installazione richiede l’autorizzazione esplicita dell’esatta origine HTTPS da parte dell’operatore e l’attivazione; il percorso non richiede modifiche DNS.
 
 **[Leggi la guida d'integrazione](tae/README.it.md)** · [Guarda l'esempio con segnaposto](tae/example.html)
 

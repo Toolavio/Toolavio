@@ -4,11 +4,11 @@
 
 Fünf PDF-Werkzeuge in eine autorisierte Website einbetten. [Den gehosteten TAE-Arbeitsbereich öffnen](https://toolavio.com/tae/?lang=de) oder den [Toolavio-Hauptkatalog nutzen](https://toolavio.com/de/).
 
-Der gehostete Dienst ist verfügbar. Für die Einbettung wird weiterhin eine konfigurierte, geprüfte und aktive Installation für den genauen Ursprung der Website benötigt. Diese Anleitung richtet sich an Website-Betreiber, die den Integrationscode erhalten. Sie enthält weder PDF-Module noch Verwaltungsanwendung oder selbst hostbare Distribution. Tatsächliche Produktreleases stehen in den [Toolavio Updates](https://toolavio.com/de/updates.html); diese Dokumentation ist kein Software-Release.
+Der gehostete Dienst ist verfügbar. Für die Einbettung wird weiterhin eine konfigurierte, vom Operator freigegebene und aktive Installation für den genauen Ursprung der Website benötigt. Diese Anleitung richtet sich an Website-Betreiber, die den Integrationscode erhalten. Sie enthält weder PDF-Module noch Verwaltungsanwendung oder selbst hostbare Distribution. Tatsächliche Produktreleases stehen in den [Toolavio Updates](https://toolavio.com/de/updates.html); diese Dokumentation ist kein Software-Release.
 
 ## Modulversion und Anmeldung
 
-Diese Anleitung bezieht sich auf **TAE 0.1.1 · Build 2** mit **Toolavio 10.2.4 · Build 1**. Der oben verlinkte offizielle Updateverlauf dokumentiert die veröffentlichten Änderungen.
+Diese Anleitung bezieht sich auf **TAE 0.2.0 · Build 1** mit **Toolavio 10.3.0 · Build 1**. Der oben verlinkte offizielle Updateverlauf dokumentiert die veröffentlichten Änderungen.
 
 Der Fußbereich der Plattform verlinkt TAE und TAE Admin. TAE Admin hat eine getrennte geschützte Anmeldung für den zuständigen Betreiber; ein Toolavio-Pro-Konto gewährt keinen TAE-Verwaltungszugang. Website-Betreiber, die den generierten Einbettungscode erhalten, benötigen diesen Administratorzugang nicht. Die TAE-Oberfläche unterstützt Englisch, Italienisch und Deutsch und zeigt ihre Modulversion getrennt von der Plattformversion an.
 
@@ -26,9 +26,15 @@ Die Operationen bearbeiten PDF-Seiten, ohne sie in Seitenbilder umzuwandeln. Kom
 
 ## Vor der Einbettung
 
-Bitte den zuständigen Toolavio-Operator, die Werkzeuge freizugeben und die Installation für den genauen HTTPS-Ursprung zu prüfen und zu aktivieren. Ein anderes Protokoll, ein anderer Hostname oder Port ist ein anderer Ursprung. Eine zusätzliche `www`-Variante ist nicht automatisch freigegeben.
+Bitte den zuständigen Toolavio-Operator, die Werkzeuge und den genauen HTTPS-Ursprung ausdrücklich freizugeben und die Installation zu aktivieren. Der neue Ablauf verlangt weder DNS-Änderungen noch einen automatischen Besitznachweis. Der Operator verantwortet die Freigabe; eine hinzugefügte Adresse wird nicht automatisch zugelassen. Ein anderes Protokoll, ein anderer Hostname oder Port ist ein anderer Ursprung. Eine zusätzliche `www`-Variante ist nicht automatisch freigegeben.
 
 Nach der Aktivierung stellt der Operator den generierten Code bereit. Website-Betreiber benötigen zum Einbetten kein Administratorpasswort. Für Installationszugang wende dich an den Anbieter deines Codes oder an [contact@toolavio.com](mailto:contact@toolavio.com).
+
+Vorhandene, noch gültige Freigaben bleiben bis zum gespeicherten Ablaufdatum nutzbar. Abgelaufene oder ausstehende Adressen erhalten keinen automatischen Zugriff. Neue Operatorfreigaben haben kein getrenntes Ablaufdatum der Domainprüfung; der Operator kann jedoch ein optionales Ablaufdatum der Installation setzen.
+
+Über den oben verlinkten gehosteten TAE-Arbeitsbereich kannst du zunächst **Ohne Domain testen**. Die bestehenden fünf PDF-Werkzeuge laufen auf Toolavio. Dabei wird keine Installation angelegt und keine Einbettung auf einer anderen Website freigegeben.
+
+Mit **E-Mail vorbereiten** kann der Operator Anleitung und vollständigen öffentlichen Code bereitstellen. Er prüft und versendet den Entwurf manuell in seiner eigenen E-Mail-App; lange Nachrichten können kopiert werden. Toolavio versendet die Nachricht nicht automatisch und verlangt darin keine Administratorzugangsdaten.
 
 ## Generierten Code einfügen
 
@@ -74,7 +80,7 @@ Grenzen: **10 Dateien, zusammen 64 MiB und 300 Seiten**. Beschädigte Dateien so
 3. Prüfe Verbindung sowie Skript- und Frame-Richtlinien und wiederhole die Initialisierung.
 4. Lies bei einer abgelehnten PDF den Grund und teste eine kleine fiktive PDF, bevor du einen Fehler meldest.
 
-Sperrungen und Werkzeugänderungen greifen bei nachfolgenden Zugriffsprüfungen. Sie löschen keine bereits heruntergeladenen Dateien. Domainfreigaben sind kein DRM und die öffentliche Kennung ist kein Geheimnis.
+Sperrungen und Werkzeugänderungen greifen bei nachfolgenden Zugriffsprüfungen. Mit **Website löschen** kann der Operator die benannte Installation samt Adressen bestätigen und dauerhaft entfernen. Konfiguration und zugelassene Origins werden gelöscht; Kunde und Aktivitätsprotokoll bleiben erhalten. Der alte Code wird bei nachfolgenden Prüfungen abgewiesen. Abbrechen ändert nichts. Diese Verwaltungsaktionen löschen keine bereits heruntergeladenen Dateien. Domainfreigaben sind kein DRM und die öffentliche Kennung ist kein Geheimnis.
 
 Der Loader prüft Nachrichtenursprung, Frame-Fenster und Instanzkanal bei Bereitschafts- und Größenmeldungen. Dieses Protokoll legt keine PDF-Inhalte offen. Entfernt eine Anwendung einen Embed dynamisch, sende vorher `tae:destroy` an den Container, damit die Loader-Listener entfernt werden.
 

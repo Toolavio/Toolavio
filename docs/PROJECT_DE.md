@@ -117,7 +117,7 @@ Das Ziel ist Vielfalt ohne Verwirrung: Viele Möglichkeiten stehen bereit, sicht
 | --- | --- | --- |
 | **Toolavio.com** | Die Plattform für die Nutzung im Browser. | Auf der offiziellen Website verfügbar. |
 | **Toolavio Core** | Projekt zur Trennung bestehender Verarbeitungsmodule in wiederverwendbare Komponenten. | Eigenständige Extraktion und Distribution müssen noch fertiggestellt und geprüft werden. |
-| **Toolavio Action Engine (TAE)** | Gehostete PDF-Werkzeuge für autorisierte Website-Integrationen. | Fünf PDF-Seitenoperationen unter `/tae/`; jede einbettende Website benötigt Prüfung und Aktivierung. |
+| **Toolavio Action Engine (TAE)** | Gehostete PDF-Werkzeuge für autorisierte Website-Integrationen. | Fünf PDF-Seitenoperationen unter `/tae/`; jede einbettende Website benötigt die ausdrückliche Freigabe durch den Operator und die Aktivierung. |
 | **Toolavio Action** | Kundenorientierter Name der TAE-Integration. | Derselbe gehostete Umfang mit fünf Werkzeugen, keine separat herunterladbare Anwendung. |
 
 ### Toolavio Core
@@ -130,9 +130,11 @@ Diese Vorstellung verteilt weder einen extrahierten Core noch eine installierbar
 
 ### Toolavio Action Engine
 
-Der gehostete Dienst unter **`https://toolavio.com/tae/`** kann PDF-Seiten zusammenführen, extrahieren, entfernen, drehen und neu ordnen. Autorisierte Websites verwenden einen kurzen Code, den der zuständige Operator nach Prüfung und Aktivierung des genauen Ursprungs bereitstellt.
+Der gehostete Dienst unter **`https://toolavio.com/tae/`** kann PDF-Seiten zusammenführen, extrahieren, entfernen, drehen und neu ordnen. Autorisierte Websites verwenden einen kurzen Code, den der zuständige Operator nach ausdrücklicher Freigabe des genauen HTTPS-Ursprungs und Aktivierung der Installation bereitstellt. Diese Verwaltungsfreigabe weist keinen Domainbesitz nach und erlaubt keine anderen Ursprünge.
 
 PDF-Inhalte und Ergebnisse werden lokal verarbeitet. Ressourcen und Installationsfreigaben benötigen Serveranfragen; TAE ist kein Offline-Paket. Websites werden zentral verwaltet, ohne die Werkzeuge für jeden Kunden neu zu bauen. Hier werden keine neuen Preise, Abonnements oder universelle CMS-Kompatibilität zugesagt.
+
+Die fünf gehosteten Werkzeuge können ohne eigene Domain ausprobiert werden. Dadurch entsteht weder eine Installation noch eine Einbettungsfreigabe. Der Operator kann einen E-Mail-Entwurf mit dem Code vorbereiten oder eine Website nach Bestätigung endgültig löschen; Kunde und Aktivitätsverlauf bleiben erhalten. Die Nachricht wird manuell geprüft und versendet, nicht automatisch durch Toolavio.
 
 Lies die [öffentliche Integrationsanleitung](../tae/README.de.md). Dieses Repository verteilt weder Verarbeitungsmodule noch Verwaltungsanwendung.
 

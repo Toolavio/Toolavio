@@ -4,11 +4,11 @@
 
 Incorpora cinque strumenti PDF in un sito autorizzato. [Apri l'area TAE online](https://toolavio.com/tae/?lang=it), oppure usa il [catalogo principale Toolavio](https://toolavio.com/it/).
 
-Il servizio online è disponibile. L'incorporamento richiede comunque un'installazione configurata, verificata e attiva per l'esatta origine del sito. La guida è rivolta al gestore del sito che riceve il codice. Non fornisce motori PDF, applicazione amministrativa o pacchetto self-hosted. Le release effettive sono negli [Aggiornamenti Toolavio](https://toolavio.com/it/updates.html); questa documentazione non è una release software.
+Il servizio online è disponibile. L'incorporamento richiede comunque un'installazione configurata, autorizzata dall’operatore e attiva per l'esatta origine del sito. La guida è rivolta al gestore del sito che riceve il codice. Non fornisce motori PDF, applicazione amministrativa o pacchetto self-hosted. Le release effettive sono negli [Aggiornamenti Toolavio](https://toolavio.com/it/updates.html); questa documentazione non è una release software.
 
 ## Versione del modulo e accesso
 
-Questa guida riguarda **TAE 0.1.1 · Build 2** con **Toolavio 10.2.4 · Build 1**. Il collegamento agli Aggiornamenti ufficiali riportato sopra documenta le modifiche pubblicate.
+Questa guida riguarda **TAE 0.2.0 · Build 1** con **Toolavio 10.3.0 · Build 1**. Il collegamento agli Aggiornamenti ufficiali riportato sopra documenta le modifiche pubblicate.
 
 Il footer della piattaforma collega TAE e TAE Admin. TAE Admin richiede un accesso protetto separato per l'operatore dedicato; un account Toolavio Pro non concede l'amministrazione TAE. Il gestore del sito che riceve il codice generato non ha bisogno di quell'accesso amministrativo. L'interfaccia TAE supporta inglese, italiano e tedesco e mostra la versione del modulo separatamente da quella della piattaforma.
 
@@ -26,9 +26,15 @@ Le operazioni manipolano le pagine PDF senza convertirle in immagini. Compressio
 
 ## Prima dell'integrazione
 
-Chiedi all'operatore Toolavio dedicato di abilitare gli strumenti e verificare e attivare l'installazione per l'esatta origine HTTPS. Protocollo, nome host o porta differenti identificano un'origine diversa. La variante con `www` non è inclusa automaticamente.
+Chiedi all’operatore Toolavio dedicato di abilitare gli strumenti e autorizzare e attivare esplicitamente l’installazione per l’esatta origine HTTPS. Il nuovo flusso non richiede modifiche DNS o una prova automatica di proprietà. L’operatore è responsabile della concessione: aggiungere un indirizzo non lo approva automaticamente. Protocollo, nome host o porta differenti identificano un'origine diversa. La variante con `www` non è inclusa automaticamente.
 
 Dopo l'attivazione l'operatore fornisce il codice generato. Il gestore del sito non deve ricevere una password amministrativa per incorporare gli strumenti. Per l'accesso all'installazione contatta chi ha fornito il codice oppure [contact@toolavio.com](mailto:contact@toolavio.com).
+
+Le autorizzazioni precedenti non ancora scadute restano valide fino alla data registrata. Gli indirizzi scaduti o in attesa non ricevono accesso automatico. Le nuove autorizzazioni dell’operatore non hanno una scadenza separata di verifica del dominio, ma l’operatore può impostare una scadenza facoltativa dell’installazione.
+
+Puoi usare **Prova senza dominio** aprendo l’area TAE online collegata sopra. Offre i cinque strumenti PDF già disponibili su Toolavio, senza creare un’installazione o autorizzare l’incorporamento su un altro sito.
+
+L’operatore può usare **Prepara email** per consegnare istruzioni e snippet pubblico completo. È una bozza controllata e inviata manualmente dalla sua app email; per messaggi lunghi è disponibile la copia. Toolavio non invia automaticamente il messaggio e non chiede di inserirvi credenziali amministrative.
 
 ## Inserisci il codice generato
 
@@ -74,7 +80,7 @@ Limiti: **10 file, 64 MiB complessivi e 300 pagine**. File corrotti e documenti 
 3. Verifica connessione e politica per script e iframe, poi riprova l'inizializzazione.
 4. Se un PDF viene rifiutato, leggi il motivo e prova un piccolo PDF inventato prima di inviare una segnalazione.
 
-Sospensioni e modifiche degli strumenti hanno effetto ai successivi controlli di accesso. Non cancellano file già scaricati. L'autorizzazione del dominio non è DRM e l'identificativo pubblico non è un segreto.
+Sospensioni e modifiche degli strumenti hanno effetto ai successivi controlli di accesso. L’operatore può anche usare **Elimina sito**, confermando installazione e indirizzi. Vengono rimossi definitivamente configurazione e origini autorizzate, conservando cliente e registro attività; il vecchio codice viene rifiutato ai successivi controlli. Annulla non modifica nulla. Queste azioni non cancellano file già scaricati. L'autorizzazione del dominio non è DRM e l'identificativo pubblico non è un segreto.
 
 Il loader verifica origine del messaggio, finestra iframe e canale dell'istanza per gli eventi di disponibilità e dimensionamento. Non espone contenuti PDF tramite quel protocollo. Se l'applicazione rimuove dinamicamente un embed, invia `tae:destroy` al contenitore prima di rimuoverlo per liberare i listener del loader.
 

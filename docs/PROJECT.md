@@ -117,7 +117,7 @@ The aim is breadth without confusion: many possibilities available, but only the
 | --- | --- | --- |
 | **Toolavio.com** | The platform people use in the browser. | Available on the official website. |
 | **Toolavio Core** | The project to separate existing processing engines into reusable components. | Standalone extraction and distribution still need completion and verification. |
-| **Toolavio Action Engine (TAE)** | Hosted PDF tools for authorized website integrations. | Five PDF page operations available at `/tae/`; each embedded site needs verification and activation. |
+| **Toolavio Action Engine (TAE)** | Hosted PDF tools for authorized website integrations. | Five PDF page operations available at `/tae/`; each embedded site needs explicit operator authorization and activation. |
 | **Toolavio Action** | Customer-facing name used by the TAE integration. | The same hosted five-tool scope, not a separate downloadable application. |
 
 ### Toolavio Core
@@ -130,9 +130,11 @@ This presentation does not distribute an extracted Core, an installable library,
 
 ### Toolavio Action Engine
 
-The hosted service at **`https://toolavio.com/tae/`** provides merge, extract, remove, rotate, and reorder operations for PDF pages. Authorized websites use a short integration code supplied by the designated operator after exact-origin verification and activation.
+The hosted service at **`https://toolavio.com/tae/`** provides merge, extract, remove, rotate, and reorder operations for PDF pages. Authorized websites use a short integration code supplied by the designated operator after explicitly authorizing the exact HTTPS origin and activating the installation. This administrative grant does not prove domain ownership or authorize other origins.
 
 PDF contents and results are processed locally. Resources and installation authorization require server requests; TAE is not an offline pack. Site settings are managed centrally without rebuilding the tools for each client. No new price, subscription, or universal CMS compatibility is promised here.
+
+You can try the five hosted tools without configuring a domain; this does not create an installation or grant embedding permission. The operator can prepare an email draft with the code or permanently delete a site after confirmation, keeping the client and activity history. Messages are reviewed and sent manually, not automatically by Toolavio.
 
 Read the [public integration guide](../tae/README.md). This repository does not distribute the processing engines or administration application.
 

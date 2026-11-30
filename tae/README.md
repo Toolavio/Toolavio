@@ -4,11 +4,11 @@
 
 Embed five PDF tools in an authorized website. [Open the hosted TAE workspace](https://toolavio.com/tae/?lang=en), or use the [main Toolavio catalog](https://toolavio.com/en/).
 
-The hosted service is available. Embedding still requires a configured, verified, active installation for your exact website origin. This guide is for the website owner receiving the integration code. It does not provide the PDF engines, administration application, or a self-hosted package. Current product releases are recorded in [Toolavio Updates](https://toolavio.com/en/updates.html); this documentation is not a software release.
+The hosted service is available. Embedding still requires a configured, operator-authorised, active installation for your exact website origin. This guide is for the website owner receiving the integration code. It does not provide the PDF engines, administration application, or a self-hosted package. Current product releases are recorded in [Toolavio Updates](https://toolavio.com/en/updates.html); this documentation is not a software release.
 
 ## Module version and sign-in
 
-This guide covers **TAE 0.1.1 · Build 2** with **Toolavio 10.2.4 · Build 1**. The official Updates link above records published product changes.
+This guide covers **TAE 0.2.0 · Build 1** with **Toolavio 10.3.0 · Build 1**. The official Updates link above records published product changes.
 
 The platform footer links to TAE and TAE Admin. TAE Admin uses a separate protected sign-in for the designated operator; a Toolavio Pro account does not grant TAE administration access. A website owner receiving the generated embed code does not need that administrator login. The TAE interface supports English, Italian and German and shows its module version separately from the platform version.
 
@@ -26,9 +26,15 @@ These operations manipulate PDF pages without converting them into page images. 
 
 ## Before you embed
 
-Ask your designated Toolavio operator to enable the required tools and verify and activate the installation for the exact HTTPS origin. A different scheme, hostname, or port is a different origin. Adding `www` is not automatically covered.
+Ask your designated Toolavio operator to enable the required tools and explicitly authorise and activate the installation for the exact HTTPS origin. The new flow requires no DNS change or automated ownership proof. The operator is responsible for granting access; adding an address does not approve it automatically. A different scheme, hostname, or port is a different origin. Adding `www` is not automatically covered.
 
 The operator supplies the generated code after activation. Website owners do not need an administrator password to embed the tools. For installation access, contact the operator who provided your code or [contact@toolavio.com](mailto:contact@toolavio.com).
+
+Existing unexpired authorisations remain usable until their recorded expiry. Expired or pending addresses are not automatically granted access. New operator authorisations have no separate domain-verification expiry, although the operator can set an optional installation expiry.
+
+You can first **Try without a domain** by opening the hosted TAE workspace linked above. It offers the existing five PDF tools on Toolavio without creating an installation or granting permission to embed on another site.
+
+The operator can use **Prepare email** to provide the instructions and complete public snippet. It is a draft reviewed and sent manually in their own email app, with a copy fallback for long messages. Toolavio does not automatically email it or ask you to include administrator credentials.
 
 ## Add the generated code
 
@@ -74,7 +80,7 @@ Limits are **10 files, 64 MiB combined, and 300 pages**. Corrupt files and detec
 3. Check the connection and the host's script/frame policy, then retry initialization.
 4. If a PDF is rejected, read the displayed reason and test a small fictional PDF before sharing a report.
 
-Suspension or tool changes take effect at subsequent access checks. They do not erase files already downloaded. Do not treat domain authorization as DRM or the public site ID as a secret.
+Suspension or tool changes take effect at subsequent access checks. The operator can also **Delete site**, after confirming the installation and addresses. This removes its configuration and authorised origins permanently, preserving the client and activity history; the old code is refused at subsequent checks. Cancel leaves it unchanged. These actions do not erase files already downloaded. Do not treat domain authorization as DRM or the public site ID as a secret.
 
 The loader checks the message origin, iframe window, and instance channel for ready/resize messages. It does not expose PDF contents through that protocol. For applications that remove an embed dynamically, dispatch `tae:destroy` on its container before removing it to release the loader's listeners.
 

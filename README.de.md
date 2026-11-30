@@ -12,9 +12,11 @@ Dieses öffentliche Repository enthält Anleitungen, fiktive Beispiele und einen
 
 ## Aktuelle Version
 
-**Toolavio 10.2.4 · Build 1 und TAE 0.1.1 · Build 2** sind auf Toolavio.com verfügbar. **Veröffentlicht: 30. November 2026, 16:30 UTC.** [Offizielle Versionshinweise lesen](https://toolavio.com/de/updates.html).
+**Toolavio 10.3.0 · Build 1 und TAE 0.2.0 · Build 1** sind auf Toolavio.com verfügbar. **Veröffentlicht: 30. November 2026, 21:15 UTC.** [Offizielle Versionshinweise lesen](https://toolavio.com/de/updates.html).
 
-Das Update erklärt ausgewählte Werkzeuge anhand vollständiger Eingaben und erwarteter Ergebnisse: **203 mit den jeweiligen Verarbeitungsmodulen geprüfte Beispiele** sowie **354 aus den konfigurierten Einheitenumrechnungen abgeleitete Gleichungen**. Das sind unterschiedliche Prüfungen; sie bestätigen weder jede Operation noch eine unabhängige Kalibrierung der Umrechnungen.
+Das Update vereinfacht die TAE-Einrichtung: Der zuständige Operator gibt den genauen HTTPS-Ursprung ausdrücklich frei und aktiviert die Website, ohne DNS-Eintrag. Die fünf gehosteten PDF-Werkzeuge können zunächst ohne eigene Domain ausprobiert werden. Der Operator kann einen E-Mail-Entwurf mit dem Code vorbereiten oder eine Website nach Bestätigung endgültig löschen. E-Mails werden nicht automatisch versendet.
+
+Die Plattform enthält weiterhin Erklärungen zu ausgewählten Werkzeugen anhand vollständiger Eingaben und erwarteter Ergebnisse: **203 mit den jeweiligen Verarbeitungsmodulen geprüfte Beispiele** sowie **354 aus den konfigurierten Einheitenumrechnungen abgeleitete Gleichungen**. Das sind unterschiedliche Prüfungen; sie bestätigen weder jede Operation noch eine unabhängige Kalibrierung der Umrechnungen.
 
 Die Links im Fußbereich sind für die Navigation gruppiert, einschließlich TAE und der getrennten geschützten Verwaltung. TAE behält fünf lokale PDF-Seitenoperationen; Installationsfreigaben benötigen weiterhin eine Verbindung. Speichere wichtige Ergebnisse, bevor du nach einem Update eine bereits geöffnete Seite neu lädst.
 
@@ -53,7 +55,7 @@ Die Demo gewährt keinen kostenpflichtigen Zugang. Sichtbare Unterschriften sind
 
 ## Toolavio Action Engine — Werkzeuge auf deiner Website
 
-Der gehostete Dienst [Toolavio Action Engine](https://toolavio.com/tae/?lang=de) kann **PDF-Seiten zusammenführen, extrahieren, entfernen, drehen und neu ordnen**. Eine autorisierte Website kann die Werkzeuge mit dem Code des zuständigen Toolavio-Operators einbetten. Für jede Installation muss der genaue HTTPS-Ursprung geprüft und freigegeben sein.
+Der gehostete Dienst [Toolavio Action Engine](https://toolavio.com/tae/?lang=de) kann **PDF-Seiten zusammenführen, extrahieren, entfernen, drehen und neu ordnen**. Eine autorisierte Website kann die Werkzeuge mit dem Code des zuständigen Toolavio-Operators einbetten. Für jede Installation muss der zuständige Operator den genauen HTTPS-Ursprung ausdrücklich freigeben und die Installation aktivieren; der Ablauf erfordert keine DNS-Änderung.
 
 **[Integrationsanleitung lesen](tae/README.de.md)** · [Beispiel mit Platzhaltern ansehen](tae/example.html)
 

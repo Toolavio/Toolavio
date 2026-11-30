@@ -12,9 +12,11 @@ This public repository contains user guides, fictional examples, and an integrat
 
 ## Current release
 
-**Toolavio 10.2.4 · Build 1 and TAE 0.1.1 · Build 2** are available on Toolavio.com. **Published: November 30, 2026 at 16:30 UTC.** [Read the official release notes](https://toolavio.com/en/updates.html).
+**Toolavio 10.3.0 · Build 1 and TAE 0.2.0 · Build 1** are available on Toolavio.com. **Published: November 30, 2026 at 21:15 UTC.** [Read the official release notes](https://toolavio.com/en/updates.html).
 
-The update explains selected tools through complete inputs and expected outputs: **203 examples checked with their processing engines**, plus **354 equations derived from configured unit conversions**. These are different checks; they do not certify every operation or independently calibrate conversions.
+The update simplifies TAE website setup: a dedicated operator explicitly authorizes each exact HTTPS origin without a DNS record, then activates it. You can try the five hosted PDF tools without configuring a domain. Operators can prepare an email draft containing the code and permanently delete a site after confirmation. No email is sent automatically.
+
+The platform also retains explanations for selected tools through complete inputs and expected outputs: **203 examples checked with their processing engines**, plus **354 equations derived from configured unit conversions**. These are different checks; they do not certify every operation or independently calibrate conversions.
 
 Footer links are grouped for navigation, including TAE and its separate protected administration. TAE retains five local PDF page operations; installation authorization still requires a connection. Save important results before reloading an already open page after an update.
 
@@ -53,7 +55,7 @@ The demo does not grant paid access. Visible signatures are not qualified digita
 
 ## Toolavio Action Engine — tools on your website
 
-The hosted [Toolavio Action Engine](https://toolavio.com/tae/?lang=en) provides **merge, extract, remove, rotate, and reorder PDF pages**. An authorized website can embed the tools using the code supplied by its designated Toolavio operator. Each installation needs its exact HTTPS origin verified and enabled.
+The hosted [Toolavio Action Engine](https://toolavio.com/tae/?lang=en) provides **merge, extract, remove, rotate, and reorder PDF pages**. An authorized website can embed the tools using the code supplied by its designated Toolavio operator. Each installation needs its exact HTTPS origin explicitly authorized by the designated operator and enabled; the activation flow requires no DNS change.
 
 **[Read the integration guide](tae/README.md)** · [View the placeholder example](tae/example.html)
 
