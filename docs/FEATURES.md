@@ -97,6 +97,6 @@ Installing the web app is not installing a separate native program distributed b
 
 ## What about Toolavio Core and TAE?
 
-These are development initiatives separate from the eight capabilities described here. Core concerns extracting reusable components; Toolavio Action Engine concerns future integration in other websites. This guide offers no code, Core package, or commercially ready embed. Read the [public roadmap](ROADMAP.md).
+Toolavio Core remains a separate reusable-module development initiative; no installable Core package is offered here. The hosted Toolavio Action Engine provides five PDF page operations for authorized website integrations. Read the [TAE integration guide](../tae/README.md) for setup, supported tools, privacy, and limits. The engines and administrator application remain private.
 
 The software remains private. Start with one of the [six use cases](USE_CASES.md) or open [Toolavio.com](https://toolavio.com/en/) directly.

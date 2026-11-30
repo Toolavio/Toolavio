@@ -1,78 +1,79 @@
-# Toolavio Action Engine — PDF-Alpha · Build1
+# Toolavio Action Engine — Anleitung zur PDF-Integration
 
-[English — Hauptsprache](README.md) · [Italiano](README.it.md) · **Deutsch**
+[English — main](README.md) · [Italiano](README.it.md) · **Deutsch**
 
-**Fünf einbettbare PDF-Werkzeuge und eine einfachere Verwaltung von Kunden und Websites.** Toolavio Action Engine (TAE) ist das Integrationsprojekt hinter Toolavio Action. Der dauerhafte Anwendungspfad ist `https://toolavio.com/tae/`.
+Fünf PDF-Werkzeuge in eine autorisierte Website einbetten. [Den gehosteten TAE-Arbeitsbereich öffnen](https://toolavio.com/tae/?lang=de) oder den [Toolavio-Hauptkatalog nutzen](https://toolavio.com/de/).
 
-> **Status: PREPARED — privat vorbereitete, integrierte Build, keine veröffentlichte Produktionsversion.** Dieses GitHub-Update veröffentlicht nur die Dokumentation und den passenden Embed-Loader. Es stellt TAE nicht auf Toolavio.com bereit und aktiviert den Dienst nicht. Vor einer Verfügbarkeitsmeldung sind die Prüfung in der ursprünglichen Entwicklungsumgebung und die offenen Freigabetests erforderlich.
+Der gehostete Dienst ist verfügbar. Für die Einbettung wird weiterhin eine konfigurierte, geprüfte und aktive Installation für den genauen Ursprung der Website benötigt. Diese Anleitung richtet sich an Website-Betreiber, die den Integrationscode erhalten. Sie enthält weder PDF-Module noch Verwaltungsanwendung oder selbst hostbare Distribution. Tatsächliche Produktreleases stehen in den [Toolavio Updates](https://toolavio.com/de/updates.html); diese Dokumentation ist kein Software-Release.
 
-## Fünf Werkzeuge, ausschließlich PDF
+## Unterstützte Werkzeuge
 
-| Werkzeug | Funktion | Optionales `data-tool` |
+| Werkzeug | Ergebnis | Optionales `data-tool` |
 | --- | --- | --- |
-| **PDFs zusammenführen** | Dokumente in der gewählten Reihenfolge verbinden. | `merge-pdf` |
-| **Seiten extrahieren** | Aus ausgewählten Seiten ein neues PDF erstellen. | `extract-pdf` |
-| **Seiten entfernen** | Die angegebenen Seiten löschen. | `remove-pdf` |
-| **Seiten drehen** | Alle Seiten oder eine Auswahl drehen. | `rotate-pdf` |
-| **Seiten neu ordnen** | Die Reihenfolge ändern oder das Dokument umkehren. | `reorder-pdf` |
+| PDFs zusammenführen | Eine PDF mit den Dokumenten in der gewählten Reihenfolge. | `merge-pdf` |
+| Seiten extrahieren | Eine PDF mit den ausgewählten Seiten. | `extract-pdf` |
+| Seiten entfernen | Eine PDF ohne die angegebenen Seiten. | `remove-pdf` |
+| Seiten drehen | Eine PDF mit den eingestellten Seitendrehungen. | `rotate-pdf` |
+| Seiten neu ordnen | Eine PDF in der angegebenen Reihenfolge. | `reorder-pdf` |
 
-Die Operationen bearbeiten PDF-Seiten, ohne sie in Rasterbilder umzuwandeln. Komprimierung, OCR, Schwärzung, Bildkonvertierung und das Umschreiben vorhandener Texte gehören nicht zu diesem TAE-Umfang.
+Die Operationen bearbeiten PDF-Seiten, ohne sie in Seitenbilder umzuwandeln. Komprimierung, OCR, Schwärzung, Bildkonvertierung und das Umschreiben vorhandener Texte gehören nicht zu diesem TAE-Umfang. Die Hauptplattform behält ihren umfangreicheren Katalog.
 
-Die frühere CSV-/JSON-/Bildauswahl der Alpha wird **nur in TAE** ersetzt. Die Toolavio-Hauptwebsite behält ihren eigenen Katalog; Toolavio Pro und PDF Studio bleiben getrennte Angebote. Auch das Vorhaben eines eigenständigen Toolavio-Core-Datenmoduls ist von dieser PDF-Alpha zu unterscheiden.
+## Vor der Einbettung
 
-## Ein einfacheres Verwaltungspanel
+Bitte den zuständigen Toolavio-Operator, die Werkzeuge freizugeben und die Installation für den genauen HTTPS-Ursprung zu prüfen und zu aktivieren. Ein anderes Protokoll, ein anderer Hostname oder Port ist ein anderer Ursprung. Eine zusätzliche `www`-Variante ist nicht automatisch freigegeben.
 
-Das vorbereitete Panel beginnt mit **Deine Websites → Website hinzufügen**, nicht mit einem technischen Konfigurationsformular:
+Nach der Aktivierung stellt der Operator den generierten Code bereit. Website-Betreiber benötigen zum Einbetten kein Administratorpasswort. Für Installationszugang wende dich an den Anbieter deines Codes oder an [contact@toolavio.com](mailto:contact@toolavio.com).
 
-1. Kunden auswählen oder anlegen und die Website-Adresse eingeben.
-2. Die gewünschten PDF-Werkzeuge freischalten.
-3. Der Anleitung zur DNS-Domainprüfung folgen und die Installation aktivieren.
-4. Den Einbettungscode kopieren und dem Website-Betreiber geben.
+## Generierten Code einfügen
 
-Die Website-Karte bietet Codekopie, Werkzeugauswahl, Bearbeitung und Sperrung. Technische Kennungen, zusätzliche Ursprünge, Ablaufdatum und Änderungsprotokoll stehen unter den erweiterten Einstellungen.
-
-Nach der einmaligen Server- und Datenbankeinrichtung werden normale Kunden- und Website-Änderungen aus der Datenbank gelesen, ohne neue Build oder Serverneustart. Dieses Verhalten wurde in lokalen HTTP-/SQLite-Tests geprüft; der MySQL-Produktionstest ist noch offen. Codeänderungen und Serverkonfiguration erfordern weiterhin den jeweiligen Release- oder Neustartprozess.
-
-Dies ist ein **Panel für einen einzelnen Betreiber**, kein Kunden-Self-Service-Portal und kein Abrechnungssystem. Eine Domainfreigabe ist weder eine kostenpflichtige Lizenz noch DRM. Eine Installationssperre kündigt kein Abonnement und löscht keine bereits heruntergeladenen Ergebnisse.
-
-## Einbettungsbeispiel — nach Bereitstellung und Website-Aktivierung
-
-Verwende den vom Panel erzeugten Code. Der folgende Platzhalter ist keine aktive Installationskennung.
+Füge Container und Skript an der gewünschten Stelle ein. Verwende den Code deiner Installation. Der folgende Platzhalter ist bewusst keine aktive Website-ID:
 
 ```html
 <div id="toolavio-action"></div>
 <script
   src="https://toolavio.com/tae/embed.js"
   data-container="toolavio-action"
-  data-site-id="REPLACE_WITH_SITE_ID_FROM_ADMIN"
+  data-site-id="REPLACE_WITH_SITE_ID_FROM_OPERATOR"
   data-lang="de"
   data-tool="merge-pdf"
   async>
 </script>
 ```
 
-**Keine Administratorpasswörter oder Sitzungsschlüssel in diesen Code eintragen.** Die Website-ID ist eine öffentliche Kennung, kein Passwort. Die gehostete Laufzeitumgebung prüft die Installationskonfiguration und die erlaubten Einbettungsursprünge.
+- `data-container` bezeichnet den vorhandenen Container. Verwende für jede Instanz eine eindeutige ID.
+- `data-site-id` ist die **öffentliche Kennung** der Installation, kein Passwort. Sie autorisiert keinen anderen Ursprung.
+- `data-lang` unterstützt `en`, `it` und `de`; die Standardsprache ist Englisch.
+- `data-tool` ist optional. Es wählt ein freigegebenes Werkzeug aus der Tabelle und kann keine gesperrten Werkzeuge aktivieren.
 
-`data-lang` unterstützt `en`, `it` und `de`; Standard ist Englisch. Das optionale `data-tool` wählt eines der fünf PDF-Werkzeuge, schaltet aber kein für die Website gesperrtes Werkzeug frei. Jede Instanz benötigt eine eigene Container-ID.
+Stelle die Seite über HTTPS bereit, nicht als `file:` oder Chat-Vorschau. Bevor der Code Dateien verarbeiten kann, benötigt er eine autorisierte Installation. Verändere den öffentlichen Loader nicht, um eine Zugriffsverweigerung zu umgehen.
 
-[HTML-Beispiel ansehen](example.html). Die Hostseite muss über HTTP/HTTPS bereitgestellt werden, nicht als Chat-Vorschau oder `file:`. Ihre Sicherheitsrichtlinie muss die notwendigen Toolavio-Skripte und -Frames zulassen; die Installation muss den exakten Ursprung der Website freigeben. Nur den Loader zu kopieren installiert weder die private Anwendung noch aktiviert es den Dienst.
+Bei einer Content Security Policy muss der Toolavio-Ursprung für Skript und Frame innerhalb der vorhandenen Richtlinie erlaubt sein. Ersetze sie nicht durch eine unbeschränkte Richtlinie. CMS-Skriptregeln, Einwilligungssysteme und Page Builder können zusätzliche Einstellungen erfordern. Eine universelle WordPress- oder Shopify-Kompatibilität wird nicht zugesagt.
 
-## Verarbeitung und Grenzen
+## Eingebetteten Arbeitsbereich nutzen
 
-Die PDF-Verarbeitung erfolgt im Browser. Ressourcenladen und Zugriffsprüfungen benötigen weiterhin Serveranfragen. Diese TAE-Build verspricht weder Offline-Betrieb noch universelle CMS-Kompatibilität oder native App-Installation.
+Werkzeug wählen → PDFs auswählen → Seiten oder Drehung einstellen → ausführen → prüfen → herunterladen.
 
-Vorgesehene Grenzen: **bis zu 10 Dateien, insgesamt 64 MiB und 300 Seiten**. Dokumente mit erkannter Verschlüsselung, interaktiven Formularen oder Signaturberechtigungen werden abgelehnt. Die Erkennung ist keine kryptografische Signaturprüfung. Der unveränderte Erhalt von Lesezeichen, Anhängen, Anmerkungen, Metadaten, Signaturen und anderen komplexen Strukturen ist nicht allgemein garantiert. Originale aufbewahren und wichtige Ergebnisse prüfen.
+Beim Wechsel zwischen kompatiblen Operationen können ausgewählte Dateien weiterverwendet werden. Bewahre Originale auf und prüfe wichtige Exporte. Wo angeboten, beendet Abbrechen einen aktiven Vorgang. Bereits heruntergeladene Dateien bleiben unter deiner Kontrolle.
 
-Der Loader verwendet einen Frame mit Sandbox und prüft Nachrichtenursprung, Framefenster und Instanzkanal für Bereitschaft und Größenanpassung. Über dieses Protokoll werden keine Dokumentinhalte oder Ergebnisse an die Hostseite übertragen. An den Browser ausgeliefertes JavaScript bleibt einsehbar.
+## Dateien, Anfragen und Grenzen
 
-## Prüfstand und offene Schritte
+PDF-Inhalte, Dateinamen und Ergebnisse werden lokal verarbeitet. Weder die PDF-Operation noch die Nachrichten des Loaders an die Hostseite senden sie an Toolavio. Der Browser fordert jedoch Skripte, Bibliotheken, Frame und Installationsfreigaben an. TAE benötigt deshalb eine Verbindung und ist von den Offline-Paketen der Hauptplattform getrennt. Auch Dienste und Datenschutzhinweise der Hostwebsite gelten weiterhin.
 
-Der private Build1-Vorbereitungsbericht dokumentiert lokale Modul-/HTTP-Tests, Oberflächentests in Chromium offline und unabhängige Prüfungen von Inhalt, Seitenreihenfolge, Drehungen und Pixeln der Beispiel-PDFs. Die Browsertests verwenden synthetische Verwaltungs- oder Freigabeantworten sowie eine Offline-Testumgebung. **Sie sind kein vollständiger Produktionsnachweis.** Dieses Dokumentationsupdate wiederholt oder erweitert diese Softwareprüfungen nicht.
+Grenzen: **10 Dateien, zusammen 64 MiB und 300 Seiten**. Beschädigte Dateien sowie erkannte Verschlüsselung, interaktive Formulare oder Signaturberechtigungen können zur Ablehnung führen. Die Erkennung ist keine universelle kryptografische Signaturprüfung. Der Erhalt von Lesezeichen, Anhängen, Anmerkungen, Metadaten, Signaturen und sämtlichen PDF-Sonderstrukturen ist nicht garantiert. Technische Prüfungen ersetzen keine inhaltliche und visuelle Kontrolle.
 
-Vor der Aktivierung bleiben isolierte MySQL-Tests, normales HTTP-/HTTPS-Laden im Browser und Cross-Origin-Einbettung, Regressionstests in der ursprünglichen Toolavio-Umgebung, ein freigegebenes Deployment und eine anschließende Live-Prüfung erforderlich. Eine Zertifizierung für WordPress, Shopify, Safari/iPhone oder Android wird nicht behauptet.
+## Wenn die Werkzeuge nicht starten
 
-## Öffentliche Integration, private Anwendung
+1. Prüfe den genauen autorisierten HTTPS-Ursprung und die generierte Website-ID.
+2. Frage den Operator, ob die Installation aktiv und das Werkzeug freigegeben ist.
+3. Prüfe Verbindung sowie Skript- und Frame-Richtlinien und wiederhole die Initialisierung.
+4. Lies bei einer abgelehnten PDF den Grund und teste eine kleine fiktive PDF, bevor du einen Fehler meldest.
 
-Dieses Verzeichnis enthält **nur Loader, Beispiel und drei Lesefassungen der Anleitung**. PDF-Engine, Core, Panel-Implementierung, Datenbankmigration, Auslieferungsarchiv, Zugangsdaten und interne Testberichte werden nicht veröffentlicht. Dies ist weder eine Open-Source-Veröffentlichung der Toolavio-Anwendung noch ein Self-Hosting-Download.
+Sperrungen und Werkzeugänderungen greifen bei nachfolgenden Zugriffsprüfungen. Sie löschen keine bereits heruntergeladenen Dateien. Domainfreigaben sind kein DRM und die öffentliche Kennung ist kein Geheimnis.
 
-Build1 bezeichnet die vorbereitete TAE-Lieferung, keine neue Live-Version der Plattform. Tatsächliche Produktveröffentlichungen stehen unter [Toolavio Updates](https://toolavio.com/de/updates.html). Bereits verfügbare Werkzeuge findest du auf [Toolavio.com](https://toolavio.com/de/). Hinweise für sichere Rückmeldungen stehen unter [Support](../SUPPORT.de.md).
+Der Loader prüft Nachrichtenursprung, Frame-Fenster und Instanzkanal bei Bereitschafts- und Größenmeldungen. Dieses Protokoll legt keine PDF-Inhalte offen. Entfernt eine Anwendung einen Embed dynamisch, sende vorher `tae:destroy` an den Container, damit die Loader-Listener entfernt werden.
+
+## Umfang und Hilfe
+
+Diese Anleitung beschreibt die fünf veröffentlichten Werkzeuge. Sie zertifiziert nicht jede PDF, jeden Browser, jedes physische Gerät oder Kunden-CMS. Eine erfolgreiche eigenständige Operation beweist nicht die korrekte Konfiguration einer bestimmten Kundenwebsite. Prüfe diese Integration separat mit fiktiven Dokumenten.
+
+Lies die [Datenschutzhinweise](https://toolavio.com/de/privacy.html) und [offiziellen Updates](https://toolavio.com/de/updates.html). Vertrauliche Installationsfragen gehören an den Operator oder [contact@toolavio.com](mailto:contact@toolavio.com). Veröffentliche keine Zugangsdaten, Kundendokumente oder privaten Softwarearchive. Der öffentliche Loader gewährt keine Rechte an Toolavios privaten Verarbeitungsmodulen.

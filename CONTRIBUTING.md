@@ -28,4 +28,4 @@ Report vulnerabilities through the private channel in [SECURITY.md](SECURITY.md)
 
 ## Review and scope
 
-A contribution does not guarantee acceptance or a product release. Documentation changes must distinguish currently available website features from planned Core and TAE work. Publishing this repository does not grant access to or an open-source license for Toolavio's software.
+A contribution does not guarantee acceptance or a product release. Documentation changes must distinguish published website and TAE features from planned Core work or unreleased changes. Publishing this repository does not grant access to or an open-source license for Toolavio's software.

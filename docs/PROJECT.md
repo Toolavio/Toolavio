@@ -117,8 +117,8 @@ The aim is breadth without confusion: many possibilities available, but only the
 | --- | --- | --- |
 | **Toolavio.com** | The platform people use in the browser. | Available on the official website. |
 | **Toolavio Core** | The project to separate existing processing engines into reusable components. | Standalone extraction and distribution still need completion and verification. |
-| **Toolavio Action Engine (TAE)** | The planned system for integrating Toolavio tools into other websites. | A development initiative, not a claim of a commercially ready service. |
-| **Toolavio Action** | The customer-facing product name for the TAE integration. | A future offering dependent on development and verification. |
+| **Toolavio Action Engine (TAE)** | Hosted PDF tools for authorized website integrations. | Five PDF page operations available at `/tae/`; each embedded site needs verification and activation. |
+| **Toolavio Action** | Customer-facing name used by the TAE integration. | The same hosted five-tool scope, not a separate downloadable application. |
 
 ### Toolavio Core
 
@@ -130,13 +130,11 @@ This presentation does not distribute an extracted Core, an installable library,
 
 ### Toolavio Action Engine
 
-TAE is intended to let website owners embed Toolavio tools through an integration code without rebuilding the operations.
+The hosted service at **`https://toolavio.com/tae/`** provides merge, extract, remove, rotate, and reorder operations for PDF pages. Authorized websites use a short integration code supplied by the designated operator after exact-origin verification and activation.
 
-The planned model is a service connected to Toolavio infrastructure, with centralized configuration and updates and a monthly subscription. No prices or availability dates are announced here.
+PDF contents and results are processed locally. Resources and installation authorization require server requests; TAE is not an offline pack. Site settings are managed centrally without rebuilding the tools for each client. No new price, subscription, or universal CMS compatibility is promised here.
 
-A server connection does not necessarily mean sending documents: local processing should be preserved where technically supported.
-
-The permanent project path is **`https://toolavio.com/tae/`**, from prototype to final version. This is a development decision, not a claim that the service is already complete or published. Separate `/action/` or `/tae/demo/` pages are not planned.
+Read the [public integration guide](../tae/README.md). This repository does not distribute the processing engines or administration application.
 
 ## The role of this GitHub presence
 
@@ -160,4 +158,4 @@ Suggestions about instructions, usability, translations, and reproducible proble
 
 [Discover the tools on Toolavio.com →](https://toolavio.com/)
 
-*Project presentation · 15 November 2026. Future initiatives are development goals, not promises of availability or universal compatibility.*
+*Initial project presentation: 15 November 2026. Documentation updated: 30 November 2026. Future initiatives are development goals, not promises of availability or universal compatibility.*

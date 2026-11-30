@@ -28,4 +28,4 @@ Segnala le vulnerabilità nel canale privato indicato in [SECURITY.it.md](SECURI
 
 ## Revisione e ambito
 
-Un contributo non garantisce accettazione o una release del prodotto. La documentazione deve distinguere funzioni attualmente disponibili sul sito e sviluppi Core/TAE previsti. La pubblicazione di questo repository non concede accesso o una licenza open source al software Toolavio.
+Un contributo non garantisce accettazione o una release del prodotto. La documentazione deve distinguere le funzioni pubblicate sul sito e in TAE dagli sviluppi Core previsti o dalle modifiche non ancora rilasciate. La pubblicazione di questo repository non concede accesso o una licenza open source al software Toolavio.

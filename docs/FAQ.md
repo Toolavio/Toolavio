@@ -46,7 +46,7 @@ Only the checks actually performed, such as valid JSON syntax or a readable imag
 
 ## Are Toolavio Core and Toolavio Action Engine available to install?
 
-They are development initiatives. Core aims to make selected existing engines independently reusable; TAE is the planned website integration. This repository does not offer a released Core package, self-hosted edition, SDK, or ready-to-install commercial embed. See the [roadmap](ROADMAP.md).
+Core remains a development initiative with no installable package offered here. TAE is a hosted five-tool PDF service: an authorized website embeds it using the operator-generated code after its exact HTTPS origin is verified and activated. It is not a self-hosted distribution or a public engine SDK. Read the [integration guide](../tae/README.md).
 
 ## Where should I report a problem?
 

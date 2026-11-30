@@ -28,11 +28,11 @@ L'obiettivo è estrarre componenti di elaborazione esistenti e idonei dall'inter
 
 Prima di descriverlo come disponibile, un modulo autonomo deve avere contratti di input/output chiari, limiti documentati e test indipendenti. Qui non viene offerto un pacchetto sorgente Core né un'installazione pubblica tramite gestore di pacchetti.
 
-## Toolavio Action Engine — integrazione prevista per siti web
+## Toolavio Action Engine — integrazione PDF online
 
-TAE vuole portare gli strumenti Toolavio compatibili in altri siti tramite un piccolo componente incorporabile. **Toolavio Action** è il nome del prodotto rivolto ai clienti. Il percorso permanente scelto è `/tae/` su Toolavio.com: indicarlo non significa che il servizio sia già pronto per la produzione.
+Il servizio online su `/tae/` supporta cinque operazioni sulle pagine PDF per siti autorizzati. Ogni installazione richiede verifica dell'esatta origine HTTPS, attivazione e strumenti abilitati. La [guida d'integrazione](../tae/README.it.md) descrive ambito e limiti.
 
-Il modello previsto utilizza l'infrastruttura Toolavio per configurazioni, aggiornamenti e gestione abbonamenti, preservando l'elaborazione locale quando supportata dall'operazione. Non vengono promessi qui prezzi, date di disponibilità o compatibilità universale con i CMS.
+Le priorità includono istruzioni chiare e risposte comprensibili quando accesso o connessione cambiano. L'elaborazione PDF è locale; risorse e autorizzazioni richiedono comunque una connessione. Qui non sono promessi altri strumenti, prezzi, date o compatibilità universale con i CMS.
 
 ## Cosa considereremo un progresso?
 
@@ -53,11 +53,11 @@ La tabella non implica percentuali fisse, date di consegna o certificazioni.
 
 ## Sequenza di sviluppo
 
-La direzione è migliorare il prodotto esistente, isolare un piccolo modulo dati riutilizzabile e poi verificare un'integrazione con componenti condivisi idonei. In questo modo evitiamo una seconda implementazione delle stesse operazioni prima di dimostrare che il riutilizzo sia praticabile.
+La direzione è migliorare il prodotto e l'integrazione online, valutando separatamente un piccolo modulo dati riutilizzabile. Prima di creare copie delle stesse operazioni mantenute indipendentemente occorre dimostrare che il riutilizzo sia praticabile.
 
 Estrarre con successo CSV/JSON non renderebbe automaticamente portabile ogni motore PDF, immagini o multimedia. Allo stesso modo, un embed riuscito su una pagina di prova non dimostrerebbe compatibilità con ogni CMS.
 
-**Toolavio Core e TAE restano iniziative di sviluppo.** La disponibilità pubblica va dichiarata soltanto dopo il rilascio effettivo del componente e del suo ambito supportato. Questo repository non ne distribuisce l'implementazione.
+**Core rimane un progetto di sviluppo; TAE ha un ambito pubblicato di cinque strumenti.** Altre modifiche vanno descritte come disponibili soltanto dopo il rilascio. Il repository non ne distribuisce l'implementazione riservata.
 
 ## Presentazione pubblica, implementazione riservata
 

@@ -28,4 +28,4 @@ Melde Sicherheitslücken über den vertraulichen Kanal in [SECURITY.de.md](SECUR
 
 ## Prüfung und Umfang
 
-Ein Beitrag garantiert weder Annahme noch ein Produktrelease. Dokumentationsänderungen müssen verfügbare Website-Funktionen von geplanten Core-/TAE-Arbeiten unterscheiden. Die Veröffentlichung dieses Repositorys gewährt keinen Zugang zum Toolavio-Code und keine Open-Source-Lizenz für die Software.
+Ein Beitrag garantiert weder Annahme noch ein Produktrelease. Dokumentationsänderungen müssen veröffentlichte Website- und TAE-Funktionen von geplanten Core-Arbeiten oder unveröffentlichten Änderungen unterscheiden. Die Veröffentlichung dieses Repositorys gewährt keinen Zugang zum Toolavio-Code und keine Open-Source-Lizenz für die Software.

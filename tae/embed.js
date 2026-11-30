@@ -11,8 +11,8 @@
   let base=new URL('https://toolavio.com/tae/');
   // Localhost is only a development convenience, never a domain-license control.
   const source=new URL(script.src,document.baseURI);
-  const isLoopback=u=>['127.0.0.1','localhost'].includes(u.hostname)&&['http:','https:'].includes(u.protocol);
-  if(isLoopback(source)&&isLoopback(new URL(location.href)))base=new URL('/tae/',source);
+  const isLoopback=u=>['127.0.0.1','localhost','[::1]'].includes(u.hostname)&&['http:','https:'].includes(u.protocol);
+  if(!source.username&&!source.password&&(source.protocol==='https:' || (isLoopback(source)&&isLoopback(new URL(location.href)))))base=new URL('/tae/',source.origin);
   function start(){
     const host=document.getElementById(script.dataset.container||'toolavio-action');
     if(!host || host.dataset.taeMounted==='true')return;
@@ -23,7 +23,7 @@
     const bytes=new Uint8Array(16);crypto.getRandomValues(bytes);
     const channel=Array.from(bytes,n=>n.toString(16).padStart(2,'0')).join('');
     const frame=document.createElement('iframe');frame.title=words[2];frame.setAttribute('width','100%');frame.setAttribute('height','850');frame.setAttribute('frameborder','0');
-    frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-downloads');
+    frame.setAttribute('sandbox','allow-scripts allow-same-origin allow-downloads allow-popups allow-popups-to-escape-sandbox');
     frame.setAttribute('allow','clipboard-write');frame.referrerPolicy='no-referrer';frame.loading='lazy';
     const url=new URL(base);url.searchParams.set('lang',lang);url.searchParams.set('embed','1');
     if(/^site_[a-f0-9]{32}$/.test(siteId))url.searchParams.set('site',siteId);

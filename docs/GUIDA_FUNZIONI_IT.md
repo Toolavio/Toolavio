@@ -97,6 +97,6 @@ L'installazione della web app non è un programma nativo separato distribuito da
 
 ## E Toolavio Core e TAE?
 
-Sono iniziative di sviluppo distinte dalle otto funzioni descritte qui. Core riguarda l'estrazione di componenti riutilizzabili; Toolavio Action Engine riguarda la futura integrazione in siti esterni. Questa guida non offre codice, un pacchetto Core o un embed commerciale già pronto. Consulta la [roadmap pubblica](ROADMAP_IT.md).
+Toolavio Core rimane un progetto separato per componenti riutilizzabili; qui non è offerto un pacchetto Core installabile. Il servizio Toolavio Action Engine offre cinque operazioni sulle pagine PDF per integrazioni in siti autorizzati. Leggi la [guida TAE](../tae/README.it.md) per configurazione, strumenti, privacy e limiti. Motori e applicazione amministrativa restano riservati.
 
 Il software rimane riservato. Per iniziare, scegli uno dei [sei casi d'uso](CASI_USO_IT.md) o apri direttamente [Toolavio.com](https://toolavio.com/it/).

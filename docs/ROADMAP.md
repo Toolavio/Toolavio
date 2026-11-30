@@ -28,11 +28,11 @@ The goal is to extract suitable existing processing components from the website 
 
 A standalone module must have clear input/output contracts, documented limitations, and independent tests before it is described as available. No Core source package or public package-manager installation is offered here.
 
-## Toolavio Action Engine — planned website integration
+## Toolavio Action Engine — hosted PDF integration
 
-TAE is intended to bring compatible Toolavio tools to other websites through a small embed. **Toolavio Action** is the customer-facing product name. The permanent path selected for the project is `/tae/` on Toolavio.com; naming the path does not claim that a production-ready service is already released.
+The hosted service at `/tae/` supports five PDF page operations for authorized websites. Each installation requires exact HTTPS-origin verification, activation, and enabled tools. The [integration guide](../tae/README.md) describes the available scope and limits.
 
-The planned model uses Toolavio's infrastructure for configuration, updates, and subscription management, while preserving local file processing where the operation supports it. No pricing, availability date, or universal CMS compatibility is promised here.
+Current priorities include clear integration guidance and dependable feedback when access or connectivity changes. PDF processing is local; resources and authorization still require a connection. No additional tools, pricing, dates, or universal CMS compatibility are promised here.
 
 ## What would count as progress?
 
@@ -53,11 +53,11 @@ No fixed percentage, delivery date, or certification is implied by this table.
 
 ## Development sequence
 
-The direction is to improve the existing product, isolate a small reusable data module, and then validate an integration using suitable shared components. This avoids creating a second implementation of the same operations before proving that reuse is practical.
+The direction is to improve the existing product and hosted integration while evaluating a small reusable data module separately. Reuse must be demonstrated before creating independently maintained copies of the same operations.
 
 A successful CSV/JSON extraction would not automatically make every PDF, image, or multimedia engine portable. Likewise, a successful embed on one test page would not establish compatibility with every content-management system.
 
-**Toolavio Core and TAE remain development initiatives.** Public availability should be described only after the relevant deliverable and its supported scope are actually released. This repository does not distribute their implementation.
+**Core remains a development initiative; TAE has a published five-tool scope.** Further changes must be described as available only after they are released. This repository does not distribute their private implementation.
 
 ## Public presentation, private implementation
 

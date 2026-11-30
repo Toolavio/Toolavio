@@ -28,11 +28,11 @@ Geeignete bestehende Verarbeitungskomponenten sollen von der Website-Oberfläche
 
 Ein eigenständiges Modul braucht klare Ein- und Ausgabeverträge, dokumentierte Grenzen und unabhängige Tests, bevor es als verfügbar beschrieben wird. Hier werden weder Core-Quellpakete noch öffentliche Installationen über Paketmanager angeboten.
 
-## Toolavio Action Engine — geplante Website-Integration
+## Toolavio Action Engine — gehostete PDF-Integration
 
-TAE soll kompatible Toolavio-Werkzeuge durch einen kleinen Embed auf andere Websites bringen. **Toolavio Action** ist der Produktname für Kunden. Der dauerhafte Projektpfad ist `/tae/` auf Toolavio.com; die Benennung bedeutet nicht, dass bereits ein produktionsreifer Dienst veröffentlicht wurde.
+Der gehostete Dienst unter `/tae/` unterstützt fünf PDF-Seitenoperationen für autorisierte Websites. Jede Installation benötigt die Prüfung des genauen HTTPS-Ursprungs, Aktivierung und freigegebene Werkzeuge. Die [Integrationsanleitung](../tae/README.de.md) beschreibt Umfang und Grenzen.
 
-Das geplante Modell nutzt die Toolavio-Infrastruktur für Konfiguration, Updates und Abonnementverwaltung. Lokale Dateiverarbeitung soll erhalten bleiben, wo die Operation sie unterstützt. Preise, Verfügbarkeitstermine und universelle CMS-Kompatibilität werden hier nicht zugesagt.
+Zu den Prioritäten gehören klare Anleitungen und verständliche Rückmeldungen bei Zugriffs- oder Verbindungsänderungen. PDF-Verarbeitung erfolgt lokal; Ressourcen und Freigaben benötigen weiterhin eine Verbindung. Weitere Werkzeuge, Preise, Termine oder universelle CMS-Kompatibilität werden hier nicht zugesagt.
 
 ## Was würde als Fortschritt gelten?
 
@@ -53,11 +53,11 @@ Die Tabelle enthält keine festen Prozentziele, Liefertermine oder Zertifizierun
 
 ## Entwicklungsfolge
 
-Zunächst soll das bestehende Produkt verbessert, dann ein kleines wiederverwendbares Datenmodul isoliert und anschließend eine Integration mit geeigneten gemeinsamen Komponenten geprüft werden. So entsteht nicht voreilig eine zweite Implementierung derselben Operationen, bevor deren Wiederverwendung praktisch belegt ist.
+Das bestehende Produkt und die gehostete Integration sollen verbessert werden; ein kleines wiederverwendbares Datenmodul wird separat bewertet. Wiederverwendung muss praktisch belegt sein, bevor unabhängig gepflegte Kopien derselben Operationen entstehen.
 
 Eine erfolgreiche CSV-/JSON-Extraktion macht nicht automatisch jedes PDF-, Bild- oder Multimedia-Modul portierbar. Ebenso belegt ein funktionierender Embed auf einer Testseite nicht die Kompatibilität mit jedem Content-Management-System.
 
-**Toolavio Core und TAE bleiben Entwicklungsvorhaben.** Öffentliche Verfügbarkeit wird erst nach dem tatsächlichen Release des jeweiligen Ergebnisses und seines unterstützten Umfangs beschrieben. Dieses Repository verteilt die Implementierungen nicht.
+**Core bleibt ein Entwicklungsvorhaben; TAE hat einen veröffentlichten Umfang mit fünf Werkzeugen.** Weitere Änderungen dürfen erst nach ihrer Veröffentlichung als verfügbar beschrieben werden. Dieses Repository verteilt keine private Implementierung.
 
 ## Öffentliche Vorstellung, nicht öffentliche Implementierung
 

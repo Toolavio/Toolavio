@@ -117,8 +117,8 @@ L'obiettivo è offrire ampiezza senza disorientare: molte possibilità disponibi
 | --- | --- | --- |
 | **Toolavio.com** | Piattaforma che gli utenti utilizzano nel browser. | Disponibile sul sito ufficiale. |
 | **Toolavio Core** | Progetto per separare e rendere riutilizzabili i motori di elaborazione esistenti. | Estrazione e distribuzione autonoma da completare e verificare. |
-| **Toolavio Action Engine (TAE)** | Sistema previsto per integrare gli strumenti Toolavio in siti esterni. | Iniziativa di sviluppo; non presentata come servizio commerciale già pronto. |
-| **Toolavio Action** | Nome del prodotto rivolto ai clienti che utilizzeranno l'integrazione TAE. | Offerta futura, subordinata allo sviluppo e alle verifiche. |
+| **Toolavio Action Engine (TAE)** | Strumenti PDF online per integrazioni in siti autorizzati. | Cinque operazioni sulle pagine PDF disponibili su `/tae/`; ogni sito incorporante richiede verifica e attivazione. |
+| **Toolavio Action** | Nome rivolto ai clienti usato dall'integrazione TAE. | Lo stesso ambito online di cinque strumenti, non un'applicazione scaricabile separata. |
 
 ### Toolavio Core
 
@@ -130,13 +130,11 @@ Questa presentazione non distribuisce un Core estratto, una libreria installabil
 
 ### Toolavio Action Engine
 
-TAE ha l'obiettivo di consentire ai proprietari di siti web di incorporare strumenti Toolavio attraverso un codice di integrazione, senza dover ricostruire le operazioni.
+Il servizio online su **`https://toolavio.com/tae/`** permette di unire, estrarre, eliminare, ruotare e riordinare pagine PDF. I siti autorizzati usano un breve codice fornito dall'operatore dedicato dopo verifica e attivazione dell'esatta origine.
 
-Il modello previsto è un servizio collegato all'infrastruttura Toolavio, con configurazioni e aggiornamenti centralizzati e un abbonamento mensile. Non sono annunciati qui prezzi o date di disponibilità.
+Contenuti PDF e risultati sono elaborati localmente. Risorse e autorizzazioni richiedono richieste al server; TAE non è un pacchetto offline. I siti sono gestiti centralmente, senza ricompilare gli strumenti per ogni cliente. Qui non vengono promessi nuovi prezzi, abbonamenti o compatibilità universale con i CMS.
 
-Il collegamento ai server non implica necessariamente l'invio dei documenti: l'elaborazione locale deve essere preservata dove tecnicamente supportata.
-
-Il percorso permanente scelto per il progetto è **`https://toolavio.com/tae/`**, dal prototipo alla versione finale. È una scelta di sviluppo, non una dichiarazione che il servizio sia già completo o pubblicato. Non sono previste pagine separate `/action/` o `/tae/demo/`.
+Leggi la [guida pubblica d'integrazione](../tae/README.it.md). Il repository non distribuisce motori di elaborazione o applicazione amministrativa.
 
 ## Il ruolo di questa presenza su GitHub
 
@@ -160,4 +158,4 @@ Sono utili suggerimenti su chiarezza delle istruzioni, facilità d'uso, traduzio
 
 [Scopri gli strumenti su Toolavio.com →](https://toolavio.com/)
 
-*Presentazione del progetto · 15 novembre 2026. Le iniziative future sono obiettivi di sviluppo, non promesse di disponibilità o compatibilità universale.*
+*Presentazione iniziale del progetto: 15 novembre 2026. Documentazione aggiornata: 30 novembre 2026. Le iniziative future sono obiettivi di sviluppo, non promesse di disponibilità o compatibilità universale.*
