@@ -4,6 +4,14 @@
 
 [Überblick](../README.de.md) · [Schnellstart](QUICK_START_DE.md) · [Support](../SUPPORT.de.md)
 
+## Wie aktualisiere ich eine geöffnete Seite?
+
+Bewahre die Originale auf und lade wichtige Ergebnisse zuerst herunter. Nutze die Aktualisierungsfunktion der Website, wenn du bereit bist, und lade eine ältere Seite bei Bedarf neu. Ein Update erfordert nicht das Löschen der Website-Daten im Browser. Wenn Toolavio ein Offline-Paket als veraltet kennzeichnet, bereite es online erneut vor. Der Browserspeicher unterliegt weiterhin seinen normalen Grenzen und ist kein Backup.
+
+## Prüft ein dokumentiertes Beispiel mein Ergebnis?
+
+Nein. Die 203 geprüften Beispiele vergleichen bestimmte Eingaben mit den erwarteten Ausgaben. Die 354 Einheitengleichungen beschreiben konfigurierte Umrechnungen, keine unabhängige Kalibrierung. Lies die tatsächlich ausgeführten Prüfungen und kontrolliere deine Ausgabe: Technische Angaben und ein Beispiel bestätigen nicht deinen eigenen Vorgang.
+
 ## Was ist Toolavio?
 
 Eine browserbasierte Sammlung digitaler Werkzeuge für Dokumente, Bilder, Texte, Daten, Berechnungen und ähnliche Alltagsaufgaben. Der Katalog bündelt mehrere Operationen in einer Oberfläche. Das bedeutet nicht, dass jede spezialisierte professionelle Anwendung ersetzt wird.

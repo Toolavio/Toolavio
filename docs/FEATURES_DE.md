@@ -4,6 +4,12 @@
 
 [Toolavio öffnen](https://toolavio.com/de/) · [Vorstellung](PROJECT_DE.md) · [Anwendungsfälle](USE_CASES_DE.md) · [Roadmap](ROADMAP_DE.md)
 
+## Ausgewählte Beispiele und technische Angaben
+
+Ausgewählte Werkzeugseiten zeigen technische Angaben und ein vollständiges Beispiel mit Eingaben und erwartetem Ergebnis. Der [JSON-Formatierer](https://toolavio.com/de/developer/json-format/) zeigt eine Formatierung, bei der die Daten erhalten bleiben. [CSV-Dateien vergleichen](https://toolavio.com/de/spreadsheet/compare-csv-files/) zeigt beide Ausgangstabellen und die drei Ergebnisgruppen. Der [Kilometer-Meilen-Umrechner](https://toolavio.com/de/calculators/km-to-mi/) erläutert die konfigurierte Beziehung zwischen den Einheiten.
+
+Es gibt 203 mit den Verarbeitungsmodulen geprüfte Beispiele und 354 aus der Umrechnungskonfiguration abgeleitete Gleichungen. Ein Beispiel prüft die angegebenen Eingaben, nicht deine Dateien. Technische Angaben beschreiben das vorgesehene Verhalten, keinen bereits erfolgreichen Vorgang. Sie bestätigen nicht sämtliche 1.000 Operationen, jede Übersetzung oder jede mögliche Eingabe.
+
 ## Keine acht Programme, die man lernen muss
 
 Die acht Komponenten gehören zu derselben Plattform. Um ein Bild zu konvertieren oder Text zu formatieren, musst du nicht alle durchlaufen: Öffne das Werkzeug und erledige die Aufgabe. Die anderen Funktionen helfen, wenn die Arbeit sie erfordert.

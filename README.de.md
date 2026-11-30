@@ -12,7 +12,11 @@ Dieses öffentliche Repository enthält Anleitungen, fiktive Beispiele und einen
 
 ## Aktuelle Version
 
-**Toolavio 10.2.3 · TAE 0.1.1** ist auf Toolavio.com verfügbar. Der Fußbereich der Plattform bietet direkte Zugänge zu TAE und seiner geschützten Verwaltung. TAE zeigt die Modulversion und öffnet den Rücklink in einem neuen Tab, ohne den aktuellen Arbeitsbereich zu verlassen. Die fünf PDF-Operationen verarbeiten Dateien weiterhin lokal; Installationsfreigaben benötigen eine Internetverbindung. [Offizielle Versionshinweise lesen](https://toolavio.com/de/updates.html).
+**Toolavio 10.2.4 · Build 1 und TAE 0.1.1 · Build 2** sind auf Toolavio.com verfügbar. **Veröffentlicht: 30. November 2026, 16:30 UTC.** [Offizielle Versionshinweise lesen](https://toolavio.com/de/updates.html).
+
+Das Update erklärt ausgewählte Werkzeuge anhand vollständiger Eingaben und erwarteter Ergebnisse: **203 mit den jeweiligen Verarbeitungsmodulen geprüfte Beispiele** sowie **354 aus den konfigurierten Einheitenumrechnungen abgeleitete Gleichungen**. Das sind unterschiedliche Prüfungen; sie bestätigen weder jede Operation noch eine unabhängige Kalibrierung der Umrechnungen.
+
+Die Links im Fußbereich sind für die Navigation gruppiert, einschließlich TAE und der getrennten geschützten Verwaltung. TAE behält fünf lokale PDF-Seitenoperationen; Installationsfreigaben benötigen weiterhin eine Verbindung. Speichere wichtige Ergebnisse, bevor du nach einem Update eine bereits geöffnete Seite neu lädst.
 
 ## Eine Aufgabe erledigen
 

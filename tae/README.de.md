@@ -6,6 +6,12 @@ Fünf PDF-Werkzeuge in eine autorisierte Website einbetten. [Den gehosteten TAE-
 
 Der gehostete Dienst ist verfügbar. Für die Einbettung wird weiterhin eine konfigurierte, geprüfte und aktive Installation für den genauen Ursprung der Website benötigt. Diese Anleitung richtet sich an Website-Betreiber, die den Integrationscode erhalten. Sie enthält weder PDF-Module noch Verwaltungsanwendung oder selbst hostbare Distribution. Tatsächliche Produktreleases stehen in den [Toolavio Updates](https://toolavio.com/de/updates.html); diese Dokumentation ist kein Software-Release.
 
+## Modulversion und Anmeldung
+
+Diese Anleitung bezieht sich auf **TAE 0.1.1 · Build 2** mit **Toolavio 10.2.4 · Build 1**. Der oben verlinkte offizielle Updateverlauf dokumentiert die veröffentlichten Änderungen.
+
+Der Fußbereich der Plattform verlinkt TAE und TAE Admin. TAE Admin hat eine getrennte geschützte Anmeldung für den zuständigen Betreiber; ein Toolavio-Pro-Konto gewährt keinen TAE-Verwaltungszugang. Website-Betreiber, die den generierten Einbettungscode erhalten, benötigen diesen Administratorzugang nicht. Die TAE-Oberfläche unterstützt Englisch, Italienisch und Deutsch und zeigt ihre Modulversion getrennt von der Plattformversion an.
+
 ## Unterstützte Werkzeuge
 
 | Werkzeug | Ergebnis | Optionales `data-tool` |

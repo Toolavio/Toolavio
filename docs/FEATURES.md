@@ -4,6 +4,12 @@
 
 [Open Toolavio](https://toolavio.com/en/) · [Presentation](PROJECT.md) · [Use cases](USE_CASES.md) · [Roadmap](ROADMAP.md)
 
+## Selected examples and technical information
+
+Selected tool pages provide a technical sheet and a worked example with complete inputs and the expected result. The [JSON formatter](https://toolavio.com/en/developer/json-format/) shows formatting that preserves its data. [Compare CSV files](https://toolavio.com/en/spreadsheet/compare-csv-files/) shows both input tables and the three result groups. The [kilometres-to-miles converter](https://toolavio.com/en/calculators/km-to-mi/) shows the configured relation between its units.
+
+There are 203 engine-checked examples and 354 configuration-derived unit equations. An example checks its stated inputs; it does not verify your own files. A technical sheet describes the tool's contract, not a successful operation. These records do not certify all 1,000 operations, every translation or every possible input.
+
 ## Not eight programs to learn
 
 The eight components belong to one platform. To convert an image or format text, you do not have to go through all of them: open the tool and complete the operation. The other capabilities help when the task calls for them.

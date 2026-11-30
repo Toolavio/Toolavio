@@ -4,6 +4,14 @@
 
 [Overview](../README.md) · [Quick start](QUICK_START.md) · [Support](../SUPPORT.md)
 
+## How do I update an already open page?
+
+Keep originals and download important results first. Follow the site's update control when you are ready, then reload an old page if needed. Preparing an update does not require clearing browser site data. If Toolavio marks an offline toolkit as outdated, prepare it again while online. Browser storage remains subject to its normal limits and is not a backup.
+
+## Does a documented example verify my result?
+
+No. The 203 checked examples compare specified inputs with their expected outputs. The 354 unit equations describe configured conversions rather than independent calibration. Read the actual result checks and inspect your output; the technical sheet and an example do not certify your own operation.
+
 ## What is Toolavio?
 
 A browser-based collection of digital tools for documents, images, text, data, calculations, and related everyday tasks. The catalog brings multiple operations into one interface. It is not a claim to replace every specialist professional application.

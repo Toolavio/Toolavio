@@ -6,6 +6,12 @@ Embed five PDF tools in an authorized website. [Open the hosted TAE workspace](h
 
 The hosted service is available. Embedding still requires a configured, verified, active installation for your exact website origin. This guide is for the website owner receiving the integration code. It does not provide the PDF engines, administration application, or a self-hosted package. Current product releases are recorded in [Toolavio Updates](https://toolavio.com/en/updates.html); this documentation is not a software release.
 
+## Module version and sign-in
+
+This guide covers **TAE 0.1.1 · Build 2** with **Toolavio 10.2.4 · Build 1**. The official Updates link above records published product changes.
+
+The platform footer links to TAE and TAE Admin. TAE Admin uses a separate protected sign-in for the designated operator; a Toolavio Pro account does not grant TAE administration access. A website owner receiving the generated embed code does not need that administrator login. The TAE interface supports English, Italian and German and shows its module version separately from the platform version.
+
 ## Supported tools
 
 | Tool | Result | Optional `data-tool` |

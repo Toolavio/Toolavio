@@ -4,6 +4,14 @@
 
 [Panoramica](../README.it.md) · [Guida rapida](QUICK_START_IT.md) · [Supporto](../SUPPORT.it.md)
 
+## Come aggiorno una pagina già aperta?
+
+Conserva gli originali e scarica prima i risultati importanti. Quando sei pronto, usa il comando di aggiornamento del sito e ricarica una vecchia pagina se necessario. L'aggiornamento non richiede di cancellare i dati del sito nel browser. Se Toolavio segnala un pacchetto offline non aggiornato, preparalo nuovamente mentre sei online. Lo spazio del browser conserva i propri limiti e non è un backup.
+
+## Un esempio documentato verifica il mio risultato?
+
+No. I 203 esempi controllati confrontano input specifici con i relativi risultati attesi. Le 354 equazioni delle unità descrivono le conversioni configurate, non una calibrazione indipendente. Leggi i controlli effettivi e verifica il tuo output: la scheda tecnica e un esempio non certificano la tua operazione.
+
 ## Che cos'è Toolavio?
 
 Una raccolta di strumenti digitali utilizzabili dal browser per documenti, immagini, testo, dati, calcoli e altre attività quotidiane. Il catalogo riunisce più operazioni nella stessa interfaccia. Non significa che sostituisca ogni applicazione professionale specializzata.

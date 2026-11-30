@@ -12,7 +12,11 @@ Questo repository pubblico contiene guide, esempi inventati e un loader d'integr
 
 ## Versione attuale
 
-**Toolavio 10.2.3 · TAE 0.1.1** è disponibile su Toolavio.com. Il footer della piattaforma offre accessi diretti a TAE e alla sua amministrazione protetta. TAE mostra la versione del modulo e apre il collegamento di ritorno in una scheda separata, mantenendo lo spazio di lavoro corrente. Le cinque operazioni PDF continuano a elaborare i file localmente; le autorizzazioni delle installazioni richiedono una connessione. [Leggi le note ufficiali](https://toolavio.com/it/updates.html).
+**Toolavio 10.2.4 · Build 1 e TAE 0.1.1 · Build 2** sono disponibili su Toolavio.com. **Pubblicazione: 30 novembre 2026, ore 16:30 UTC.** [Leggi le note ufficiali](https://toolavio.com/it/updates.html).
+
+L'aggiornamento spiega strumenti selezionati con input completi e risultati attesi: **203 esempi controllati con i rispettivi motori**, oltre a **354 equazioni ricavate dalle conversioni di unità configurate**. Sono verifiche diverse: non certificano ogni operazione e non costituiscono una calibrazione indipendente delle conversioni.
+
+I collegamenti del footer sono raggruppati per la navigazione, compresi TAE e la sua amministrazione protetta separata. TAE conserva cinque operazioni locali sulle pagine PDF; l'autorizzazione delle installazioni richiede una connessione. Salva i risultati importanti prima di ricaricare una pagina già aperta dopo un aggiornamento.
 
 ## Completa un'operazione
 

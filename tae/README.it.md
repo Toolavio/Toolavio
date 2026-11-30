@@ -6,6 +6,12 @@ Incorpora cinque strumenti PDF in un sito autorizzato. [Apri l'area TAE online](
 
 Il servizio online è disponibile. L'incorporamento richiede comunque un'installazione configurata, verificata e attiva per l'esatta origine del sito. La guida è rivolta al gestore del sito che riceve il codice. Non fornisce motori PDF, applicazione amministrativa o pacchetto self-hosted. Le release effettive sono negli [Aggiornamenti Toolavio](https://toolavio.com/it/updates.html); questa documentazione non è una release software.
 
+## Versione del modulo e accesso
+
+Questa guida riguarda **TAE 0.1.1 · Build 2** con **Toolavio 10.2.4 · Build 1**. Il collegamento agli Aggiornamenti ufficiali riportato sopra documenta le modifiche pubblicate.
+
+Il footer della piattaforma collega TAE e TAE Admin. TAE Admin richiede un accesso protetto separato per l'operatore dedicato; un account Toolavio Pro non concede l'amministrazione TAE. Il gestore del sito che riceve il codice generato non ha bisogno di quell'accesso amministrativo. L'interfaccia TAE supporta inglese, italiano e tedesco e mostra la versione del modulo separatamente da quella della piattaforma.
+
 ## Strumenti supportati
 
 | Strumento | Risultato | `data-tool` facoltativo |
