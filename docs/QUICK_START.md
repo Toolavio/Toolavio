@@ -43,10 +43,10 @@ Ada,4.8
 Cyd,9.6
 ```
 
-1. Paste the first sample into **Table** and the second into **Second table**, or select the corresponding files.
+1. Paste the first sample into **First table** and the second into **Second table**, or select the corresponding files.
 2. Check that both inputs are present. These examples use commas and a header row.
 3. Run the comparison and inspect the shared rows and rows found only in each input.
-4. Copy or download the result using the actions offered by the tool.
+4. Copy or download the result. The copied comparison contains the result rows; the download is a JSON document with the three table groups, not a CSV file.
 
 **Expected content:** Ada/4.8 is shared; Bob/7.2 appears only in the first table; Cyd/9.6 appears only in the second.
 

@@ -1,10 +1,21 @@
 # Toolavio Action Engine — guida all'integrazione nel sito
 
-**Toolavio 10.4.0 Build 1 / TAE 0.3.0 Build 1. Pubblicazione: 2026-12-01T02:55:53.922Z (UTC).** Consulta gli [Aggiornamenti ufficiali](https://toolavio.com/it/updates.html).
+**Toolavio 10.4.1 Build 2 / TAE 0.3.1 Build 2. Pubblicazione: 2026-12-01T10:22:59.013Z (UTC).** Consulta gli [Aggiornamenti ufficiali](https://toolavio.com/it/updates.html).
 
 [English — main](README.md) · **Italiano** · [Deutsch](README.de.md)
 
 [Apri Toolavio TAE](https://toolavio.com/tae/?lang=it) oppure il [catalogo principale Toolavio](https://toolavio.com/it/). Questa guida per il gestore del sito spiega il codice pubblico; non distribuisce applicazione privata, motori di elaborazione o account amministrativi.
+
+[Usa subito i cinque strumenti](#use-now) · [Aggiungili al tuo sito](#copy-installation) · [Richiedi altri strumenti](#additional-tools)
+
+<a id="use-now"></a>
+## Usa subito i cinque strumenti
+
+1. Apri [Toolavio TAE](https://toolavio.com/tae/?lang=it) e scegli una delle cinque operazioni PDF elencate sotto. Non serve un account.
+2. Seleziona i PDF e imposta pagine, ordine o rotazione richiesti dall’operazione. Per Unisci PDF seleziona almeno due file.
+3. Premi il pulsante principale dell’operazione, controlla il risultato e scegli **Scarica PDF**. Riapri il file scaricato e controlla le pagine. Gli originali non cambiano.
+
+Ricerca e categoria sono facoltative: i cinque strumenti Free restano subito disponibili. Nel widget incorporato, **Torna a Toolavio** apre una nuova scheda e lascia aperto il widget attuale. Non crea un account e non attiva strumenti aggiuntivi.
 
 ## Cinque strumenti PDF gratuiti
 
@@ -20,11 +31,12 @@ La modalità Free5 incorpora tutti i cinque strumenti PDF originali in qualsiasi
 
 Queste cinque operazioni modificano le pagine senza convertirle in immagini e non aggiungono filigrane ai PDF. Conserva gli originali e controlla il risultato.
 
+<a id="copy-installation"></a>
 ## Copia il codice gratuito
 
-1. Apri il [generatore di codice TAE](https://toolavio.com/tae/?lang=it), scegli lingua del widget e strumento iniziale e copia il codice completo.
-2. Incolla contenitore e script nell’area HTML personalizzato supportata dal tuo sito. Consenti script e iframe Toolavio.
-3. Pubblica la pagina HTTPS, riaprila fuori dall’editor e prova un piccolo PDF inventato. Conserva l’originale e controlla il download.
+1. **Copia.** Apri il [generatore di codice TAE](https://toolavio.com/tae/?lang=it), scegli lingua del widget e strumento iniziale e copia il codice completo.
+2. **Incolla.** Inserisci contenitore e script nell’area HTML personalizzato supportata dal CMS. Usa un blocco che esegua JavaScript, non un blocco di testo, Markdown o visualizzazione del codice. Nella pagina salvata devono restare sia il `<div>` sia lo `<script>`. Consenti script e iframe Toolavio.
+3. **Pubblica e prova.** Salva o pubblica la pagina HTTPS, riaprila fuori dall’editor e prova un piccolo PDF inventato. Conserva l’originale e controlla il download.
 
 Non devi installare l’applicazione o configurare un database per il cliente. Free5 richiede una pagina HTTPS che consenta script e iframe Toolavio. Gli altri strumenti compatibili richiedono un’installazione registrata e una selezione esplicita per sito.
 
@@ -40,6 +52,7 @@ Non devi installare l’applicazione o configurare un database per il cliente. F
 
 Il generatore si trova sulla pagina pubblica Toolavio, non nel widget del cliente. Se la copia automatica non è disponibile, il codice viene selezionato per copiarlo manualmente. Inserisci lo script effettivo nella pagina, non HTML convertito in testo, un file `file:` o un'anteprima di chat.
 
+<a id="additional-tools"></a>
 ## Strumenti aggiuntivi: installazione registrata
 
 Il catalogo registrato contiene **1.000 voci, di cui 998 indicate come compatibili con il runtime incorporato**. I cinque strumenti PDF originali sono inclusi nei 998 e restano gli unici predefiniti. Gli altri strumenti compatibili devono essere scelti e salvati esplicitamente per ciascun sito dall'operatore Toolavio dedicato. La compatibilità del catalogo non certifica indipendentemente ogni funzione, documento, browser o lingua. Acquisizione dalla fotocamera e OCR del testo fotografato sono esclusi da questo aggiornamento incorporato.
@@ -63,6 +76,8 @@ La pagina ospitante deve usare HTTPS e consentire script e iframe da `https://to
 
 Permessi del CMS, consensi e page builder possono rimuovere script o richiedere l'area prevista per il codice personalizzato. Controlla la pagina salvata e pubblicata, non soltanto l'anteprima dell'editor. Non viene certificata una compatibilità universale con WordPress, Shopify o dispositivi fisici. Per un widget rimosso dinamicamente, invia `tae:destroy` al contenitore prima di rimuoverlo, liberando i listener del loader.
 
+Se il CMS rimuove lo script o non consente JavaScript in quell’area, usa la funzione prevista per il codice personalizzato oppure chiedi al gestore del sito. Se il loader non viene eseguito, non può mostrare un proprio messaggio di errore. In alternativa puoi aggiungere un normale collegamento: [Apri gli strumenti PDF gratuiti su Toolavio](https://toolavio.com/tae/?lang=it). Il collegamento apre Toolavio, senza incorporare il widget.
+
 ## Utilizzo, privacy e limiti
 
 Scegli lo strumento → seleziona l'input → imposta l'operazione → esegui → controlla → scarica. Modificare pagine, ordine o rotazione invalida il precedente risultato PDF nativo. Il riutilizzo dei file dipende dallo strumento e dal formato richiesto. Dove presente, Annulla interrompe il lavoro attivo; verifica indipendentemente il risultato prima di usarlo.
@@ -71,7 +86,7 @@ Per i **cinque strumenti PDF nativi** i limiti sono **10 file, 64 MiB complessiv
 
 Le cinque operazioni PDF elaborano contenuti, nomi e risultati localmente, senza caricarli per l'elaborazione. Il browser richiede comunque loader, iframe, librerie e configurazione/autorizzazione tecnica a Toolavio. In un embed le richieste includono l'origine HTTPS della pagina ospitante e l'eventuale identificativo dello strumento; la modalità registrata usa anche l'ID pubblico del sito. Toolavio e il suo hosting ricevono normali metadati di connessione. I messaggi verso la pagina ospitante riguardano disponibilità e dimensioni, non contenuti PDF. Non affermare che nessun dato sia trasmesso.
 
-Le richieste del widget Free possono contribuire alle statistiche di Toolavio per sito: origine HTTPS dichiarata dal browser, prima e ultima attività e conteggi stimati deduplicati in finestre di cinque minuti. Non identificano persone né certificano installazioni. Questi contatori non memorizzano dati dei file, indirizzi IP dei visitatori o identificatori di cookie; DNT e GPC vengono rispettati. Le origini inattive da 90 giorni sono escluse dalle statistiche, con pulizia tecnica progressiva durante i controlli. La raccolta inizia con l’aggiornamento ospitato, senza ricostruire lo storico. Un guasto al database o alla raccolta non blocca le cinque operazioni gratuite.
+Le richieste del widget Free possono contribuire alle statistiche di Toolavio per sito: origine HTTPS dichiarata dal browser, prima e ultima attività e conteggi stimati deduplicati in finestre di cinque minuti. Non identificano persone né certificano installazioni. Questi contatori non memorizzano dati dei file, indirizzi IP dei visitatori o identificatori di cookie; DNT e GPC vengono rispettati. Le origini inattive da 90 giorni sono escluse dalle statistiche, con pulizia tecnica progressiva durante i controlli. L’attività precedente all’introduzione del contatore non viene ricostruita. Un guasto al database o alla raccolta non blocca le cinque operazioni gratuite.
 
 TAE richiede una connessione Internet ed è separato dai pacchetti offline della piattaforma principale. Restano applicabili servizi e informativa del sito ospitante. Leggi le [informazioni privacy](https://toolavio.com/it/privacy.html).
 
@@ -82,4 +97,4 @@ TAE richiede una connessione Internet ed è separato dai pacchetti offline della
 3. Controlla connessione, politica per script/iframe e filtri CMS, poi riprova. Non rimuovere i controlli di accesso o cambiare modalità per mascherare un rifiuto dell'installazione registrata.
 4. Per un PDF rifiutato leggi il motivo specifico e prova un piccolo PDF inventato. Riapri i file scaricati e controlla numero di pagine, ordine, contenuto e rotazioni.
 
-Contatta l'operatore oppure [contact@toolavio.com](mailto:contact@toolavio.com) indicando URL pubblico, modalità e passaggi senza dati riservati. Includi l'ID pubblico solo per la modalità registrata. Non pubblicare credenziali, documenti dei clienti o archivi software privati. Un utilizzo autonomo riuscito non certifica l'integrazione del singolo cliente.
+Contatta l'operatore oppure [contact@toolavio.com](mailto:contact@toolavio.com) indicando URL pubblico, modalità e passaggi senza dati riservati. Includi il codice pubblico d’integrazione effettivamente salvato dal CMS, il browser/dispositivo e il messaggio visibile o una schermata. Non includere password, collegamenti di accesso o documenti dei clienti. Includi l'ID pubblico solo per la modalità registrata. Non pubblicare credenziali, documenti dei clienti o archivi software privati. Un utilizzo autonomo riuscito non certifica l'integrazione del singolo cliente.

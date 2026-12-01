@@ -12,9 +12,9 @@ Dieses öffentliche Repository enthält Anleitungen, fiktive Beispiele und einen
 
 ## Aktuelle Version
 
-**Toolavio 10.4.0 · Build 1 und TAE 0.3.0 · Build 1. Veröffentlicht: 2026-12-01T02:55:53.922Z (UTC).** [Offizielle Release-Hinweise lesen](https://toolavio.com/de/updates.html).
+**Toolavio 10.4.1 · Build 2 und TAE 0.3.1 · Build 2. Veröffentlicht: 2026-12-01T10:22:59.013Z (UTC).** [Offizielle Release-Hinweise lesen](https://toolavio.com/de/updates.html).
 
-Das Update verbessert die Wiederherstellung der Suche, die Pro-Tarifauswahl und die PDF-Download-Bedienung und erweitert die TAE-Integration. Fünf kostenlose PDF-Werkzeuge funktionieren auf HTTPS-Websites ohne Konto oder Domainfreigabe. Registrierte Installationen können weitere kompatible Werkzeuge ausdrücklich aktivieren. Widget und separate Verwaltung unterstützen 17 Sprachen.
+Das Update erleichtert häufige Aufgaben: Schnellaktionen sind von optionalen erweiterten Funktionen getrennt, Formulare und Ergebnisaktionen verständlicher, und PDF Studio erklärt den Schritt vom Erstellen zum Herunterladen. Dazu kommen Korrekturen bei Eingabeprüfungen, Text- und Datumsumwandlungen, Suche und zwischengespeicherten Ressourcen. Free5 bleibt bei fünf öffentlichen PDF-Werkzeugen; weitere kompatible Werkzeuge erfordern eine ausdrückliche Auswahl je registrierter Website.
 
 Ausgewählte Werkzeugseiten enthalten weiterhin **203 mit den Verarbeitungsmodulen geprüfte Beispiele** und **354 aus konfigurierten Einheitenumrechnungen abgeleitete Gleichungen**. Diese Prüfungen betreffen angegebene Eingaben und konfigurierte Beziehungen; sie zertifizieren nicht jede Operation und kalibrieren Umrechnungen nicht unabhängig. Lade wichtige Ergebnisse herunter, bevor du eine geöffnete Seite aktualisierst.
 
@@ -46,6 +46,8 @@ Suche und Universal Drop helfen, passende Operationen zu finden. Flow verbindet 
 ## Toolavio Pro
 
 Pro bietet einen eigenen Dokumentbereich und PDF Studio: unterstützte Seitenorganisation, Text und sichtbare Unterschriften hinzufügen, Anmerkungen, Vorlagen und Dokumentabläufe.
+
+Bearbeite die Datei in PDF Studio, wähle **PDF erstellen**, lade die vorbereitete Datei herunter und öffne sie erneut. Die öffentliche Demo dient zum Ausprobieren des Ablaufs und schaltet kein kostenpflichtiges Konto frei.
 
 **[Pro und aktuelle Tarife ansehen](https://toolavio.com/pro/?lang=de)** · [Öffentliche Demo öffnen](https://toolavio.com/pro/app/?demo=1&lang=de)
 

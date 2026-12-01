@@ -12,9 +12,9 @@ Questo repository pubblico contiene guide, esempi inventati e un loader d'integr
 
 ## Versione attuale
 
-**Toolavio 10.4.0 · Build 1 e TAE 0.3.0 · Build 1. Pubblicazione: 2026-12-01T02:55:53.922Z (UTC).** [Leggi le note ufficiali](https://toolavio.com/it/updates.html).
+**Toolavio 10.4.1 · Build 2 e TAE 0.3.1 · Build 2. Pubblicazione: 2026-12-01T10:22:59.013Z (UTC).** [Leggi le note ufficiali](https://toolavio.com/it/updates.html).
 
-L’aggiornamento migliora il recupero della ricerca, la selezione del piano Pro e i comandi di download PDF, ed estende l’integrazione TAE. Cinque strumenti PDF Free funzionano sui siti HTTPS senza account o autorizzazione del dominio. Le installazioni registrate possono abilitare esplicitamente altri strumenti compatibili. Widget e amministrazione dedicata supportano 17 lingue.
+L’aggiornamento rende più chiaro come trovare e completare le attività comuni: azioni rapide separate dalle funzioni avanzate facoltative, moduli e risultati più comprensibili e un passaggio esplicito per creare e scaricare il PDF in Studio. Corregge inoltre validazione degli input, conversioni di testo e date, ricerca e risorse nella cache. Free5 resta composto da cinque strumenti PDF pubblici; gli altri compatibili richiedono una scelta esplicita per sito registrato.
 
 Le pagine selezionate conservano anche **203 esempi controllati con i rispettivi motori** e **354 equazioni ricavate dalle conversioni di unità configurate**. Questi controlli riguardano input dichiarati e relazioni configurate: non certificano ogni operazione né calibrano indipendentemente le conversioni. Salva i risultati importanti prima di aggiornare una pagina già aperta.
 
@@ -46,6 +46,8 @@ Ricerca e Universal Drop aiutano a trovare un'operazione compatibile. Flow colle
 ## Toolavio Pro
 
 Pro offre un'area documenti dedicata e PDF Studio per organizzare pagine, aggiungere testo e firme visibili, annotazioni, modelli e flussi documentali supportati.
+
+In PDF Studio apporta le modifiche, scegli **Crea PDF**, quindi scarica e riapri il file preparato. La demo pubblica permette di provare il percorso, senza sbloccare un account a pagamento.
 
 **[Scopri Pro e i piani attuali](https://toolavio.com/pro/?lang=it)** · [Apri la demo pubblica](https://toolavio.com/pro/app/?demo=1&lang=it)
 

@@ -43,10 +43,10 @@ Ada,4.8
 Cyd,9.6
 ```
 
-1. Incolla il primo campione in **Tabella** e il secondo in **Seconda tabella**, oppure seleziona i file corrispondenti.
+1. Incolla il primo campione in **Prima tabella** e il secondo in **Seconda tabella**, oppure seleziona i file corrispondenti.
 2. Verifica che siano presenti entrambi. Gli esempi usano la virgola come delimitatore e una riga di intestazione.
 3. Avvia il confronto e controlla le righe comuni e quelle presenti in un solo input.
-4. Copia o scarica il risultato usando le azioni dello strumento.
+4. Copia o scarica il risultato. La copia contiene le righe ottenute; il download è un documento JSON con i tre gruppi di tabelle, non un file CSV.
 
 **Contenuto atteso:** Ada/4.8 è comune; Bob/7.2 compare soltanto nella prima tabella; Cyd/9.6 soltanto nella seconda.
 

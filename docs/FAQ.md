@@ -8,6 +8,8 @@
 
 Keep originals and download important results first. Follow the site's update control when you are ready, then reload an old page if needed. Preparing an update does not require clearing browser site data. If Toolavio marks an offline toolkit as outdated, prepare it again while online. Browser storage remains subject to its normal limits and is not a backup.
 
+For example, if the JSON formatter reports invalid JSON, correct the text and run it again; its input and indentation setting remain available. Download important work before a page update. A validation error is not a successful output.
+
 ## Does a documented example verify my result?
 
 No. The 203 checked examples compare specified inputs with their expected outputs. The 354 unit equations describe configured conversions rather than independent calibration. Read the actual result checks and inspect your output; the technical sheet and an example do not certify your own operation.
@@ -56,7 +58,7 @@ Only the checks actually performed, such as valid JSON syntax or a readable imag
 
 Toolavio Core remains a separate development initiative; no installable Core package is offered here. TAE is a hosted integration, not an application to install on your server.
 
-**TAE 0.3 / Toolavio 10.4:** Free5 embeds the five original PDF tools on any HTTPS website without an account or domain approval. Widget and administration support 17 languages. Registered sites retain exact-origin authorisation and activation; their catalog contains 998 compatible entries including the five defaults. Other compatible tools must be explicitly selected and saved for each site. A catalog flag does not certify every input or browser. Camera capture and photo-to-text OCR are excluded.
+**TAE 0.3.1 Build 2 / Toolavio 10.4.1 Build 2:** Free5 embeds the five original PDF tools on any HTTPS website without an account or domain approval. Widget and administration support 17 languages. Registered sites retain exact-origin authorisation and activation; their catalog contains 998 compatible entries including the five defaults. Other compatible tools must be explicitly selected and saved for each site. A catalog flag does not certify every input or browser. Camera capture and photo-to-text OCR are excluded.
 
 Start with **copy the generated code → paste it into a supported HTML area → publish the HTTPS page**. No customer-side application or database setup is needed. The [integration guide](../tae/README.md) explains the two modes, file limits and network requests. Processing engines and administration source remain private.
 

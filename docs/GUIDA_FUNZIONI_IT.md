@@ -59,6 +59,8 @@ Un esempio è applicare una pulizia CSV e convertire la tabella risultante in JS
 
 Nel workspace o in Flow, apri i dettagli dei controlli associati all'output. Leggi il tipo di controllo, non soltanto un messaggio di completamento.
 
+Nei workspace condivisi questi dettagli si chiamano **Controlli sul risultato**. Leggi la verifica effettiva e i suoi limiti, poi controlla i contenuti che ti servono: l’etichetta non è una certificazione di qualità.
+
 Un JSON con sintassi valida può contenere dati sbagliati per il tuo obiettivo; un'immagine decodificabile può essere visivamente diversa dall'originale. Proof non è una certificazione universale del significato, della fedeltà, dell'OCR, delle firme o dell'oscuramento. Per un documento importante serve anche la tua verifica.
 
 ## 5. Private Vault — conserva il lavoro localmente
@@ -105,7 +107,7 @@ L'installazione della web app non è un programma nativo separato distribuito da
 
 Toolavio Core resta un progetto di sviluppo separato; qui non è offerto un pacchetto Core installabile. TAE è un’integrazione ospitata, non un’applicazione da installare sul tuo server.
 
-**TAE 0.3 / Toolavio 10.4:** Free5 incorpora i cinque strumenti PDF originali in qualsiasi sito HTTPS senza account o autorizzazione del dominio. Widget e amministrazione supportano 17 lingue. I siti registrati conservano autorizzazione dell’esatta origine e attivazione; il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili vanno scelti e salvati esplicitamente per ciascun sito. La compatibilità a catalogo non certifica ogni input o browser. Fotocamera e OCR del testo fotografato sono esclusi.
+**TAE 0.3.1 Build 2 / Toolavio 10.4.1 Build 2:** Free5 incorpora i cinque strumenti PDF originali in qualsiasi sito HTTPS senza account o autorizzazione del dominio. Widget e amministrazione supportano 17 lingue. I siti registrati conservano autorizzazione dell’esatta origine e attivazione; il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili vanno scelti e salvati esplicitamente per ciascun sito. La compatibilità a catalogo non certifica ogni input o browser. Fotocamera e OCR del testo fotografato sono esclusi.
 
 Parti da **copia il codice generato → incollalo in un’area HTML supportata → pubblica la pagina HTTPS**. Non serve installare applicazione o database sul sito cliente. La [guida d’integrazione](../tae/README.it.md) spiega le due modalità, i limiti e le richieste di rete. Motori e codice amministrativo restano privati.
 

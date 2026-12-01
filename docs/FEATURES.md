@@ -59,6 +59,8 @@ An example is applying CSV cleanup and converting the resulting table to JSON. F
 
 In the workspace or Flow, open the check details associated with the output. Read the type of check, not just a completion message.
 
+Shared tool workspaces call these details **Result checks**. Read the actual check and its limits, then inspect the content you need; the label is not a quality certificate.
+
 Syntactically valid JSON can contain the wrong data for your goal; a decodable image can look different from its original. Proof is not universal certification of meaning, fidelity, OCR, signatures, or redaction. Important documents also require your review.
 
 ## 5. Private Vault — keep work locally
@@ -105,7 +107,7 @@ Installing the web app is not installing a separate native program distributed b
 
 Toolavio Core remains a separate development initiative; no installable Core package is offered here. TAE is a hosted integration, not an application to install on your server.
 
-**TAE 0.3 / Toolavio 10.4:** Free5 embeds the five original PDF tools on any HTTPS website without an account or domain approval. Widget and administration support 17 languages. Registered sites retain exact-origin authorisation and activation; their catalog contains 998 compatible entries including the five defaults. Other compatible tools must be explicitly selected and saved for each site. A catalog flag does not certify every input or browser. Camera capture and photo-to-text OCR are excluded.
+**TAE 0.3.1 Build 2 / Toolavio 10.4.1 Build 2:** Free5 embeds the five original PDF tools on any HTTPS website without an account or domain approval. Widget and administration support 17 languages. Registered sites retain exact-origin authorisation and activation; their catalog contains 998 compatible entries including the five defaults. Other compatible tools must be explicitly selected and saved for each site. A catalog flag does not certify every input or browser. Camera capture and photo-to-text OCR are excluded.
 
 Start with **copy the generated code → paste it into a supported HTML area → publish the HTTPS page**. No customer-side application or database setup is needed. The [integration guide](../tae/README.md) explains the two modes, file limits and network requests. Processing engines and administration source remain private.
 

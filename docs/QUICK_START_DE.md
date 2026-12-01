@@ -43,10 +43,10 @@ Ada,4.8
 Cyd,9.6
 ```
 
-1. Füge das erste Beispiel in **Tabelle**, das zweite in **Zweite Tabelle** ein oder wähle die zugehörigen Dateien.
+1. Füge das erste Beispiel in **Erste Tabelle**, das zweite in **Zweite Tabelle** ein oder wähle die zugehörigen Dateien.
 2. Prüfe, ob beide Eingaben vorhanden sind. Die Beispiele verwenden Kommas und eine Kopfzeile.
 3. Starte den Vergleich und kontrolliere gemeinsame sowie nur in einer Eingabe vorhandene Zeilen.
-4. Kopiere das Ergebnis oder lade es mit den angebotenen Funktionen herunter.
+4. Kopiere das Ergebnis oder lade es herunter. Die Kopie enthält die Ergebniszeilen; der Download ist ein JSON-Dokument mit den drei Tabellengruppen, keine CSV-Datei.
 
 **Erwarteter Inhalt:** Ada/4.8 ist gemeinsam; Bob/7.2 steht nur in der ersten Tabelle; Cyd/9.6 nur in der zweiten.
 

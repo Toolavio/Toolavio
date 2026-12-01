@@ -8,6 +8,8 @@
 
 Bewahre die Originale auf und lade wichtige Ergebnisse zuerst herunter. Nutze die Aktualisierungsfunktion der Website, wenn du bereit bist, und lade eine ältere Seite bei Bedarf neu. Ein Update erfordert nicht das Löschen der Website-Daten im Browser. Wenn Toolavio ein Offline-Paket als veraltet kennzeichnet, bereite es online erneut vor. Der Browserspeicher unterliegt weiterhin seinen normalen Grenzen und ist kein Backup.
 
+Meldet der JSON-Formatierer beispielsweise ungültiges JSON, korrigiere den Text und starte erneut; Eingabe und Einrückungseinstellung bleiben verfügbar. Lade wichtige Arbeit vor einem Seitenupdate herunter. Ein Eingabefehler ist kein erfolgreiches Ergebnis.
+
 ## Prüft ein dokumentiertes Beispiel mein Ergebnis?
 
 Nein. Die 203 geprüften Beispiele vergleichen bestimmte Eingaben mit den erwarteten Ausgaben. Die 354 Einheitengleichungen beschreiben konfigurierte Umrechnungen, keine unabhängige Kalibrierung. Lies die tatsächlich ausgeführten Prüfungen und kontrolliere deine Ausgabe: Technische Angaben und ein Beispiel bestätigen nicht deinen eigenen Vorgang.
@@ -56,7 +58,7 @@ Nur die tatsächlich ausgeführten Prüfungen, etwa gültige JSON-Syntax oder ei
 
 Toolavio Core bleibt ein separates Entwicklungsvorhaben; hier wird kein installierbares Core-Paket angeboten. TAE ist eine gehostete Integration, keine Anwendung zur Installation auf deinem Server.
 
-**TAE 0.3 / Toolavio 10.4:** Free5 bettet die fünf ursprünglichen PDF-Werkzeuge in jede HTTPS-Website ohne Konto oder Domainfreigabe ein. Widget und Verwaltung unterstützen 17 Sprachen. Registrierte Websites behalten die Freigabe ihrer genauen Origin und die Aktivierung; ihr Katalog enthält 998 kompatible Einträge einschließlich der fünf Standardwerkzeuge. Weitere kompatible Werkzeuge müssen für jede Website ausdrücklich ausgewählt und gespeichert werden. Die Katalogkennzeichnung zertifiziert nicht jede Eingabe oder jeden Browser. Kameraaufnahme und Texterkennung aus Fotos sind ausgeschlossen.
+**TAE 0.3.1 Build 2 / Toolavio 10.4.1 Build 2:** Free5 bettet die fünf ursprünglichen PDF-Werkzeuge in jede HTTPS-Website ohne Konto oder Domainfreigabe ein. Widget und Verwaltung unterstützen 17 Sprachen. Registrierte Websites behalten die Freigabe ihrer genauen Origin und die Aktivierung; ihr Katalog enthält 998 kompatible Einträge einschließlich der fünf Standardwerkzeuge. Weitere kompatible Werkzeuge müssen für jede Website ausdrücklich ausgewählt und gespeichert werden. Die Katalogkennzeichnung zertifiziert nicht jede Eingabe oder jeden Browser. Kameraaufnahme und Texterkennung aus Fotos sind ausgeschlossen.
 
 Beginne mit **generierten Code kopieren → in einen unterstützten HTML-Bereich einfügen → HTTPS-Seite veröffentlichen**. Beim Website-Kunden ist keine Anwendungs- oder Datenbankinstallation erforderlich. Die [Integrationsanleitung](../tae/README.de.md) erklärt beide Betriebsarten, Dateigrenzen und Netzwerkanfragen. Verarbeitungsmodule und Verwaltungscode bleiben privat.
 

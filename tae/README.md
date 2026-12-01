@@ -1,10 +1,21 @@
 # Toolavio Action Engine — website integration guide
 
-**Toolavio 10.4.0 Build 1 / TAE 0.3.0 Build 1. Published: 2026-12-01T02:55:53.922Z (UTC).** See [official Updates](https://toolavio.com/en/updates.html).
+**Toolavio 10.4.1 Build 2 / TAE 0.3.1 Build 2. Published: 2026-12-01T10:22:59.013Z (UTC).** See [official Updates](https://toolavio.com/en/updates.html).
 
 **English — main** · [Italiano](README.it.md) · [Deutsch](README.de.md)
 
 [Open Toolavio TAE](https://toolavio.com/tae/?lang=en) or the [main Toolavio catalog](https://toolavio.com/en/). This client guide explains the public integration code; it does not distribute the private application, processing engines or an administrator account.
+
+[Use the five tools now](#use-now) · [Add them to your website](#copy-installation) · [Request more tools](#additional-tools)
+
+<a id="use-now"></a>
+## Use the five tools now
+
+1. Open [Toolavio TAE](https://toolavio.com/tae/?lang=en) and choose one of the five PDF tasks below. No account is needed.
+2. Choose your PDFs, then set the pages, order or rotation needed for that task. For Merge PDFs, choose at least two files.
+3. Press the main action button, inspect the result and choose **Download PDF**. Reopen the download and check its pages. Your original files stay unchanged.
+
+Search and category filters are optional; the five Free tasks stay directly available. Inside an embedded widget, **Back to Toolavio** opens a new tab so the current widget stays open. It does not create an account or activate extra tools.
 
 ## Five free PDF tools
 
@@ -20,11 +31,12 @@ Free5 mode embeds all five original PDF tools on any HTTPS website, without a To
 
 These five operations manipulate PDF pages without converting them into page images. They do not add a PDF watermark. Keep the originals and inspect the output.
 
+<a id="copy-installation"></a>
 ## Copy the free integration code
 
-1. Open the [TAE code generator](https://toolavio.com/tae/?lang=en), choose the widget language and first tool, and copy the complete code.
-2. Paste both the container and script into your website’s supported custom HTML area. Allow scripts and frames from Toolavio.
-3. Publish the HTTPS page, reopen it outside the editor and try a small fictional PDF. Keep the original and inspect the download.
+1. **Copy.** Open the [TAE code generator](https://toolavio.com/tae/?lang=en), choose the widget language and first tool, and copy the complete code.
+2. **Paste.** Add both the container and script to your CMS’s supported custom HTML area. Use a block that executes JavaScript, not a text, Markdown or code-display block. Keep both `<div>` and `<script>` on the saved page. Allow Toolavio scripts and frames.
+3. **Publish and try.** Save or publish the HTTPS page, reopen it outside the editor and try a small fictional PDF. Keep the original and inspect the download.
 
 You do not install the application or set up a customer database. Free5 needs an HTTPS page that permits the Toolavio script and frame. Other compatible tools require a registered installation and explicit per-site selection.
 
@@ -40,6 +52,7 @@ You do not install the application or set up a customer database. Free5 needs an
 
 The generator is on Toolavio's public page, not inside the customer widget. If automatic copying is unavailable, the code is selected for manual copying. Place the actual script in the page, not escaped HTML text, `file:` or a chat preview.
 
+<a id="additional-tools"></a>
 ## Additional tools: registered installation
 
 The registered catalog contains **1,000 entries, of which 998 are marked compatible with the embedded runtime**. The five original PDF tools are included in those 998 and remain the only defaults. Other compatible tools must be explicitly selected and saved for each site by its dedicated Toolavio operator. Catalog compatibility is not independent certification of every function, document, browser or language. Camera capture and photo-to-text OCR are excluded from this embedded update.
@@ -63,6 +76,8 @@ The hosting page must use HTTPS and permit scripts and embedded frames from `htt
 
 CMS permissions, consent settings and page builders may remove scripts or require their supported custom-code area. Check the saved, published page, not only an editor preview. Universal WordPress, Shopify or physical-device compatibility is not claimed. For a dynamically removed widget, dispatch `tae:destroy` on its container before removing it to release the loader's listeners.
 
+If your CMS removes the script or does not allow JavaScript in that area, use its supported custom-code feature or ask the site administrator. A loader that never runs cannot display its own error message. You can instead add a normal link: [Open the free PDF tools on Toolavio](https://toolavio.com/tae/?lang=en). That link opens Toolavio; it does not embed the widget.
+
 ## Use, privacy and limits
 
 Choose a tool → select its input → set the operation → run → inspect → download. Changing pages, order or rotation invalidates the previous native PDF result. File reuse depends on the selected tool and input type. An available Cancel action stops its active job; check the result independently before use.
@@ -71,7 +86,7 @@ For the **five native PDF tools**, the limits are **10 files, 64 MiB combined an
 
 The five PDF operations process contents, filenames and results locally without uploading them for processing. The browser still requests the loader, frame, libraries and technical configuration/authorisation from Toolavio. For an embed, those requests include its HTTPS parent origin and applicable tool ID; registered mode also uses the public site ID. Normal connection metadata reaches Toolavio and its hosting provider. Parent-frame messages carry readiness/size information, not PDF contents. Do not claim that no data is transmitted.
 
-Free widget requests can contribute to Toolavio’s site-level statistics: the browser-declared HTTPS origin, first and last activity and estimated counts deduplicated into five-minute windows. These do not identify people or certify installations. No file data, visitor IP addresses or cookie identifiers are stored in those counters; DNT and GPC signals are respected. Origins inactive for 90 days are excluded from statistics, with progressive technical cleanup during checks. Collection starts with the hosted update, not retroactively. A database or collection failure does not block the five free operations.
+Free widget requests can contribute to Toolavio’s site-level statistics: the browser-declared HTTPS origin, first and last activity and estimated counts deduplicated into five-minute windows. These do not identify people or certify installations. No file data, visitor IP addresses or cookie identifiers are stored in those counters; DNT and GPC signals are respected. Origins inactive for 90 days are excluded from statistics, with progressive technical cleanup during checks. Activity from before the counter was introduced is not reconstructed. A database or collection failure does not block the five free operations.
 
 TAE requires an Internet connection and is separate from the main platform's offline packs. The host website's own services and privacy policy also apply. Read the [privacy information](https://toolavio.com/en/privacy.html).
 
@@ -82,4 +97,4 @@ TAE requires an Internet connection and is separate from the main platform's off
 3. Check connectivity, script/frame policy and CMS sanitisation, then retry. Do not remove access controls or use a different mode to disguise a refused registered installation.
 4. For a rejected PDF, read the specific reason and test a small fictional PDF. Reopen downloads to check page count, order, content and rotations.
 
-Contact your operator or [contact@toolavio.com](mailto:contact@toolavio.com) with the public page URL, mode and non-sensitive reproduction steps. Include a public site ID only for registered mode. Never publish credentials, customer documents or private software archives. Successful standalone use does not certify a particular customer's integration.
+Contact your operator or [contact@toolavio.com](mailto:contact@toolavio.com) with the public page URL, mode and non-sensitive reproduction steps. Include the public integration snippet actually saved by the CMS, the browser/device and the visible message or screenshot. Do not include passwords, login links or customer files. Include a public site ID only for registered mode. Never publish credentials, customer documents or private software archives. Successful standalone use does not certify a particular customer's integration.

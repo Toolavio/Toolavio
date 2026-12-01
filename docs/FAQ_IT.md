@@ -8,6 +8,8 @@
 
 Conserva gli originali e scarica prima i risultati importanti. Quando sei pronto, usa il comando di aggiornamento del sito e ricarica una vecchia pagina se necessario. L'aggiornamento non richiede di cancellare i dati del sito nel browser. Se Toolavio segnala un pacchetto offline non aggiornato, preparalo nuovamente mentre sei online. Lo spazio del browser conserva i propri limiti e non è un backup.
 
+Per esempio, se il formattatore JSON segnala un JSON non valido, correggi il testo ed esegui di nuovo: input e impostazione dell’indentazione restano disponibili. Scarica il lavoro importante prima di aggiornare la pagina. Un errore di validazione non è un risultato riuscito.
+
 ## Un esempio documentato verifica il mio risultato?
 
 No. I 203 esempi controllati confrontano input specifici con i relativi risultati attesi. Le 354 equazioni delle unità descrivono le conversioni configurate, non una calibrazione indipendente. Leggi i controlli effettivi e verifica il tuo output: la scheda tecnica e un esempio non certificano la tua operazione.
@@ -56,7 +58,7 @@ Soltanto le verifiche effettivamente eseguite, per esempio la sintassi JSON vali
 
 Toolavio Core resta un progetto di sviluppo separato; qui non è offerto un pacchetto Core installabile. TAE è un’integrazione ospitata, non un’applicazione da installare sul tuo server.
 
-**TAE 0.3 / Toolavio 10.4:** Free5 incorpora i cinque strumenti PDF originali in qualsiasi sito HTTPS senza account o autorizzazione del dominio. Widget e amministrazione supportano 17 lingue. I siti registrati conservano autorizzazione dell’esatta origine e attivazione; il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili vanno scelti e salvati esplicitamente per ciascun sito. La compatibilità a catalogo non certifica ogni input o browser. Fotocamera e OCR del testo fotografato sono esclusi.
+**TAE 0.3.1 Build 2 / Toolavio 10.4.1 Build 2:** Free5 incorpora i cinque strumenti PDF originali in qualsiasi sito HTTPS senza account o autorizzazione del dominio. Widget e amministrazione supportano 17 lingue. I siti registrati conservano autorizzazione dell’esatta origine e attivazione; il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili vanno scelti e salvati esplicitamente per ciascun sito. La compatibilità a catalogo non certifica ogni input o browser. Fotocamera e OCR del testo fotografato sono esclusi.
 
 Parti da **copia il codice generato → incollalo in un’area HTML supportata → pubblica la pagina HTTPS**. Non serve installare applicazione o database sul sito cliente. La [guida d’integrazione](../tae/README.it.md) spiega le due modalità, i limiti e le richieste di rete. Motori e codice amministrativo restano privati.
 

@@ -12,9 +12,9 @@ This public repository contains user guides, fictional examples, and an integrat
 
 ## Current release
 
-**Toolavio 10.4.0 · Build 1 and TAE 0.3.0 · Build 1. Published: 2026-12-01T02:55:53.922Z (UTC).** [Read the official release notes](https://toolavio.com/en/updates.html).
+**Toolavio 10.4.1 · Build 2 and TAE 0.3.1 · Build 2. Published: 2026-12-01T10:22:59.013Z (UTC).** [Read the official release notes](https://toolavio.com/en/updates.html).
 
-This update improves search recovery, Pro plan selection and PDF download controls, and expands TAE website integration. Five Free PDF tools work on HTTPS sites without an account or domain approval. Registered installations can explicitly enable additional compatible tools. The widget and dedicated administration support 17 languages.
+This update makes common tasks easier to find and complete: quick actions are separated from optional advanced features, tool forms and result actions are clearer, and PDF Studio explains the create-then-download step. It also corrects input validation, text/date conversions, search and cached resources. Free5 stays five public PDF tools; registered extras still require explicit per-site selection.
 
 Selected tool pages also retain **203 examples checked with their processing engines** and **354 equations derived from configured unit conversions**. These checks cover stated inputs and configured relations; they do not certify every operation or independently calibrate conversions. Save important results before updating an already open page.
 
@@ -46,6 +46,8 @@ Search and Universal Drop help find a compatible operation. Flow connects suppor
 ## Toolavio Pro
 
 Pro provides a dedicated document workspace and PDF Studio for supported page organization, text and visible-signature additions, annotations, templates, and document workflows.
+
+In PDF Studio, make your changes, choose **Create PDF**, then download and reopen the prepared file. The public demo is a separate way to try the workflow; it does not unlock a paid account.
 
 **[Explore Pro and current plans](https://toolavio.com/pro/?lang=en)** · [Open the public demo](https://toolavio.com/pro/app/?demo=1&lang=en)
 
