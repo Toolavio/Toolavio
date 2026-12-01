@@ -12,13 +12,11 @@ Questo repository pubblico contiene guide, esempi inventati e un loader d'integr
 
 ## Versione attuale
 
-**Toolavio 10.3.0 · Build 1 e TAE 0.2.0 · Build 1** sono disponibili su Toolavio.com. **Pubblicazione: 30 novembre 2026, ore 21:15 UTC.** [Leggi le note ufficiali](https://toolavio.com/it/updates.html).
+**Toolavio 10.4.0 · Build 1 e TAE 0.3.0 · Build 1. Pubblicazione: 2026-12-01T02:55:53.922Z (UTC).** [Leggi le note ufficiali](https://toolavio.com/it/updates.html).
 
-L’aggiornamento semplifica l’installazione TAE: l’operatore dedicato autorizza esplicitamente l’esatta origine HTTPS e attiva il sito, senza record DNS. Puoi provare i cinque strumenti PDF online senza configurare un dominio. L’operatore può preparare una bozza email con il codice ed eliminare definitivamente un sito dopo conferma. Nessuna email viene inviata automaticamente.
+L’aggiornamento migliora il recupero della ricerca, la selezione del piano Pro e i comandi di download PDF, ed estende l’integrazione TAE. Cinque strumenti PDF Free funzionano sui siti HTTPS senza account o autorizzazione del dominio. Le installazioni registrate possono abilitare esplicitamente altri strumenti compatibili. Widget e amministrazione dedicata supportano 17 lingue.
 
-La piattaforma conserva anche spiegazioni di strumenti selezionati con input completi e risultati attesi: **203 esempi controllati con i rispettivi motori**, oltre a **354 equazioni ricavate dalle conversioni di unità configurate**. Sono verifiche diverse: non certificano ogni operazione e non costituiscono una calibrazione indipendente delle conversioni.
-
-I collegamenti del footer sono raggruppati per la navigazione, compresi TAE e la sua amministrazione protetta separata. TAE conserva cinque operazioni locali sulle pagine PDF; l'autorizzazione delle installazioni richiede una connessione. Salva i risultati importanti prima di ricaricare una pagina già aperta dopo un aggiornamento.
+Le pagine selezionate conservano anche **203 esempi controllati con i rispettivi motori** e **354 equazioni ricavate dalle conversioni di unità configurate**. Questi controlli riguardano input dichiarati e relazioni configurate: non certificano ogni operazione né calibrano indipendentemente le conversioni. Salva i risultati importanti prima di aggiornare una pagina già aperta.
 
 ## Completa un'operazione
 
@@ -53,13 +51,25 @@ Pro offre un'area documenti dedicata e PDF Studio per organizzare pagine, aggiun
 
 La demo non concede l'accesso a pagamento. Le firme visibili non sono firme digitali qualificate. Aggiungere testo non significa riscrivere ogni testo già presente nel PDF. Controlla i rilevamenti di dati sensibili e le esportazioni importanti. Piani, requisiti dell'account e condizioni restano sul sito Toolavio.com.
 
-## Toolavio Action Engine — strumenti nel tuo sito
 
-Il servizio [Toolavio Action Engine](https://toolavio.com/tae/?lang=it) permette di **unire, estrarre, eliminare, ruotare e riordinare pagine PDF**. Un sito autorizzato può incorporare gli strumenti mediante il codice fornito dall'operatore Toolavio dedicato. Ogni installazione richiede l’autorizzazione esplicita dell’esatta origine HTTPS da parte dell’operatore e l’attivazione; il percorso non richiede modifiche DNS.
+## Toolavio TAE — strumenti sul tuo sito
 
-**[Leggi la guida d'integrazione](tae/README.it.md)** · [Guarda l'esempio con segnaposto](tae/example.html)
+Scegli la modalità adatta:
 
-L'interfaccia TAE supporta inglese, italiano e tedesco, un ambito distinto dalle 17 lingue della piattaforma. Il loader è pubblico; motori PDF, codice amministrativo e materiali di distribuzione non vengono pubblicati qui. Toolavio Core rimane un progetto separato: questo repository non offre un pacchetto Core installabile.
+- **Free5:** unisci, estrai, elimina, ruota e riordina pagine PDF su qualsiasi sito HTTPS, senza account, ID sito o autorizzazione del dominio. Tutti e cinque gli strumenti restano disponibili; puoi scegliere lo strumento iniziale e la lingua del widget.
+- **Installazione registrata:** l’operatore dedicato autorizza l’esatta origine HTTPS e attiva il sito. Il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili richiedono selezione e salvataggio espliciti per quel sito; il codice Free non li sblocca. Il conteggio non certifica ogni input, browser o operazione. Fotocamera e OCR del testo fotografato sono esclusi da questo catalogo incorporato.
+
+**[Guida d’installazione](tae/README.it.md)** · [Esempio di codice Free5](tae/example.html) · [Apri il generatore](https://toolavio.com/tae/?lang=it)
+
+### Free5 in tre passi
+
+1. Apri il generatore, scegli lingua e strumento iniziale e copia il codice completo.
+2. Incolla contenitore e script nell’area HTML personalizzato supportata dal tuo sito. Consenti script e iframe Toolavio.
+3. Pubblica la pagina HTTPS, riaprila fuori dall’editor e prova un piccolo PDF inventato. Conserva l’originale e controlla il download.
+
+Non devi installare applicazione o database sul sito cliente. Permessi del CMS e regole di sicurezza restano necessari. Loader e guide per il cliente sono pubblici; motori, server e codice amministrativo restano privati. Un account Pro non concede accesso amministrativo e copiare il codice Free non crea pagamenti automatici.
+
+I contenuti dei file sono elaborati localmente; caricamento delle risorse e controlli di accesso usano comunque la rete. Il pannello protetto delle statistiche Free mostra origini HTTPS dichiarate dal browser, prima/ultima attività e stime aggregate per finestre di cinque minuti, non persone o installazioni certificate. La guida spiega campi raccolti, DNT/GPC e regola dei 90 giorni di inattività. Toolavio Core resta un progetto separato: qui non è fornito un pacchetto Core installabile.
 
 ## File, privacy e uso offline
 

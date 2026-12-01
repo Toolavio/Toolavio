@@ -1,91 +1,85 @@
-# Toolavio Action Engine — PDF integration guide
+# Toolavio Action Engine — website integration guide
+
+**Toolavio 10.4.0 Build 1 / TAE 0.3.0 Build 1. Published: 2026-12-01T02:55:53.922Z (UTC).** See [official Updates](https://toolavio.com/en/updates.html).
 
 **English — main** · [Italiano](README.it.md) · [Deutsch](README.de.md)
 
-Embed five PDF tools in an authorized website. [Open the hosted TAE workspace](https://toolavio.com/tae/?lang=en), or use the [main Toolavio catalog](https://toolavio.com/en/).
+[Open Toolavio TAE](https://toolavio.com/tae/?lang=en) or the [main Toolavio catalog](https://toolavio.com/en/). This client guide explains the public integration code; it does not distribute the private application, processing engines or an administrator account.
 
-The hosted service is available. Embedding still requires a configured, operator-authorised, active installation for your exact website origin. This guide is for the website owner receiving the integration code. It does not provide the PDF engines, administration application, or a self-hosted package. Current product releases are recorded in [Toolavio Updates](https://toolavio.com/en/updates.html); this documentation is not a software release.
+## Five free PDF tools
 
-## Module version and sign-in
+Free5 mode embeds all five original PDF tools on any HTTPS website, without a Toolavio account, site registration or domain approval.
 
-This guide covers **TAE 0.2.0 · Build 1** with **Toolavio 10.3.0 · Build 1**. The official Updates link above records published product changes.
-
-The platform footer links to TAE and TAE Admin. TAE Admin uses a separate protected sign-in for the designated operator; a Toolavio Pro account does not grant TAE administration access. A website owner receiving the generated embed code does not need that administrator login. The TAE interface supports English, Italian and German and shows its module version separately from the platform version.
-
-## Supported tools
-
-| Tool | Result | Optional `data-tool` |
+| Tool | Result | Optional first tool, `data-tool` |
 | --- | --- | --- |
-| Merge PDFs | One PDF with documents in the selected order. | `merge-pdf` |
-| Extract pages | A PDF containing the selected pages. | `extract-pdf` |
+| Merge PDFs | One PDF with documents in the chosen order. | `merge-pdf` |
+| Extract pages | A PDF with the selected pages, in the specified order. | `extract-pdf` |
 | Remove pages | A PDF without the specified pages. | `remove-pdf` |
 | Rotate pages | A PDF with the chosen page rotations. | `rotate-pdf` |
 | Reorder pages | A PDF in the specified page order. | `reorder-pdf` |
 
-These operations manipulate PDF pages without converting them into page images. Compression, OCR, redaction, image conversion, and rewriting existing text are outside this TAE scope. The main Toolavio platform has its own broader catalog.
+These five operations manipulate PDF pages without converting them into page images. They do not add a PDF watermark. Keep the originals and inspect the output.
 
-## Before you embed
+## Copy the free integration code
 
-Ask your designated Toolavio operator to enable the required tools and explicitly authorise and activate the installation for the exact HTTPS origin. The new flow requires no DNS change or automated ownership proof. The operator is responsible for granting access; adding an address does not approve it automatically. A different scheme, hostname, or port is a different origin. Adding `www` is not automatically covered.
+1. Open the [TAE code generator](https://toolavio.com/tae/?lang=en), choose the widget language and first tool, and copy the complete code.
+2. Paste both the container and script into your website’s supported custom HTML area. Allow scripts and frames from Toolavio.
+3. Publish the HTTPS page, reopen it outside the editor and try a small fictional PDF. Keep the original and inspect the download.
 
-The operator supplies the generated code after activation. Website owners do not need an administrator password to embed the tools. For installation access, contact the operator who provided your code or [contact@toolavio.com](mailto:contact@toolavio.com).
+You do not install the application or set up a customer database. Free5 needs an HTTPS page that permits the Toolavio script and frame. Other compatible tools require a registered installation and explicit per-site selection.
 
-Existing unexpired authorisations remain usable until their recorded expiry. Expired or pending addresses are not automatically granted access. New operator authorisations have no separate domain-verification expiry, although the operator can set an optional installation expiry.
+```html
+<div id="toolavio-free"></div>
+<script src="https://toolavio.com/tae/embed.js" data-mode="free" data-container="toolavio-free" data-lang="en" async></script>
+```
 
-You can first **Try without a domain** by opening the hosted TAE workspace linked above. It offers the existing five PDF tools on Toolavio without creating an installation or granting permission to embed on another site.
+- `data-mode="free"` selects Free5. Do not add a site ID or administrator credentials.
+- `data-container` must match the container ID. Use distinct matching IDs for multiple widgets.
+- `data-lang` supports `en`, `de`, `it`, `es`, `fr`, `pt`, `nl`, `pl`, `tr`, `ru`, `ja`, `zh`, `ar`, `hi`, `id`, `ko`, `sq`; an unsupported value falls back to English.
+- `data-tool` is optional and accepts the five IDs in the table. It changes the first displayed tool; **all five remain available**. Omitting it starts with Merge PDFs.
 
-The operator can use **Prepare email** to provide the instructions and complete public snippet. It is a draft reviewed and sent manually in their own email app, with a copy fallback for long messages. Toolavio does not automatically email it or ask you to include administrator credentials.
+The generator is on Toolavio's public page, not inside the customer widget. If automatic copying is unavailable, the code is selected for manual copying. Place the actual script in the page, not escaped HTML text, `file:` or a chat preview.
 
-## Add the generated code
+## Additional tools: registered installation
 
-Place the container and script where the tools should appear. Use the code supplied for your installation. The placeholder below is deliberately not an active site ID:
+The registered catalog contains **1,000 entries, of which 998 are marked compatible with the embedded runtime**. The five original PDF tools are included in those 998 and remain the only defaults. Other compatible tools must be explicitly selected and saved for each site by its dedicated Toolavio operator. Catalog compatibility is not independent certification of every function, document, browser or language. Camera capture and photo-to-text OCR are excluded from this embedded update.
+
+Ask the operator to authorise your exact HTTPS origin and activate the registered installation. No DNS ownership check is required; this is an explicit access decision. A different scheme, hostname or port is a different origin, and `www` is not included automatically. A Toolavio Pro account does not grant administrator access.
+
+Use the registered code supplied by the operator. This placeholder is deliberately not an active site ID:
 
 ```html
 <div id="toolavio-action"></div>
-<script
-  src="https://toolavio.com/tae/embed.js"
-  data-container="toolavio-action"
-  data-site-id="REPLACE_WITH_SITE_ID_FROM_OPERATOR"
-  data-lang="en"
-  data-tool="merge-pdf"
-  async>
-</script>
+<script src="https://toolavio.com/tae/embed.js" data-container="toolavio-action" data-site-id="REPLACE_WITH_SITE_ID_FROM_OPERATOR" data-lang="en" async></script>
 ```
 
-- `data-container` names the existing container. Use a unique ID for each instance.
-- `data-site-id` is the installation's **public identifier**, not a password. It does not authorize another origin.
-- `data-lang` supports `en`, `it`, and `de`; the default is English.
-- `data-tool` is optional. It selects an enabled tool from the table; it cannot enable a disabled tool.
+`data-site-id` is a public installation identifier, not a password. Without `data-mode="free"`, this code uses the registered installation and only its enabled tools. An optional `data-tool` must identify an enabled tool. Registered and Free5 code are distinct: a denied or deleted registered installation does not silently fall back to Free5, and free code does not automatically unlock extras.
 
-Serve the page over HTTPS, not as `file:` or a chat preview. The snippet needs your authorized installation before it can process files. Do not change the public loader to bypass an access refusal.
+The operator can provide instructions through **Prepare email**, which creates a draft for manual review and sending in their own mail app; a copy fallback is available. Toolavio does not automatically send the message. Suspension, expiry, tool changes or **Delete site** affect the registered code at subsequent access checks. Deletion removes the installation and its origins while retaining the customer and audit history. These controls do not revoke the separate public Free5 mode or erase downloaded files.
 
-If the host uses Content Security Policy, permit the Toolavio origin for the script and frame using the site's existing policy. Do not replace the policy with an unrestricted one. CMS script restrictions, consent systems, and page builders can require additional configuration. No universal WordPress or Shopify compatibility is claimed.
+## HTTPS, CMS and security policy
 
-## Use the embedded workspace
+The hosting page must use HTTPS and permit scripts and embedded frames from `https://toolavio.com`. In an existing Content Security Policy, allow that origin in the relevant `script-src` and `frame-src` directives without replacing the site's policy with an unrestricted one. The iframe has its own policy for its resources, local Workers and processing modules. Keep the loader's sandbox intact; do not embed the administration panel.
 
-Choose a tool → select the PDF files → set pages or rotation → run → inspect → download.
+CMS permissions, consent settings and page builders may remove scripts or require their supported custom-code area. Check the saved, published page, not only an editor preview. Universal WordPress, Shopify or physical-device compatibility is not claimed. For a dynamically removed widget, dispatch `tae:destroy` on its container before removing it to release the loader's listeners.
 
-Changing compatible operations can reuse the selected files. Keep the originals and inspect important exports. Cancellation stops an active job where the interface offers it; completed files already downloaded remain under your control.
+## Use, privacy and limits
 
-## Files, requests, and limits
+Choose a tool → select its input → set the operation → run → inspect → download. Changing pages, order or rotation invalidates the previous native PDF result. File reuse depends on the selected tool and input type. An available Cancel action stops its active job; check the result independently before use.
 
-PDF contents, filenames, and generated results are processed locally; they are not sent to Toolavio by the PDF operation or the loader's parent-frame messages. The browser requests scripts, libraries, the frame, and installation authorization from Toolavio. TAE therefore requires a connection and is separate from the main platform's offline packs. The host website's own services and privacy policy also apply.
+For the **five native PDF tools**, the limits are **10 files, 64 MiB combined and 300 pages**. Other catalog tools have their own input types and limits; these PDF limits do not describe the entire catalog. Corrupt PDFs and detected encryption, interactive forms or signature permissions can be rejected. Detection is not universal signature validation, and preservation of every bookmark, attachment, annotation, metadata field or special PDF structure is not guaranteed.
 
-Limits are **10 files, 64 MiB combined, and 300 pages**. Corrupt files and detected encryption, interactive forms, or signature permissions can be rejected. Detection is not universal cryptographic signature validation. Preservation of bookmarks, attachments, annotations, metadata, signatures, and every special PDF structure is not guaranteed. Technical checks do not replace review of content or appearance.
+The five PDF operations process contents, filenames and results locally without uploading them for processing. The browser still requests the loader, frame, libraries and technical configuration/authorisation from Toolavio. For an embed, those requests include its HTTPS parent origin and applicable tool ID; registered mode also uses the public site ID. Normal connection metadata reaches Toolavio and its hosting provider. Parent-frame messages carry readiness/size information, not PDF contents. Do not claim that no data is transmitted.
 
-## When the tools do not open
+Free widget requests can contribute to Toolavio’s site-level statistics: the browser-declared HTTPS origin, first and last activity and estimated counts deduplicated into five-minute windows. These do not identify people or certify installations. No file data, visitor IP addresses or cookie identifiers are stored in those counters; DNT and GPC signals are respected. Origins inactive for 90 days are excluded from statistics, with progressive technical cleanup during checks. Collection starts with the hosted update, not retroactively. A database or collection failure does not block the five free operations.
 
-1. Confirm the page uses the exact authorized HTTPS origin and the generated site ID.
-2. Ask the operator whether the installation is active and the selected tool enabled.
-3. Check the connection and the host's script/frame policy, then retry initialization.
-4. If a PDF is rejected, read the displayed reason and test a small fictional PDF before sharing a report.
+TAE requires an Internet connection and is separate from the main platform's offline packs. The host website's own services and privacy policy also apply. Read the [privacy information](https://toolavio.com/en/privacy.html).
 
-Suspension or tool changes take effect at subsequent access checks. The operator can also **Delete site**, after confirming the installation and addresses. This removes its configuration and authorised origins permanently, preserving the client and activity history; the old code is refused at subsequent checks. Cancel leaves it unchanged. These actions do not erase files already downloaded. Do not treat domain authorization as DRM or the public site ID as a secret.
+## Troubleshooting and help
 
-The loader checks the message origin, iframe window, and instance channel for ready/resize messages. It does not expose PDF contents through that protocol. For applications that remove an embed dynamically, dispatch `tae:destroy` on its container before removing it to release the loader's listeners.
+1. For Free5, check HTTPS, `data-mode="free"`, the matching container and the absence of `data-site-id`.
+2. For registered code, check the exact authorised origin, active installation, expiry and enabled tools with the operator.
+3. Check connectivity, script/frame policy and CMS sanitisation, then retry. Do not remove access controls or use a different mode to disguise a refused registered installation.
+4. For a rejected PDF, read the specific reason and test a small fictional PDF. Reopen downloads to check page count, order, content and rotations.
 
-## Scope and help
-
-This guide documents the published five-tool scope. It does not certify every PDF, browser, physical device, or customer CMS. A successful standalone operation is not proof that a specific customer's site is correctly configured; verify that integration separately with fictional documents.
-
-Read the [privacy information](https://toolavio.com/en/privacy.html) and [official updates](https://toolavio.com/en/updates.html). Send private installation questions to your operator or [contact@toolavio.com](mailto:contact@toolavio.com). Never post credentials, customer documents, or private software archives publicly. The public loader does not grant rights to Toolavio's private engines.
+Contact your operator or [contact@toolavio.com](mailto:contact@toolavio.com) with the public page URL, mode and non-sensitive reproduction steps. Include a public site ID only for registered mode. Never publish credentials, customer documents or private software archives. Successful standalone use does not certify a particular customer's integration.

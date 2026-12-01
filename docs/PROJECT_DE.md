@@ -87,7 +87,7 @@ Bei Werkzeugen mit lokaler Verarbeitung werden **Dateiinhalte im Browser verarbe
 
 Davon zu unterscheiden sind Verbindungen zum Laden der Website, Bibliotheken, Ressourcen oder Kontodienste. Lokale Verarbeitung bedeutet nicht, dass jede Funktion ohne Verbindung verfügbar ist.
 
-Für die Offline-Nutzung müssen Ressourcen zuvor online vorbereitet werden. Lokal gespeicherte Dateien hängen vom Browser ab und können durch das Löschen von Website-Daten oder die Freigabe von Gerätespeicher verloren gehen. Lokaler Arbeitsspeicher für Projekte ersetzt kein Backup.
+Für die Offline-Nutzung müssen Ressourcen zuvor online vorbereitet werden. Lokal gespeicherte Dateien hängen vom Browser ab und können durch das Löschen von Website-Daten oder die Freigabe von Gerätespeicher verloren gehen. Lokaler Browserspeicher für Projekte ersetzt kein Backup.
 
 Einen Werkzeug- oder Ablauf-Link zu teilen ist etwas anderes, als ein Ergebnis zu teilen. Eine Datei darf nur auf ausdrückliche Entscheidung der nutzenden Person geteilt werden.
 
@@ -117,8 +117,8 @@ Das Ziel ist Vielfalt ohne Verwirrung: Viele Möglichkeiten stehen bereit, sicht
 | --- | --- | --- |
 | **Toolavio.com** | Die Plattform für die Nutzung im Browser. | Auf der offiziellen Website verfügbar. |
 | **Toolavio Core** | Projekt zur Trennung bestehender Verarbeitungsmodule in wiederverwendbare Komponenten. | Eigenständige Extraktion und Distribution müssen noch fertiggestellt und geprüft werden. |
-| **Toolavio Action Engine (TAE)** | Gehostete PDF-Werkzeuge für autorisierte Website-Integrationen. | Fünf PDF-Seitenoperationen unter `/tae/`; jede einbettende Website benötigt die ausdrückliche Freigabe durch den Operator und die Aktivierung. |
-| **Toolavio Action** | Kundenorientierter Name der TAE-Integration. | Derselbe gehostete Umfang mit fünf Werkzeugen, keine separat herunterladbare Anwendung. |
+| **Toolavio Action Engine (TAE)** | Gehostete Werkzeuge zur Website-Integration. | Free5 für HTTPS-Websites; registrierte Installationen können weitere kompatible Werkzeuge ausdrücklich aktivieren. |
+| **Toolavio Action** | Kundenorientierter Name der TAE-Integration. | Derselbe gehostete Dienst, keine separat herunterladbare Anwendung. |
 
 ### Toolavio Core
 
@@ -126,17 +126,23 @@ Core soll die Operationen von den Seiten trennen, die sie darstellen, ohne unabh
 
 Zunächst sind **CSV, TSV und JSON** vorgesehen: ein klar abgegrenztes, dokumentiertes und außerhalb der Website prüfbares Modul. Anschließend sollen geeignete Komponenten sowohl in der Hauptplattform als auch in autorisierten Integrationen wiederverwendet werden.
 
-Diese Vorstellung verteilt weder einen extrahierten Core noch eine installierbare Bibliothek oder ein funktionsfähiges SDK.
+Dieses Repository bietet den öffentlichen TAE-Integrationsloader und Kundenanleitungen, keine eigenständige Core-Bibliothek und kein SDK der Verarbeitungsmodule.
 
 ### Toolavio Action Engine
 
-Der gehostete Dienst unter **`https://toolavio.com/tae/`** kann PDF-Seiten zusammenführen, extrahieren, entfernen, drehen und neu ordnen. Autorisierte Websites verwenden einen kurzen Code, den der zuständige Operator nach ausdrücklicher Freigabe des genauen HTTPS-Ursprungs und Aktivierung der Installation bereitstellt. Diese Verwaltungsfreigabe weist keinen Domainbesitz nach und erlaubt keine anderen Ursprünge.
+**TAE 0.3 / Toolavio 10.4** bietet zwei klare Installationsarten. Free5 ermöglicht das Zusammenführen, Extrahieren, Entfernen, Drehen und Neuordnen von PDF-Seiten auf jeder HTTPS-Website ohne Konto oder Domainfreigabe. Eine registrierte Installation wird vom zuständigen Operator für ihre genaue HTTPS-Origin freigegeben und aktiviert. Die 998 kompatiblen Katalogeinträge enthalten die fünf Standardwerkzeuge; weitere kompatible Werkzeuge erfordern eine ausdrückliche Auswahl pro Website. Das zertifiziert nicht jede Eingabe, jeden Browser oder jede Operation. Widget und Verwaltung nutzen 17 Sprachen.
 
-PDF-Inhalte und Ergebnisse werden lokal verarbeitet. Ressourcen und Installationsfreigaben benötigen Serveranfragen; TAE ist kein Offline-Paket. Websites werden zentral verwaltet, ohne die Werkzeuge für jeden Kunden neu zu bauen. Hier werden keine neuen Preise, Abonnements oder universelle CMS-Kompatibilität zugesagt.
+PDF-Inhalte und Ergebnisse werden lokal verarbeitet. Ressourcen und technische Zugriffsprüfungen benötigen weiterhin eine Verbindung; TAE ist kein Offline-Paket. Die geschützte Verwaltung zeigt vom Browser gemeldete HTTPS-Origins, erste/letzte Aktivität und Fünf-Minuten-Aggregate als Schätzwerte, keine Personen oder bestätigten Installationen. Die Anleitung erläutert DNT/GPC und die schrittweise Bereinigung nach 90 Tagen Inaktivität. Hier werden weder echte Statistikdaten noch Verwaltungscode veröffentlicht.
 
-Die fünf gehosteten Werkzeuge können ohne eigene Domain ausprobiert werden. Dadurch entsteht weder eine Installation noch eine Einbettungsfreigabe. Der Operator kann einen E-Mail-Entwurf mit dem Code vorbereiten oder eine Website nach Bestätigung endgültig löschen; Kunde und Aktivitätsverlauf bleiben erhalten. Die Nachricht wird manuell geprüft und versendet, nicht automatisch durch Toolavio.
+Der Operator kann einen E-Mail-Entwurf zur manuellen Prüfung und zum Versand in seiner Mail-App vorbereiten. Toolavio sendet ihn nicht automatisch. Das Sperren oder Löschen einer registrierten Website betrifft diese Installation, nicht den getrennten öffentlichen Free5-Modus. Ein Pro-Konto verleiht keine separaten Administratorrechte.
 
-Lies die [öffentliche Integrationsanleitung](../tae/README.de.md). Dieses Repository verteilt weder Verarbeitungsmodule noch Verwaltungsanwendung.
+### Free5 in drei Schritten
+
+1. Öffne den [Generator](https://toolavio.com/tae/?lang=de), wähle Sprache und Startwerkzeug und kopiere den vollständigen Code.
+2. Füge Container und Skript im unterstützten Bereich für eigenes HTML ein und erlaube Toolavio-Skripte und Frames.
+3. Veröffentliche die HTTPS-Seite und teste sie außerhalb des Editors mit einer kleinen fiktiven PDF-Datei. Bewahre das Original auf und prüfe den Download.
+
+Beim Website-Kunden ist keine Anwendungs- oder Datenbankinstallation erforderlich. Lies die [öffentliche Anleitung](../tae/README.de.md) zu weiteren Werkzeugen, Grenzen und Datenschutz. Neue Preise, automatische Zahlungen oder universelle CMS-Kompatibilität werden nicht versprochen.
 
 ## Wozu diese GitHub-Präsenz dient
 
@@ -160,4 +166,4 @@ Hilfreich sind Vorschläge zu Anleitungen, Bedienbarkeit, Übersetzungen und rep
 
 [Werkzeuge auf Toolavio.com entdecken →](https://toolavio.com/)
 
-*Erste Projektvorstellung: 15. November 2026. Dokumentation aktualisiert: 30. November 2026. Künftige Vorhaben sind Entwicklungsziele, keine Zusagen über Verfügbarkeit oder universelle Kompatibilität.*
+*Erste Projektvorstellung: 15. November 2026. Dokumentation aktualisiert: 1. Dezember 2026. Künftige Vorhaben sind Entwicklungsziele, keine Zusagen über Verfügbarkeit oder universelle Kompatibilität.*

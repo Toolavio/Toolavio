@@ -28,11 +28,11 @@ L'obiettivo è estrarre componenti di elaborazione esistenti e idonei dall'inter
 
 Prima di descriverlo come disponibile, un modulo autonomo deve avere contratti di input/output chiari, limiti documentati e test indipendenti. Qui non viene offerto un pacchetto sorgente Core né un'installazione pubblica tramite gestore di pacchetti.
 
-## Toolavio Action Engine — integrazione PDF online
+## Toolavio Action Engine — integrazione attuale
 
-Il servizio online su `/tae/` supporta cinque operazioni sulle pagine PDF per siti autorizzati. Ogni installazione richiede verifica dell'esatta origine HTTPS, attivazione e strumenti abilitati. La [guida d'integrazione](../tae/README.it.md) descrive ambito e limiti.
+**TAE 0.3 / Toolavio 10.4:** Free5 incorpora i cinque strumenti PDF originali in qualsiasi sito HTTPS senza account o autorizzazione del dominio. Widget e amministrazione supportano 17 lingue. I siti registrati conservano autorizzazione dell’esatta origine e attivazione; il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili vanno scelti e salvati esplicitamente per ciascun sito. La compatibilità a catalogo non certifica ogni input o browser. Fotocamera e OCR del testo fotografato sono esclusi.
 
-Le priorità includono istruzioni chiare e risposte comprensibili quando accesso o connessione cambiano. L'elaborazione PDF è locale; risorse e autorizzazioni richiedono comunque una connessione. Qui non sono promessi altri strumenti, prezzi, date o compatibilità universale con i CMS.
+Parti da **copia il codice generato → incollalo in un’area HTML supportata → pubblica la pagina HTTPS**. Non serve installare applicazione o database sul sito cliente. La [guida d’integrazione](../tae/README.it.md) spiega le due modalità, i limiti e le richieste di rete. Motori e codice amministrativo restano privati.
 
 ## Cosa considereremo un progresso?
 
@@ -57,7 +57,7 @@ La direzione è migliorare il prodotto e l'integrazione online, valutando separa
 
 Estrarre con successo CSV/JSON non renderebbe automaticamente portabile ogni motore PDF, immagini o multimedia. Allo stesso modo, un embed riuscito su una pagina di prova non dimostrerebbe compatibilità con ogni CMS.
 
-**Core rimane un progetto di sviluppo; TAE ha un ambito pubblicato di cinque strumenti.** Altre modifiche vanno descritte come disponibili soltanto dopo il rilascio. Il repository non ne distribuisce l'implementazione riservata.
+**Core resta un progetto di sviluppo. TAE è l’integrazione ospitata descritta sopra.** Il repository distribuisce loader e guide, non motori o applicazione privati.
 
 ## Presentazione pubblica, implementazione riservata
 

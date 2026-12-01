@@ -28,11 +28,11 @@ Geeignete bestehende Verarbeitungskomponenten sollen von der Website-Oberfläche
 
 Ein eigenständiges Modul braucht klare Ein- und Ausgabeverträge, dokumentierte Grenzen und unabhängige Tests, bevor es als verfügbar beschrieben wird. Hier werden weder Core-Quellpakete noch öffentliche Installationen über Paketmanager angeboten.
 
-## Toolavio Action Engine — gehostete PDF-Integration
+## Toolavio Action Engine — aktuelle Integration
 
-Der gehostete Dienst unter `/tae/` unterstützt fünf PDF-Seitenoperationen für autorisierte Websites. Jede Installation benötigt die Prüfung des genauen HTTPS-Ursprungs, Aktivierung und freigegebene Werkzeuge. Die [Integrationsanleitung](../tae/README.de.md) beschreibt Umfang und Grenzen.
+**TAE 0.3 / Toolavio 10.4:** Free5 bettet die fünf ursprünglichen PDF-Werkzeuge in jede HTTPS-Website ohne Konto oder Domainfreigabe ein. Widget und Verwaltung unterstützen 17 Sprachen. Registrierte Websites behalten die Freigabe ihrer genauen Origin und die Aktivierung; ihr Katalog enthält 998 kompatible Einträge einschließlich der fünf Standardwerkzeuge. Weitere kompatible Werkzeuge müssen für jede Website ausdrücklich ausgewählt und gespeichert werden. Die Katalogkennzeichnung zertifiziert nicht jede Eingabe oder jeden Browser. Kameraaufnahme und Texterkennung aus Fotos sind ausgeschlossen.
 
-Zu den Prioritäten gehören klare Anleitungen und verständliche Rückmeldungen bei Zugriffs- oder Verbindungsänderungen. PDF-Verarbeitung erfolgt lokal; Ressourcen und Freigaben benötigen weiterhin eine Verbindung. Weitere Werkzeuge, Preise, Termine oder universelle CMS-Kompatibilität werden hier nicht zugesagt.
+Beginne mit **generierten Code kopieren → in einen unterstützten HTML-Bereich einfügen → HTTPS-Seite veröffentlichen**. Beim Website-Kunden ist keine Anwendungs- oder Datenbankinstallation erforderlich. Die [Integrationsanleitung](../tae/README.de.md) erklärt beide Betriebsarten, Dateigrenzen und Netzwerkanfragen. Verarbeitungsmodule und Verwaltungscode bleiben privat.
 
 ## Was würde als Fortschritt gelten?
 
@@ -57,7 +57,7 @@ Das bestehende Produkt und die gehostete Integration sollen verbessert werden; e
 
 Eine erfolgreiche CSV-/JSON-Extraktion macht nicht automatisch jedes PDF-, Bild- oder Multimedia-Modul portierbar. Ebenso belegt ein funktionierender Embed auf einer Testseite nicht die Kompatibilität mit jedem Content-Management-System.
 
-**Core bleibt ein Entwicklungsvorhaben; TAE hat einen veröffentlichten Umfang mit fünf Werkzeugen.** Weitere Änderungen dürfen erst nach ihrer Veröffentlichung als verfügbar beschrieben werden. Dieses Repository verteilt keine private Implementierung.
+**Core bleibt ein Entwicklungsvorhaben. TAE ist die oben beschriebene gehostete Integration.** Dieses Repository verteilt Integrationsloader und Anleitungen, keine privaten Verarbeitungsmodule oder Anwendungen.
 
 ## Öffentliche Vorstellung, nicht öffentliche Implementierung
 

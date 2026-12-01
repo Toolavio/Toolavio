@@ -28,11 +28,11 @@ The goal is to extract suitable existing processing components from the website 
 
 A standalone module must have clear input/output contracts, documented limitations, and independent tests before it is described as available. No Core source package or public package-manager installation is offered here.
 
-## Toolavio Action Engine — hosted PDF integration
+## Toolavio Action Engine — current integration
 
-The hosted service at `/tae/` supports five PDF page operations for authorized websites. Each installation requires exact HTTPS-origin verification, activation, and enabled tools. The [integration guide](../tae/README.md) describes the available scope and limits.
+**TAE 0.3 / Toolavio 10.4:** Free5 embeds the five original PDF tools on any HTTPS website without an account or domain approval. Widget and administration support 17 languages. Registered sites retain exact-origin authorisation and activation; their catalog contains 998 compatible entries including the five defaults. Other compatible tools must be explicitly selected and saved for each site. A catalog flag does not certify every input or browser. Camera capture and photo-to-text OCR are excluded.
 
-Current priorities include clear integration guidance and dependable feedback when access or connectivity changes. PDF processing is local; resources and authorization still require a connection. No additional tools, pricing, dates, or universal CMS compatibility are promised here.
+Start with **copy the generated code → paste it into a supported HTML area → publish the HTTPS page**. No customer-side application or database setup is needed. The [integration guide](../tae/README.md) explains the two modes, file limits and network requests. Processing engines and administration source remain private.
 
 ## What would count as progress?
 
@@ -57,7 +57,7 @@ The direction is to improve the existing product and hosted integration while ev
 
 A successful CSV/JSON extraction would not automatically make every PDF, image, or multimedia engine portable. Likewise, a successful embed on one test page would not establish compatibility with every content-management system.
 
-**Core remains a development initiative; TAE has a published five-tool scope.** Further changes must be described as available only after they are released. This repository does not distribute their private implementation.
+**Core remains a development initiative. TAE is the hosted integration described above.** This repository distributes the integration loader and guidance, not the private engines or application.
 
 ## Public presentation, private implementation
 

@@ -90,6 +90,16 @@ Open [Offline toolkits](https://toolavio.com/en/offline/) while connected, prepa
 
 An installed web app does not make every function available without a connection. Browser support, downloaded resources, updates, and storage affect availability. Download important results rather than treating browser storage as a backup.
 
+## Free5 in three steps
+
+1. Open the [TAE code generator](https://toolavio.com/tae/?lang=en), choose the widget language and first tool, and copy the complete code.
+2. Paste both the container and script into your website’s supported custom HTML area. Allow scripts and frames from Toolavio.
+3. Publish the HTTPS page, reopen it outside the editor and try a small fictional PDF. Keep the original and inspect the download.
+
+You do not install the application or set up a customer database. Free5 needs an HTTPS page that permits the Toolavio script and frame. Other compatible tools require a registered installation and explicit per-site selection.
+
+[Read the full Free5 and registered-site guide](../tae/README.md)
+
 ## Something does not work?
 
 Keep the original, check format and size limits, and try a small synthetic sample. Do not clear site data before saving work you need from the local workspace. Follow [Support](../SUPPORT.md) to describe the problem without posting private information.

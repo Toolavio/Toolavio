@@ -90,6 +90,16 @@ Flow verbindet kompatible Operationen, keine beliebigen Kombinationen. Verfügba
 
 Eine installierte Web-App macht nicht jede Funktion ohne Verbindung verfügbar. Browserunterstützung, heruntergeladene Ressourcen, Updates und Speicher beeinflussen die Verfügbarkeit. Lade wichtige Ergebnisse herunter, statt Browserspeicher als Backup zu behandeln.
 
+## Free5 in drei Schritten
+
+1. Öffne den [TAE-Codegenerator](https://toolavio.com/tae/?lang=de), wähle Widgetsprache und erstes Werkzeug und kopiere den vollständigen Code.
+2. Füge Container und Skript in den vorgesehenen eigenen HTML-Bereich deiner Website ein. Erlaube Toolavio-Skripte und Frames.
+3. Veröffentliche die HTTPS-Seite, öffne sie außerhalb des Editors und teste eine kleine fiktive PDF. Bewahre das Original auf und prüfe den Download.
+
+Du musst weder die Anwendung installieren noch eine Kundendatenbank einrichten. Free5 benötigt eine HTTPS-Seite, die Toolavio-Skript und Frame erlaubt. Weitere kompatible Werkzeuge brauchen eine registrierte Installation und eine ausdrückliche Auswahl pro Website.
+
+[Vollständige Anleitung für Free5 und registrierte Websites lesen](../tae/README.de.md)
+
 ## Etwas funktioniert nicht?
 
 Bewahre das Original auf, prüfe Format- und Größenlimits und teste ein kleines synthetisches Beispiel. Lösche Website-Daten nicht, bevor du benötigte lokale Arbeit gesichert hast. Nutze [Support](../SUPPORT.de.md), um das Problem ohne private Informationen zu beschreiben.

@@ -117,8 +117,8 @@ L'obiettivo è offrire ampiezza senza disorientare: molte possibilità disponibi
 | --- | --- | --- |
 | **Toolavio.com** | Piattaforma che gli utenti utilizzano nel browser. | Disponibile sul sito ufficiale. |
 | **Toolavio Core** | Progetto per separare e rendere riutilizzabili i motori di elaborazione esistenti. | Estrazione e distribuzione autonoma da completare e verificare. |
-| **Toolavio Action Engine (TAE)** | Strumenti PDF online per integrazioni in siti autorizzati. | Cinque operazioni sulle pagine PDF disponibili su `/tae/`; ogni sito incorporante richiede autorizzazione esplicita dell’operatore e attivazione. |
-| **Toolavio Action** | Nome rivolto ai clienti usato dall'integrazione TAE. | Lo stesso ambito online di cinque strumenti, non un'applicazione scaricabile separata. |
+| **Toolavio Action Engine (TAE)** | Strumenti ospitati per l’integrazione nei siti. | Free5 sui siti HTTPS; le installazioni registrate possono abilitare esplicitamente altri strumenti compatibili. |
+| **Toolavio Action** | Nome rivolto ai clienti usato dall’integrazione TAE. | Lo stesso servizio ospitato, non un’applicazione scaricabile separata. |
 
 ### Toolavio Core
 
@@ -126,17 +126,23 @@ Il progetto Core mira a separare le operazioni dalla pagina che le presenta, sen
 
 Il primo ambito previsto riguarda **CSV, TSV e JSON**: un modulo delimitato, documentato e verificabile fuori dal sito. L'obiettivo successivo è riutilizzare i componenti idonei sia nella piattaforma principale sia nelle integrazioni autorizzate.
 
-Questa presentazione non distribuisce un Core estratto, una libreria installabile o un SDK già funzionante.
+Il repository offre il loader pubblico d’integrazione TAE e le guide cliente, non una libreria Core autonoma o un SDK dei motori di elaborazione.
 
 ### Toolavio Action Engine
 
-Il servizio online su **`https://toolavio.com/tae/`** permette di unire, estrarre, eliminare, ruotare e riordinare pagine PDF. I siti autorizzati usano un breve codice fornito dall'operatore dedicato dopo aver autorizzato esplicitamente l’esatta origine HTTPS e attivato l’installazione. La concessione amministrativa non attesta la proprietà del dominio e non autorizza altre origini.
+**TAE 0.3 / Toolavio 10.4** offre due modalità d’installazione chiare. Free5 permette di unire, estrarre, eliminare, ruotare e riordinare pagine PDF su qualsiasi sito HTTPS senza account o autorizzazione del dominio. Un’installazione registrata viene autorizzata e attivata per l’esatta origine HTTPS dall’operatore dedicato. Le 998 voci compatibili includono i cinque predefiniti; gli altri compatibili richiedono selezione esplicita per sito. Non è una certificazione di ogni input, browser o operazione. Widget e amministrazione usano 17 lingue.
 
-Contenuti PDF e risultati sono elaborati localmente. Risorse e autorizzazioni richiedono richieste al server; TAE non è un pacchetto offline. I siti sono gestiti centralmente, senza ricompilare gli strumenti per ogni cliente. Qui non vengono promessi nuovi prezzi, abbonamenti o compatibilità universale con i CMS.
+Contenuti e risultati PDF sono elaborati localmente. Risorse e controlli tecnici di accesso richiedono comunque una connessione; TAE non è un pacchetto offline. L’amministrazione protetta mostra origini HTTPS dichiarate dal browser, prima/ultima attività e stime aggregate per finestre di cinque minuti, non persone o installazioni certificate. La guida spiega DNT/GPC e pulizia progressiva dopo 90 giorni di inattività. Qui non vengono pubblicati statistiche reali o codice amministrativo.
 
-Puoi provare i cinque strumenti online senza configurare un dominio: la prova non crea un’installazione e non autorizza l’incorporamento. L’operatore può preparare una bozza email con il codice oppure eliminare definitivamente un sito dopo conferma, mantenendo cliente e registro attività. Il messaggio viene controllato e inviato manualmente, non automaticamente da Toolavio.
+L’operatore può preparare una bozza email da controllare e inviare manualmente con la propria app. Toolavio non invia automaticamente il messaggio. Sospensione o eliminazione di un sito registrato riguardano quell’installazione, non la modalità pubblica Free5 separata. Un account Pro non conferisce diritti amministrativi dedicati.
 
-Leggi la [guida pubblica d'integrazione](../tae/README.it.md). Il repository non distribuisce motori di elaborazione o applicazione amministrativa.
+### Free5 in tre passi
+
+1. Apri il [generatore](https://toolavio.com/tae/?lang=it), scegli lingua e strumento iniziale e copia il codice completo.
+2. Incolla contenitore e script nell’area HTML personalizzato supportata dal sito, consentendo script e iframe Toolavio.
+3. Pubblica la pagina HTTPS e prova fuori dall’editor con un piccolo PDF inventato. Conserva l’originale e controlla il download.
+
+Non serve installare applicazione o database sul sito cliente. Leggi la [guida pubblica](../tae/README.it.md) per strumenti aggiuntivi, limiti e privacy. Non sono promessi nuovi prezzi, pagamenti automatici o compatibilità universale con i CMS.
 
 ## Il ruolo di questa presenza su GitHub
 
@@ -160,4 +166,4 @@ Sono utili suggerimenti su chiarezza delle istruzioni, facilità d'uso, traduzio
 
 [Scopri gli strumenti su Toolavio.com →](https://toolavio.com/)
 
-*Presentazione iniziale del progetto: 15 novembre 2026. Documentazione aggiornata: 30 novembre 2026. Le iniziative future sono obiettivi di sviluppo, non promesse di disponibilità o compatibilità universale.*
+*Presentazione iniziale del progetto: 15 novembre 2026. Documentazione aggiornata: 1 dicembre 2026. Le iniziative future sono obiettivi di sviluppo, non promesse di disponibilità o compatibilità universale.*

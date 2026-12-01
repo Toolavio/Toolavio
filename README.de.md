@@ -12,13 +12,11 @@ Dieses öffentliche Repository enthält Anleitungen, fiktive Beispiele und einen
 
 ## Aktuelle Version
 
-**Toolavio 10.3.0 · Build 1 und TAE 0.2.0 · Build 1** sind auf Toolavio.com verfügbar. **Veröffentlicht: 30. November 2026, 21:15 UTC.** [Offizielle Versionshinweise lesen](https://toolavio.com/de/updates.html).
+**Toolavio 10.4.0 · Build 1 und TAE 0.3.0 · Build 1. Veröffentlicht: 2026-12-01T02:55:53.922Z (UTC).** [Offizielle Release-Hinweise lesen](https://toolavio.com/de/updates.html).
 
-Das Update vereinfacht die TAE-Einrichtung: Der zuständige Operator gibt den genauen HTTPS-Ursprung ausdrücklich frei und aktiviert die Website, ohne DNS-Eintrag. Die fünf gehosteten PDF-Werkzeuge können zunächst ohne eigene Domain ausprobiert werden. Der Operator kann einen E-Mail-Entwurf mit dem Code vorbereiten oder eine Website nach Bestätigung endgültig löschen. E-Mails werden nicht automatisch versendet.
+Das Update verbessert die Wiederherstellung der Suche, die Pro-Tarifauswahl und die PDF-Download-Bedienung und erweitert die TAE-Integration. Fünf kostenlose PDF-Werkzeuge funktionieren auf HTTPS-Websites ohne Konto oder Domainfreigabe. Registrierte Installationen können weitere kompatible Werkzeuge ausdrücklich aktivieren. Widget und separate Verwaltung unterstützen 17 Sprachen.
 
-Die Plattform enthält weiterhin Erklärungen zu ausgewählten Werkzeugen anhand vollständiger Eingaben und erwarteter Ergebnisse: **203 mit den jeweiligen Verarbeitungsmodulen geprüfte Beispiele** sowie **354 aus den konfigurierten Einheitenumrechnungen abgeleitete Gleichungen**. Das sind unterschiedliche Prüfungen; sie bestätigen weder jede Operation noch eine unabhängige Kalibrierung der Umrechnungen.
-
-Die Links im Fußbereich sind für die Navigation gruppiert, einschließlich TAE und der getrennten geschützten Verwaltung. TAE behält fünf lokale PDF-Seitenoperationen; Installationsfreigaben benötigen weiterhin eine Verbindung. Speichere wichtige Ergebnisse, bevor du nach einem Update eine bereits geöffnete Seite neu lädst.
+Ausgewählte Werkzeugseiten enthalten weiterhin **203 mit den Verarbeitungsmodulen geprüfte Beispiele** und **354 aus konfigurierten Einheitenumrechnungen abgeleitete Gleichungen**. Diese Prüfungen betreffen angegebene Eingaben und konfigurierte Beziehungen; sie zertifizieren nicht jede Operation und kalibrieren Umrechnungen nicht unabhängig. Lade wichtige Ergebnisse herunter, bevor du eine geöffnete Seite aktualisierst.
 
 ## Eine Aufgabe erledigen
 
@@ -53,13 +51,25 @@ Pro bietet einen eigenen Dokumentbereich und PDF Studio: unterstützte Seitenorg
 
 Die Demo gewährt keinen kostenpflichtigen Zugang. Sichtbare Unterschriften sind keine qualifizierten digitalen Signaturen. Text hinzuzufügen bedeutet nicht, jeden vorhandenen PDF-Text umzuschreiben. Prüfe die Erkennung sensibler Daten und wichtige Exporte. Aktuelle Tarife, Kontovoraussetzungen und Bedingungen stehen auf Toolavio.com.
 
-## Toolavio Action Engine — Werkzeuge auf deiner Website
 
-Der gehostete Dienst [Toolavio Action Engine](https://toolavio.com/tae/?lang=de) kann **PDF-Seiten zusammenführen, extrahieren, entfernen, drehen und neu ordnen**. Eine autorisierte Website kann die Werkzeuge mit dem Code des zuständigen Toolavio-Operators einbetten. Für jede Installation muss der zuständige Operator den genauen HTTPS-Ursprung ausdrücklich freigeben und die Installation aktivieren; der Ablauf erfordert keine DNS-Änderung.
+## Toolavio TAE — Werkzeuge auf deiner Website
 
-**[Integrationsanleitung lesen](tae/README.de.md)** · [Beispiel mit Platzhaltern ansehen](tae/example.html)
+Wähle die passende Betriebsart:
 
-Die TAE-Oberfläche unterstützt Englisch, Italienisch und Deutsch; die Hauptplattform hat 17 Sprachen. Der Loader ist öffentlich. PDF-Module, Verwaltungscode und Auslieferungsmaterial werden hier nicht verteilt. Toolavio Core bleibt ein separates Vorhaben; dieses Repository bietet kein installierbares Core-Paket.
+- **Free5:** PDF-Seiten zusammenführen, extrahieren, entfernen, drehen und neu ordnen — auf jeder HTTPS-Website, ohne Konto, Website-ID oder Domainfreigabe. Alle fünf Werkzeuge bleiben verfügbar; Startwerkzeug und Widget-Sprache sind wählbar.
+- **Registrierte Installation:** Der zuständige Operator gibt die genaue HTTPS-Origin frei und aktiviert die Website. Der Katalog enthält 998 kompatible Einträge einschließlich der fünf Standardwerkzeuge. Weitere kompatible Werkzeuge müssen für diese Website ausdrücklich ausgewählt und gespeichert werden; Free-Code schaltet sie nicht frei. Diese Anzahl zertifiziert nicht jede Eingabe, jeden Browser oder jede Operation. Kameraaufnahme und Texterkennung aus Fotos sind in diesem eingebetteten Katalog ausgeschlossen.
+
+**[Installationsanleitung](tae/README.de.md)** · [Free5-Codebeispiel](tae/example.html) · [Codegenerator öffnen](https://toolavio.com/tae/?lang=de)
+
+### Free5 in drei Schritten
+
+1. Öffne den Generator, wähle Sprache und Startwerkzeug und kopiere den vollständigen Code.
+2. Füge Container und Skript im unterstützten Bereich für eigenes HTML deiner Website ein. Erlaube Toolavio-Skripte und Frames.
+3. Veröffentliche die HTTPS-Seite, öffne sie außerhalb des Editors und teste eine kleine fiktive PDF-Datei. Bewahre das Original auf und prüfe den Download.
+
+Du installierst keine Anwendung oder Datenbank beim Website-Kunden. CMS-Berechtigungen und Sicherheitsregeln gelten weiterhin. Loader und Kundenanleitungen sind öffentlich; Verarbeitungsmodule, Server und Verwaltungscode bleiben privat. Ein Pro-Konto gewährt keinen Administratorzugang, und das Kopieren des Free-Codes löst keine automatische Zahlung aus.
+
+Dateiinhalte werden lokal verarbeitet; das Laden von Ressourcen und Zugriffsprüfungen benötigt weiterhin Netzwerkanfragen. Die geschützte Free-Statistik zeigt vom Browser gemeldete HTTPS-Origins, erste/letzte Aktivität und Fünf-Minuten-Aggregate als Schätzwerte — keine Personen oder bestätigten Installationen. Die Anleitung erläutert Datenfelder, DNT/GPC und die Regel für 90 Tage Inaktivität. Toolavio Core bleibt ein separates Entwicklungsvorhaben; hier wird kein installierbares Core-Paket angeboten.
 
 ## Dateien, Datenschutz und Offline-Nutzung
 

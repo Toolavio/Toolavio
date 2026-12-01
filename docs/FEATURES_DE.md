@@ -103,6 +103,10 @@ Die Installation der Web-App ist keine Installation eines gesonderten nativen Pr
 
 ## Und Toolavio Core und TAE?
 
-Toolavio Core bleibt ein separates Vorhaben für wiederverwendbare Module; hier wird kein installierbares Core-Paket angeboten. Der gehostete Toolavio Action Engine bietet fünf PDF-Seitenoperationen für autorisierte Website-Integrationen. Die [TAE-Anleitung](../tae/README.de.md) beschreibt Einrichtung, Werkzeuge, Datenschutz und Grenzen. Verarbeitungsmodule und Verwaltungsanwendung bleiben nicht öffentlich.
+Toolavio Core bleibt ein separates Entwicklungsvorhaben; hier wird kein installierbares Core-Paket angeboten. TAE ist eine gehostete Integration, keine Anwendung zur Installation auf deinem Server.
+
+**TAE 0.3 / Toolavio 10.4:** Free5 bettet die fünf ursprünglichen PDF-Werkzeuge in jede HTTPS-Website ohne Konto oder Domainfreigabe ein. Widget und Verwaltung unterstützen 17 Sprachen. Registrierte Websites behalten die Freigabe ihrer genauen Origin und die Aktivierung; ihr Katalog enthält 998 kompatible Einträge einschließlich der fünf Standardwerkzeuge. Weitere kompatible Werkzeuge müssen für jede Website ausdrücklich ausgewählt und gespeichert werden. Die Katalogkennzeichnung zertifiziert nicht jede Eingabe oder jeden Browser. Kameraaufnahme und Texterkennung aus Fotos sind ausgeschlossen.
+
+Beginne mit **generierten Code kopieren → in einen unterstützten HTML-Bereich einfügen → HTTPS-Seite veröffentlichen**. Beim Website-Kunden ist keine Anwendungs- oder Datenbankinstallation erforderlich. Die [Integrationsanleitung](../tae/README.de.md) erklärt beide Betriebsarten, Dateigrenzen und Netzwerkanfragen. Verarbeitungsmodule und Verwaltungscode bleiben privat.
 
 Die Software bleibt nicht öffentlich. Beginne mit einem der [sechs Anwendungsfälle](USE_CASES_DE.md) oder öffne direkt [Toolavio.com](https://toolavio.com/de/).

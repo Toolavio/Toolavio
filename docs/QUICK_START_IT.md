@@ -90,6 +90,16 @@ Apri [Pacchetti offline](https://toolavio.com/it/offline/) con una connessione a
 
 Installare la web app non rende ogni funzione disponibile senza rete. Browser, risorse scaricate, aggiornamenti e spazio locale influiscono sulla disponibilità. Scarica i risultati importanti invece di trattare lo spazio del browser come un backup.
 
+## Free5 in tre passi
+
+1. Apri il [generatore di codice TAE](https://toolavio.com/tae/?lang=it), scegli lingua del widget e strumento iniziale e copia il codice completo.
+2. Incolla contenitore e script nell’area HTML personalizzato supportata dal tuo sito. Consenti script e iframe Toolavio.
+3. Pubblica la pagina HTTPS, riaprila fuori dall’editor e prova un piccolo PDF inventato. Conserva l’originale e controlla il download.
+
+Non devi installare l’applicazione o configurare un database per il cliente. Free5 richiede una pagina HTTPS che consenta script e iframe Toolavio. Gli altri strumenti compatibili richiedono un’installazione registrata e una selezione esplicita per sito.
+
+[Leggi la guida completa Free5 e dei siti registrati](../tae/README.it.md)
+
 ## Qualcosa non funziona?
 
 Conserva l'originale, controlla limiti di formato e dimensione e prova un piccolo campione sintetico. Non cancellare i dati del sito prima di salvare il lavoro che vuoi conservare. Segui [Supporto](../SUPPORT.it.md) per descrivere il problema senza pubblicare informazioni private.

@@ -54,7 +54,11 @@ Soltanto le verifiche effettivamente eseguite, per esempio la sintassi JSON vali
 
 ## Toolavio Core e Toolavio Action Engine sono installabili?
 
-Core rimane un progetto di sviluppo: qui non viene offerto un pacchetto installabile. TAE è un servizio online con cinque strumenti PDF. Un sito autorizzato lo incorpora mediante il codice generato dall'operatore dopo la verifica e l'attivazione dell'esatta origine HTTPS. Non è una distribuzione self-hosted o un SDK pubblico dei motori. Leggi la [guida d'integrazione](../tae/README.it.md).
+Toolavio Core resta un progetto di sviluppo separato; qui non è offerto un pacchetto Core installabile. TAE è un’integrazione ospitata, non un’applicazione da installare sul tuo server.
+
+**TAE 0.3 / Toolavio 10.4:** Free5 incorpora i cinque strumenti PDF originali in qualsiasi sito HTTPS senza account o autorizzazione del dominio. Widget e amministrazione supportano 17 lingue. I siti registrati conservano autorizzazione dell’esatta origine e attivazione; il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili vanno scelti e salvati esplicitamente per ciascun sito. La compatibilità a catalogo non certifica ogni input o browser. Fotocamera e OCR del testo fotografato sono esclusi.
+
+Parti da **copia il codice generato → incollalo in un’area HTML supportata → pubblica la pagina HTTPS**. Non serve installare applicazione o database sul sito cliente. La [guida d’integrazione](../tae/README.it.md) spiega le due modalità, i limiti e le richieste di rete. Motori e codice amministrativo restano privati.
 
 ## Dove segnalo un problema?
 

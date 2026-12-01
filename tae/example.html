@@ -1,29 +1,16 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="robots" content="noindex, nofollow">
-<title>Toolavio Action Engine — integration example with a placeholder</title>
-<style>body{max-width:54rem;margin:2rem auto;padding:0 1rem;font:1rem/1.6 system-ui,sans-serif;color:#172b4d}a{color:#064acb}code{overflow-wrap:anywhere}iframe{max-width:100%;border:0}a:focus-visible{outline:3px solid #235fe8;outline-offset:3px}</style>
-</head>
-<body>
-<h1>Toolavio Action Engine: integration example</h1>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="robots" content="noindex, nofollow">
+<title>Toolavio Free5 — integration example</title>
+<style>body{max-width:54rem;margin:2rem auto;padding:0 1rem;font:1rem/1.6 system-ui,sans-serif;color:#172b4d}a{color:#064acb}code{overflow-wrap:anywhere}iframe{max-width:100%;border:0}a:focus-visible{outline:3px solid #235fe8;outline-offset:3px}</style></head><body>
+<h1>Toolavio Free5 — copy, paste and publish</h1>
+<p>Toolavio 10.4.0 Build 1 / TAE 0.3.0 Build 1. Published: 2026-12-01T02:55:53.922Z (UTC). See <a href="https://toolavio.com/en/updates.html">official Updates</a>.</p>
 <nav aria-label="Integration guides"><a href="README.md">English</a> · <a href="README.it.md">Italiano</a> · <a href="README.de.md">Deutsch</a></nav>
-<p>Merge, extract, remove, rotate, and reorder PDF pages using the hosted service.</p>
-<p><strong>This placeholder is not an active installation.</strong> Ask your designated Toolavio operator to verify and activate the exact HTTPS origin of your website, then replace the placeholder with the installation's public site ID. Never add an administrator password.</p>
-<div id="toolavio-action"></div>
-<!-- Public identifier supplied by the operator; this placeholder cannot grant access. -->
-<script
-  src="https://toolavio.com/tae/embed.js"
-  data-container="toolavio-action"
-  data-site-id="REPLACE_WITH_SITE_ID_FROM_OPERATOR"
-  data-lang="en"
-  data-tool="merge-pdf"
-  async>
-</script>
+<p>This code offers all five original PDF tools on an HTTPS page without an account, site ID or domain approval. The hosted Toolavio service supplies the runtime; this repository contains no processing engine.</p>
+<ol><li>Open the TAE code generator, choose the widget language and first tool, and copy the complete code.</li><li>Paste both the container and script into your website’s supported custom HTML area. Allow scripts and frames from Toolavio.</li><li>Publish the HTTPS page, reopen it outside the editor and try a small fictional PDF. Keep the original and inspect the download.</li></ol>
+<div id="toolavio-free"></div>
+<script src="https://toolavio.com/tae/embed.js" data-mode="free" data-container="toolavio-free" data-lang="en" async></script>
 <noscript>JavaScript is required for the embedded tools.</noscript>
-<p>Serve this page over HTTPS. The host policy must allow the Toolavio script and frame. PDF processing is local; resource and authorization requests require a connection. The example does not include the private application or activate a subscription.</p>
-<p><a href="README.md">Read setup, limits, and troubleshooting</a> · <a href="https://toolavio.com/tae/?lang=en">Open Toolavio Action Engine directly</a></p>
-</body>
-</html>
+<p>Need other compatible tools? Use a registered installation supplied by the dedicated operator. Do not add a site ID to Free mode. Pro does not grant administrator access.</p>
+<p>Files are processed locally. Loading Toolavio resources and reporting technical site-origin activity still involve network requests. Read the integration guide for limits and privacy; site-level counts do not identify people or certify installations.</p>
+<p><a href="README.md">Read setup, limits and privacy</a> · <a href="https://toolavio.com/tae/?lang=en">Open Toolavio TAE</a></p>
+</body></html>
