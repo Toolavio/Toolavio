@@ -10,6 +10,8 @@ Diese Seite erklärt die Entwicklungsrichtung von Toolavio. Sie ist weder eine R
 
 Die Plattform bietet einen browserbasierten Werkzeugkatalog, Suche, kompatible Dateiübergabe, Flow, technische Ergebnisprüfungen, lokale Arbeitsbereiche, Favoriten und ausgewählte Offline-Pakete. Werkzeug, Eingabeformat, Browser und Funktionszugang bestimmen die Verfügbarkeit im jeweiligen Ablauf.
 
+Die Startseite zeigt 12 einzelne Kategorien und direkt verlinkte Werkzeugkarten. Wenn der persönliche Bereich angezeigt wird, bleiben Zuletzt verwendet und Favoriten erreichbar. Die leere Favoritenansicht erklärt, wie du ein Werkzeug aus seinem Arbeitsbereich speicherst. [Erste Schritte ansehen](QUICK_START_DE.md).
+
 Diese Liste fasst Produktfunktionen zusammen; sie zertifiziert nicht jede Eingabe, jeden Browser oder jedes Werkzeug. Die aktuelle Website und ihre Release-Hinweise bleiben die Referenz für veröffentlichte Änderungen.
 
 ## Aktuelle Produktprioritäten
@@ -30,7 +32,7 @@ Ein eigenständiges Modul braucht klare Ein- und Ausgabeverträge, dokumentierte
 
 ## Toolavio Action Engine — aktuelle Integration
 
-**TAE 0.3.1 Build 2 / Toolavio 10.4.1 Build 2:** Free5 bettet die fünf ursprünglichen PDF-Werkzeuge in jede HTTPS-Website ohne Konto oder Domainfreigabe ein. Widget und Verwaltung unterstützen 17 Sprachen. Registrierte Websites behalten die Freigabe ihrer genauen Origin und die Aktivierung; ihr Katalog enthält 998 kompatible Einträge einschließlich der fünf Standardwerkzeuge. Weitere kompatible Werkzeuge müssen für jede Website ausdrücklich ausgewählt und gespeichert werden. Die Katalogkennzeichnung zertifiziert nicht jede Eingabe oder jeden Browser. Kameraaufnahme und Texterkennung aus Fotos sind ausgeschlossen.
+**TAE 0.3.2 Build 1 / Toolavio 10.4.2 Build 1:** Free5 bettet die fünf ursprünglichen PDF-Werkzeuge in jede HTTPS-Website ohne Konto oder Domainfreigabe ein. Widget und Verwaltung unterstützen 17 Sprachen. Registrierte Websites behalten die Freigabe ihrer genauen Origin und die Aktivierung; ihr Katalog enthält 998 kompatible Einträge einschließlich der fünf Standardwerkzeuge. Weitere kompatible Werkzeuge müssen für jede Website ausdrücklich ausgewählt und gespeichert werden. Die Katalogkennzeichnung zertifiziert nicht jede Eingabe oder jeden Browser. Kameraaufnahme und Texterkennung aus Fotos sind ausgeschlossen.
 
 Beginne mit **generierten Code kopieren → in einen unterstützten HTML-Bereich einfügen → HTTPS-Seite veröffentlichen**. Beim Website-Kunden ist keine Anwendungs- oder Datenbankinstallation erforderlich. Die [Integrationsanleitung](../tae/README.de.md) erklärt beide Betriebsarten, Dateigrenzen und Netzwerkanfragen. Verarbeitungsmodule und Verwaltungscode bleiben privat.
 

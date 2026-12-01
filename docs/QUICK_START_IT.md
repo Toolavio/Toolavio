@@ -8,6 +8,39 @@ Prova queste tre attività con dati non riservati. I percorsi descrivono un proc
 
 **Conserva gli originali.** I [campioni CSV e JSON](../examples/README.it.md) sono inventati: non servono documenti personali per provare gli strumenti sui dati.
 
+## Trova uno strumento
+
+Scegli da dove iniziare nella [homepage](https://toolavio.com/it/):
+
+- **Cerca:** descrivi quello che vuoi fare e apri il suggerimento adatto.
+- **Scegli direttamente:** apri un’azione rapida oppure una delle 12 categorie. Ogni categoria porta al proprio elenco di strumenti.
+- **Parti da un file:** seleziona un file o trascinalo nell’area disponibile, poi apri uno strumento compatibile. Controlla che l’input sia presente nell’area di lavoro.
+
+Imposta le opzioni, esegui l’operazione, controlla il risultato e scarica ciò che vuoi conservare.
+
+## Le 12 categorie
+
+Ogni categoria ha un collegamento diretto distinto:
+
+- [PDF](https://toolavio.com/it/pdf/)
+- [Immagini](https://toolavio.com/it/images/)
+- [Fogli di calcolo e dati](https://toolavio.com/it/spreadsheet/)
+- [Testo](https://toolavio.com/it/text/)
+- [Calcolatori](https://toolavio.com/it/calculators/)
+- [Finanza](https://toolavio.com/it/finance/)
+- [Data e ora](https://toolavio.com/it/date-time/)
+- [Strumenti per sviluppatori](https://toolavio.com/it/developer/)
+- [Web e SEO](https://toolavio.com/it/web-seo/)
+- [Media](https://toolavio.com/it/media/)
+- [Privacy e sicurezza](https://toolavio.com/it/privacy-security/)
+- [Strumenti quotidiani](https://toolavio.com/it/everyday/)
+
+## Recenti e Preferiti
+
+Quando la sezione personale è visibile nella homepage, puoi scegliere sia **Recenti** sia **Preferiti**, anche se uno dei due elenchi è vuoto. I recenti dipendono dall’attivazione della cronologia.
+
+Per salvare il primo preferito, apri uno strumento e scegli **☆ Aggiungi ai preferiti** nella sua area di lavoro. Torna nella homepage e scegli **Preferiti**. Il preferito è un collegamento allo strumento: non salva il file o il risultato.
+
 ## 1. Trasformare immagini in un solo PDF
 
 **Apri:** [Strumenti PDF](https://toolavio.com/it/pdf/) e scegli la conversione da immagini a PDF.

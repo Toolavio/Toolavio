@@ -11,6 +11,10 @@
 
 ---
 
+## Trova uno strumento
+
+Dalla homepage puoi cercare un’attività, scegliere un’azione rapida o una delle 12 categorie con accesso diretto, oppure selezionare un file per vedere gli strumenti compatibili. Apri uno strumento, controlla input e opzioni, poi esegui e verifica il risultato. La [guida rapida](QUICK_START_IT.md) spiega i collegamenti alle categorie e come salvare un preferito con ☆ Aggiungi ai preferiti.
+
 ## Che cos'è Toolavio
 
 Toolavio è una cassetta degli attrezzi digitale accessibile dal web. La piattaforma presenta un catalogo di circa **1.000 operazioni in 12 categorie**, con interfacce disponibili in **17 lingue**.
@@ -130,7 +134,7 @@ Il repository offre il loader pubblico d’integrazione TAE e le guide cliente, 
 
 ### Toolavio Action Engine
 
-**TAE 0.3.1 Build 2 / Toolavio 10.4.1 Build 2** offre due modalità d’installazione chiare. Free5 permette di unire, estrarre, eliminare, ruotare e riordinare pagine PDF su qualsiasi sito HTTPS senza account o autorizzazione del dominio. Un’installazione registrata viene autorizzata e attivata per l’esatta origine HTTPS dall’operatore dedicato. Le 998 voci compatibili includono i cinque predefiniti; gli altri compatibili richiedono selezione esplicita per sito. Non è una certificazione di ogni input, browser o operazione. Widget e amministrazione usano 17 lingue.
+**TAE 0.3.2 Build 1 / Toolavio 10.4.2 Build 1** offre due modalità d’installazione chiare. Free5 permette di unire, estrarre, eliminare, ruotare e riordinare pagine PDF su qualsiasi sito HTTPS senza account o autorizzazione del dominio. Un’installazione registrata viene autorizzata e attivata per l’esatta origine HTTPS dall’operatore dedicato. Le 998 voci compatibili includono i cinque predefiniti; gli altri compatibili richiedono selezione esplicita per sito. Non è una certificazione di ogni input, browser o operazione. Widget e amministrazione usano 17 lingue.
 
 Contenuti e risultati PDF sono elaborati localmente. Risorse e controlli tecnici di accesso richiedono comunque una connessione; TAE non è un pacchetto offline. L’amministrazione protetta mostra origini HTTPS dichiarate dal browser, prima/ultima attività e stime aggregate per finestre di cinque minuti, non persone o installazioni certificate. La guida spiega DNT/GPC e pulizia progressiva dopo 90 giorni di inattività. Qui non vengono pubblicati statistiche reali o codice amministrativo.
 

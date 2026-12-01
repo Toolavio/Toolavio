@@ -75,7 +75,7 @@ Il Vault non è un archivio cloud, una sincronizzazione tra dispositivi o un bac
 
 **Quando serve:** torni spesso sugli stessi strumenti o sulle stesse procedure.
 
-Dalla sezione My Toolavio sulla homepage consulta preferiti e recenti. Nei flussi, usa i preset supportati per ritrovare impostazioni riutilizzabili.
+Quando la sezione personale è visibile nella homepage, trovi sia **Recenti** sia **Preferiti**. La vista dei preferiti vuota spiega il passaggio successivo: apri uno strumento e scegli **☆ Aggiungi ai preferiti** nella sua area di lavoro. I preset supportati di Flow continuano a permettere di ritrovare impostazioni riutilizzabili.
 
 Un preferito è un accesso rapido; un preset descrive una configurazione; un progetto salvato può includere contenuti quando autorizzi il salvataggio. Non sono la stessa cosa. Le funzioni locali non implicano un profilo cloud o una sincronizzazione automatica.
 
@@ -107,7 +107,7 @@ L'installazione della web app non è un programma nativo separato distribuito da
 
 Toolavio Core resta un progetto di sviluppo separato; qui non è offerto un pacchetto Core installabile. TAE è un’integrazione ospitata, non un’applicazione da installare sul tuo server.
 
-**TAE 0.3.1 Build 2 / Toolavio 10.4.1 Build 2:** Free5 incorpora i cinque strumenti PDF originali in qualsiasi sito HTTPS senza account o autorizzazione del dominio. Widget e amministrazione supportano 17 lingue. I siti registrati conservano autorizzazione dell’esatta origine e attivazione; il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili vanno scelti e salvati esplicitamente per ciascun sito. La compatibilità a catalogo non certifica ogni input o browser. Fotocamera e OCR del testo fotografato sono esclusi.
+**TAE 0.3.2 Build 1 / Toolavio 10.4.2 Build 1:** Free5 incorpora i cinque strumenti PDF originali in qualsiasi sito HTTPS senza account o autorizzazione del dominio. Widget e amministrazione supportano 17 lingue. I siti registrati conservano autorizzazione dell’esatta origine e attivazione; il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili vanno scelti e salvati esplicitamente per ciascun sito. La compatibilità a catalogo non certifica ogni input o browser. Fotocamera e OCR del testo fotografato sono esclusi.
 
 Parti da **copia il codice generato → incollalo in un’area HTML supportata → pubblica la pagina HTTPS**. Non serve installare applicazione o database sul sito cliente. La [guida d’integrazione](../tae/README.it.md) spiega le due modalità, i limiti e le richieste di rete. Motori e codice amministrativo restano privati.
 

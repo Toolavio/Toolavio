@@ -75,7 +75,7 @@ Vault is not cloud storage, cross-device synchronization, or a guaranteed backup
 
 **When it helps:** you repeatedly use the same tools or procedures.
 
-Use My Toolavio on the homepage to find favorites and recent tools. In workflows, use supported presets to return to reusable settings.
+When your tools section is shown on the homepage, both **Recent** and **Favorites** are available. The empty Favorites view explains what to do: open a tool and choose **☆ Add to favorites** in its workspace. Supported Flow presets still help you reopen reusable settings.
 
 A favorite is a shortcut; a preset describes a configuration; a saved project may include content when you authorize saving it. These are not the same thing. Local functions do not imply a cloud profile or automatic synchronization.
 
@@ -107,7 +107,7 @@ Installing the web app is not installing a separate native program distributed b
 
 Toolavio Core remains a separate development initiative; no installable Core package is offered here. TAE is a hosted integration, not an application to install on your server.
 
-**TAE 0.3.1 Build 2 / Toolavio 10.4.1 Build 2:** Free5 embeds the five original PDF tools on any HTTPS website without an account or domain approval. Widget and administration support 17 languages. Registered sites retain exact-origin authorisation and activation; their catalog contains 998 compatible entries including the five defaults. Other compatible tools must be explicitly selected and saved for each site. A catalog flag does not certify every input or browser. Camera capture and photo-to-text OCR are excluded.
+**TAE 0.3.2 Build 1 / Toolavio 10.4.2 Build 1:** Free5 embeds the five original PDF tools on any HTTPS website without an account or domain approval. Widget and administration support 17 languages. Registered sites retain exact-origin authorisation and activation; their catalog contains 998 compatible entries including the five defaults. Other compatible tools must be explicitly selected and saved for each site. A catalog flag does not certify every input or browser. Camera capture and photo-to-text OCR are excluded.
 
 Start with **copy the generated code → paste it into a supported HTML area → publish the HTTPS page**. No customer-side application or database setup is needed. The [integration guide](../tae/README.md) explains the two modes, file limits and network requests. Processing engines and administration source remain private.
 

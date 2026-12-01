@@ -10,6 +10,8 @@ Questa pagina spiega la direzione di Toolavio. Non è un impegno di rilascio, un
 
 La piattaforma offre un catalogo utilizzabile dal browser, ricerca, trasferimento dei file nei percorsi compatibili, Flow, controlli tecnici sui risultati, funzioni di lavoro locale, preferiti e pacchetti offline selezionati. Strumento, formato di input, browser e accesso alle funzioni determinano ciò che è disponibile in uno specifico percorso.
 
+La homepage mostra 12 categorie distinte e schede che aprono direttamente gli strumenti. Recenti e Preferiti restano disponibili quando la sezione personale è visibile; la vista vuota dei preferiti spiega come salvare uno strumento dalla sua area di lavoro. [Segui i primi passi](QUICK_START_IT.md).
+
 Questo elenco riassume capacità del prodotto, non certifica ogni input, browser o strumento. Il sito aggiornato e le sue note di rilascio rimangono il riferimento per le modifiche pubblicate.
 
 ## Priorità attuali del prodotto
@@ -30,7 +32,7 @@ Prima di descriverlo come disponibile, un modulo autonomo deve avere contratti d
 
 ## Toolavio Action Engine — integrazione attuale
 
-**TAE 0.3.1 Build 2 / Toolavio 10.4.1 Build 2:** Free5 incorpora i cinque strumenti PDF originali in qualsiasi sito HTTPS senza account o autorizzazione del dominio. Widget e amministrazione supportano 17 lingue. I siti registrati conservano autorizzazione dell’esatta origine e attivazione; il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili vanno scelti e salvati esplicitamente per ciascun sito. La compatibilità a catalogo non certifica ogni input o browser. Fotocamera e OCR del testo fotografato sono esclusi.
+**TAE 0.3.2 Build 1 / Toolavio 10.4.2 Build 1:** Free5 incorpora i cinque strumenti PDF originali in qualsiasi sito HTTPS senza account o autorizzazione del dominio. Widget e amministrazione supportano 17 lingue. I siti registrati conservano autorizzazione dell’esatta origine e attivazione; il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili vanno scelti e salvati esplicitamente per ciascun sito. La compatibilità a catalogo non certifica ogni input o browser. Fotocamera e OCR del testo fotografato sono esclusi.
 
 Parti da **copia il codice generato → incollalo in un’area HTML supportata → pubblica la pagina HTTPS**. Non serve installare applicazione o database sul sito cliente. La [guida d’integrazione](../tae/README.it.md) spiega le due modalità, i limiti e le richieste di rete. Motori e codice amministrativo restano privati.
 

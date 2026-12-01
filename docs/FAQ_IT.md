@@ -4,6 +4,16 @@
 
 [Panoramica](../README.it.md) · [Guida rapida](QUICK_START_IT.md) · [Supporto](../SUPPORT.it.md)
 
+## Dove trovo Recenti e Preferiti?
+
+Quando la sezione personale è visibile nella homepage, puoi scegliere sia **Recenti** sia **Preferiti**, anche se uno dei due elenchi è vuoto. I recenti dipendono dall’attivazione della cronologia.
+
+Per salvare il primo preferito, apri uno strumento e scegli **☆ Aggiungi ai preferiti** nella sua area di lavoro. Torna nella homepage e scegli **Preferiti**. Il preferito è un collegamento allo strumento: non salva il file o il risultato.
+
+## Che cosa aprono le categorie nella homepage?
+
+Ciascuna delle 12 schede apre direttamente la propria categoria. Scegli un’azione rapida per un’attività comune, cerca un’operazione precisa oppure seleziona un file per trovare strumenti compatibili. [Vedi categorie e primi passi](QUICK_START_IT.md).
+
 ## Come aggiorno una pagina già aperta?
 
 Conserva gli originali e scarica prima i risultati importanti. Quando sei pronto, usa il comando di aggiornamento del sito e ricarica una vecchia pagina se necessario. L'aggiornamento non richiede di cancellare i dati del sito nel browser. Se Toolavio segnala un pacchetto offline non aggiornato, preparalo nuovamente mentre sei online. Lo spazio del browser conserva i propri limiti e non è un backup.
@@ -58,7 +68,7 @@ Soltanto le verifiche effettivamente eseguite, per esempio la sintassi JSON vali
 
 Toolavio Core resta un progetto di sviluppo separato; qui non è offerto un pacchetto Core installabile. TAE è un’integrazione ospitata, non un’applicazione da installare sul tuo server.
 
-**TAE 0.3.1 Build 2 / Toolavio 10.4.1 Build 2:** Free5 incorpora i cinque strumenti PDF originali in qualsiasi sito HTTPS senza account o autorizzazione del dominio. Widget e amministrazione supportano 17 lingue. I siti registrati conservano autorizzazione dell’esatta origine e attivazione; il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili vanno scelti e salvati esplicitamente per ciascun sito. La compatibilità a catalogo non certifica ogni input o browser. Fotocamera e OCR del testo fotografato sono esclusi.
+**TAE 0.3.2 Build 1 / Toolavio 10.4.2 Build 1:** Free5 incorpora i cinque strumenti PDF originali in qualsiasi sito HTTPS senza account o autorizzazione del dominio. Widget e amministrazione supportano 17 lingue. I siti registrati conservano autorizzazione dell’esatta origine e attivazione; il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili vanno scelti e salvati esplicitamente per ciascun sito. La compatibilità a catalogo non certifica ogni input o browser. Fotocamera e OCR del testo fotografato sono esclusi.
 
 Parti da **copia il codice generato → incollalo in un’area HTML supportata → pubblica la pagina HTTPS**. Non serve installare applicazione o database sul sito cliente. La [guida d’integrazione](../tae/README.it.md) spiega le due modalità, i limiti e le richieste di rete. Motori e codice amministrativo restano privati.
 

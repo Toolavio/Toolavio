@@ -11,6 +11,10 @@
 
 ---
 
+## Find a tool
+
+Start on the homepage by searching for your task, choosing a quick action or one of the 12 direct category links, or selecting a file to see compatible tools. Open a tool, check its input and options, then run and inspect the result. [The quick start guide](QUICK_START.md) explains the category links and how to add a favorite with ☆ Add to favorites.
+
 ## What Toolavio is
 
 Toolavio is a digital toolbox accessible through the web. The platform presents approximately **1,000 operations in 12 categories**, with interfaces available in **17 languages**.
@@ -130,7 +134,7 @@ This repository offers the public TAE integration loader and client guides, not 
 
 ### Toolavio Action Engine
 
-**TAE 0.3.1 Build 2 / Toolavio 10.4.1 Build 2** offers two clear installation modes. Free5 provides merge, extract, remove, rotate and reorder PDF pages on any HTTPS website without an account or domain approval. A registered installation is authorised and activated for its exact HTTPS origin by the dedicated operator. Its 998 compatible catalog entries include the five defaults; additional compatible tools require explicit per-site selection. This is not a certification of every input, browser or operation. Widget and administration use 17 languages.
+**TAE 0.3.2 Build 1 / Toolavio 10.4.2 Build 1** offers two clear installation modes. Free5 provides merge, extract, remove, rotate and reorder PDF pages on any HTTPS website without an account or domain approval. A registered installation is authorised and activated for its exact HTTPS origin by the dedicated operator. Its 998 compatible catalog entries include the five defaults; additional compatible tools require explicit per-site selection. This is not a certification of every input, browser or operation. Widget and administration use 17 languages.
 
 PDF contents and results are processed locally. Loading resources and technical access checks still requires a connection; TAE is not an offline pack. The protected management panel shows browser-declared HTTPS origins, first/last activity and aggregate five-minute estimates, not people or certified installations. The guide explains DNT/GPC and progressive cleanup after 90 days of inactivity. No real statistics or administration code are published here.
 

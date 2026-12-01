@@ -11,6 +11,10 @@
 
 ---
 
+## Das passende Werkzeug finden
+
+Auf der Startseite kannst du nach deiner Aufgabe suchen, eine Schnellaktion oder eine der 12 direkt verlinkten Kategorien wählen oder mit einer Datei beginnen, um passende Werkzeuge zu finden. Öffne ein Werkzeug, prüfe Eingabe und Optionen und führe die Aktion aus. Die [Kurzanleitung](QUICK_START_DE.md) zeigt die Kategorien und erklärt, wie du mit ☆ Zu Favoriten hinzufügen einen Favoriten speicherst.
+
 ## Was Toolavio ist
 
 Toolavio ist ein digitaler Werkzeugkasten im Web. Die Plattform bietet einen Katalog mit rund **1.000 Operationen in 12 Kategorien** und Oberflächen in **17 Sprachen**.
@@ -130,7 +134,7 @@ Dieses Repository bietet den öffentlichen TAE-Integrationsloader und Kundenanle
 
 ### Toolavio Action Engine
 
-**TAE 0.3.1 Build 2 / Toolavio 10.4.1 Build 2** bietet zwei klare Installationsarten. Free5 ermöglicht das Zusammenführen, Extrahieren, Entfernen, Drehen und Neuordnen von PDF-Seiten auf jeder HTTPS-Website ohne Konto oder Domainfreigabe. Eine registrierte Installation wird vom zuständigen Operator für ihre genaue HTTPS-Origin freigegeben und aktiviert. Die 998 kompatiblen Katalogeinträge enthalten die fünf Standardwerkzeuge; weitere kompatible Werkzeuge erfordern eine ausdrückliche Auswahl pro Website. Das zertifiziert nicht jede Eingabe, jeden Browser oder jede Operation. Widget und Verwaltung nutzen 17 Sprachen.
+**TAE 0.3.2 Build 1 / Toolavio 10.4.2 Build 1** bietet zwei klare Installationsarten. Free5 ermöglicht das Zusammenführen, Extrahieren, Entfernen, Drehen und Neuordnen von PDF-Seiten auf jeder HTTPS-Website ohne Konto oder Domainfreigabe. Eine registrierte Installation wird vom zuständigen Operator für ihre genaue HTTPS-Origin freigegeben und aktiviert. Die 998 kompatiblen Katalogeinträge enthalten die fünf Standardwerkzeuge; weitere kompatible Werkzeuge erfordern eine ausdrückliche Auswahl pro Website. Das zertifiziert nicht jede Eingabe, jeden Browser oder jede Operation. Widget und Verwaltung nutzen 17 Sprachen.
 
 PDF-Inhalte und Ergebnisse werden lokal verarbeitet. Ressourcen und technische Zugriffsprüfungen benötigen weiterhin eine Verbindung; TAE ist kein Offline-Paket. Die geschützte Verwaltung zeigt vom Browser gemeldete HTTPS-Origins, erste/letzte Aktivität und Fünf-Minuten-Aggregate als Schätzwerte, keine Personen oder bestätigten Installationen. Die Anleitung erläutert DNT/GPC und die schrittweise Bereinigung nach 90 Tagen Inaktivität. Hier werden weder echte Statistikdaten noch Verwaltungscode veröffentlicht.
 

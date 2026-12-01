@@ -12,17 +12,31 @@ Questo repository pubblico contiene guide, esempi inventati e un loader d'integr
 
 ## Versione attuale
 
+**Toolavio 10.4.2 · Build 1 e TAE 0.3.2 · Build 1. Pubblicazione: 2026-12-01T16:58:36.496Z (UTC).** [Leggi le note ufficiali](https://toolavio.com/it/updates.html).
+
+La homepage presenta un collegamento diretto distinto per ciascuna delle 12 categorie e schede degli strumenti più chiare. Quando è visibile la sezione personale, Recenti e Preferiti restano entrambi disponibili, con le istruzioni per aggiungere il primo preferito. Pagine e aree di lavoro hanno uno stile più uniforme e Pro usa il comando Accedi. Free5 conserva gli stessi cinque strumenti PDF, lo stesso codice di integrazione e le 17 lingue.
+
+Le pagine selezionate conservano anche **203 esempi controllati con i rispettivi motori** e **354 equazioni ricavate dalle conversioni di unità configurate**. Questi controlli riguardano input dichiarati e relazioni configurate: non certificano ogni operazione né calibrano indipendentemente le conversioni. Salva i risultati importanti prima di aggiornare una pagina già aperta.
+
+Dopo l’aggiornamento, riscarica i pacchetti offline che utilizzi. Preferiti, preset e progetti locali vengono conservati.
+
+## Versione documentata precedente
+
 **Toolavio 10.4.1 · Build 2 e TAE 0.3.1 · Build 2. Pubblicazione: 2026-12-01T10:22:59.013Z (UTC).** [Leggi le note ufficiali](https://toolavio.com/it/updates.html).
 
 L’aggiornamento rende più chiaro come trovare e completare le attività comuni: azioni rapide separate dalle funzioni avanzate facoltative, moduli e risultati più comprensibili e un passaggio esplicito per creare e scaricare il PDF in Studio. Corregge inoltre validazione degli input, conversioni di testo e date, ricerca e risorse nella cache. Free5 resta composto da cinque strumenti PDF pubblici; gli altri compatibili richiedono una scelta esplicita per sito registrato.
 
-Le pagine selezionate conservano anche **203 esempi controllati con i rispettivi motori** e **354 equazioni ricavate dalle conversioni di unità configurate**. Questi controlli riguardano input dichiarati e relazioni configurate: non certificano ogni operazione né calibrano indipendentemente le conversioni. Salva i risultati importanti prima di aggiornare una pagina già aperta.
-
 ## Completa un'operazione
 
-1. Descrivi l'obiettivo nella homepage, scegli una categoria oppure seleziona un file per trovare strumenti compatibili.
-2. Apri lo strumento e controlla input, impostazioni e limiti.
-3. Esegui l'operazione, controlla il risultato e scarica ciò che vuoi conservare.
+Scegli da dove iniziare nella [homepage](https://toolavio.com/it/):
+
+- **Cerca:** descrivi quello che vuoi fare e apri il suggerimento adatto.
+- **Scegli direttamente:** apri un’azione rapida oppure una delle 12 categorie. Ogni categoria porta al proprio elenco di strumenti.
+- **Parti da un file:** seleziona un file o trascinalo nell’area disponibile, poi apri uno strumento compatibile. Controlla che l’input sia presente nell’area di lavoro.
+
+Imposta le opzioni, esegui l’operazione, controlla il risultato e scarica ciò che vuoi conservare.
+
+[Trova uno strumento](docs/QUICK_START_IT.md)
 
 Per una singola operazione non serve imparare il sistema dei flussi. Molti strumenti pubblici funzionano senza account.
 
@@ -41,11 +55,17 @@ Prova i [piccoli file CSV e JSON inventati](examples/README.it.md), oppure segui
 
 Ricerca e Universal Drop aiutano a trovare un'operazione compatibile. Flow collega i passaggi supportati; My Toolavio raccoglie preferiti e strumenti recenti. Private Vault permette di salvare esplicitamente i contenuti supportati nello stesso browser. Condividere un flusso invia una procedura; condividere un risultato è un'azione distinta che può inviare il file.
 
+Quando la sezione personale è visibile nella homepage, puoi scegliere sia **Recenti** sia **Preferiti**, anche se uno dei due elenchi è vuoto. I recenti dipendono dall’attivazione della cronologia.
+
+Per salvare il primo preferito, apri uno strumento e scegli **☆ Aggiungi ai preferiti** nella sua area di lavoro. Torna nella homepage e scegli **Preferiti**. Il preferito è un collegamento allo strumento: non salva il file o il risultato.
+
 [Leggi le otto funzionalità](docs/GUIDA_FUNZIONI_IT.md). La disponibilità dipende da operazione, formato, browser e requisiti di accesso; un controllo tecnico non certifica ogni aspetto del contenuto.
 
 ## Toolavio Pro
 
 Pro offre un'area documenti dedicata e PDF Studio per organizzare pagine, aggiungere testo e firme visibili, annotazioni, modelli e flussi documentali supportati.
+
+In Pro, **Accedi** apre l’accesso all’account.
 
 In PDF Studio apporta le modifiche, scegli **Crea PDF**, quindi scarica e riapri il file preparato. La demo pubblica permette di provare il percorso, senza sbloccare un account a pagamento.
 

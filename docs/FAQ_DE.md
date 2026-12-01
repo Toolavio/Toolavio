@@ -4,6 +4,16 @@
 
 [Überblick](../README.de.md) · [Schnellstart](QUICK_START_DE.md) · [Support](../SUPPORT.de.md)
 
+## Wo finde ich Zuletzt verwendet und Favoriten?
+
+Wenn dein persönlicher Bereich auf der Startseite angezeigt wird, kannst du zwischen **Zuletzt verwendet** und **Favoriten** wechseln, auch wenn eine der Listen leer ist. Die zuletzt verwendeten Werkzeuge hängen davon ab, ob der Verlauf eingeschaltet ist.
+
+Öffne ein Werkzeug und wähle im Arbeitsbereich **☆ Zu Favoriten hinzufügen**. Danach findest du es auf der Startseite unter **Favoriten** wieder. Ein Favorit speichert eine Verknüpfung zum Werkzeug, nicht deine Datei oder dein Ergebnis.
+
+## Was öffnen die Kategorien auf der Startseite?
+
+Jede der 12 Karten öffnet direkt ihre eigene Kategorie. Wähle eine Schnellaktion für eine häufige Aufgabe, suche nach einer bestimmten Aktion oder wähle eine Datei, um passende Werkzeuge zu finden. [Kategorien und erste Schritte ansehen](QUICK_START_DE.md).
+
 ## Wie aktualisiere ich eine geöffnete Seite?
 
 Bewahre die Originale auf und lade wichtige Ergebnisse zuerst herunter. Nutze die Aktualisierungsfunktion der Website, wenn du bereit bist, und lade eine ältere Seite bei Bedarf neu. Ein Update erfordert nicht das Löschen der Website-Daten im Browser. Wenn Toolavio ein Offline-Paket als veraltet kennzeichnet, bereite es online erneut vor. Der Browserspeicher unterliegt weiterhin seinen normalen Grenzen und ist kein Backup.
@@ -58,7 +68,7 @@ Nur die tatsächlich ausgeführten Prüfungen, etwa gültige JSON-Syntax oder ei
 
 Toolavio Core bleibt ein separates Entwicklungsvorhaben; hier wird kein installierbares Core-Paket angeboten. TAE ist eine gehostete Integration, keine Anwendung zur Installation auf deinem Server.
 
-**TAE 0.3.1 Build 2 / Toolavio 10.4.1 Build 2:** Free5 bettet die fünf ursprünglichen PDF-Werkzeuge in jede HTTPS-Website ohne Konto oder Domainfreigabe ein. Widget und Verwaltung unterstützen 17 Sprachen. Registrierte Websites behalten die Freigabe ihrer genauen Origin und die Aktivierung; ihr Katalog enthält 998 kompatible Einträge einschließlich der fünf Standardwerkzeuge. Weitere kompatible Werkzeuge müssen für jede Website ausdrücklich ausgewählt und gespeichert werden. Die Katalogkennzeichnung zertifiziert nicht jede Eingabe oder jeden Browser. Kameraaufnahme und Texterkennung aus Fotos sind ausgeschlossen.
+**TAE 0.3.2 Build 1 / Toolavio 10.4.2 Build 1:** Free5 bettet die fünf ursprünglichen PDF-Werkzeuge in jede HTTPS-Website ohne Konto oder Domainfreigabe ein. Widget und Verwaltung unterstützen 17 Sprachen. Registrierte Websites behalten die Freigabe ihrer genauen Origin und die Aktivierung; ihr Katalog enthält 998 kompatible Einträge einschließlich der fünf Standardwerkzeuge. Weitere kompatible Werkzeuge müssen für jede Website ausdrücklich ausgewählt und gespeichert werden. Die Katalogkennzeichnung zertifiziert nicht jede Eingabe oder jeden Browser. Kameraaufnahme und Texterkennung aus Fotos sind ausgeschlossen.
 
 Beginne mit **generierten Code kopieren → in einen unterstützten HTML-Bereich einfügen → HTTPS-Seite veröffentlichen**. Beim Website-Kunden ist keine Anwendungs- oder Datenbankinstallation erforderlich. Die [Integrationsanleitung](../tae/README.de.md) erklärt beide Betriebsarten, Dateigrenzen und Netzwerkanfragen. Verarbeitungsmodule und Verwaltungscode bleiben privat.
 

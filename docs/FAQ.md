@@ -4,6 +4,16 @@
 
 [Overview](../README.md) · [Quick start](QUICK_START.md) · [Support](../SUPPORT.md)
 
+## Where are Recent and Favorites?
+
+When your tools section is shown on the homepage, both **Recent** and **Favorites** are available, even if one list is empty. Recent tools depend on whether history is enabled.
+
+To save your first favorite, open a tool and choose **☆ Add to favorites** in its workspace. Return to the homepage and choose **Favorites**. A favorite is a shortcut to the tool; it does not save your file or result.
+
+## What do the homepage category cards open?
+
+Each of the 12 category cards opens that category directly. Use a quick action for a common task, search for a particular operation, or choose a file to find compatible tools. [See the category links and first steps](QUICK_START.md).
+
 ## How do I update an already open page?
 
 Keep originals and download important results first. Follow the site's update control when you are ready, then reload an old page if needed. Preparing an update does not require clearing browser site data. If Toolavio marks an offline toolkit as outdated, prepare it again while online. Browser storage remains subject to its normal limits and is not a backup.
@@ -58,7 +68,7 @@ Only the checks actually performed, such as valid JSON syntax or a readable imag
 
 Toolavio Core remains a separate development initiative; no installable Core package is offered here. TAE is a hosted integration, not an application to install on your server.
 
-**TAE 0.3.1 Build 2 / Toolavio 10.4.1 Build 2:** Free5 embeds the five original PDF tools on any HTTPS website without an account or domain approval. Widget and administration support 17 languages. Registered sites retain exact-origin authorisation and activation; their catalog contains 998 compatible entries including the five defaults. Other compatible tools must be explicitly selected and saved for each site. A catalog flag does not certify every input or browser. Camera capture and photo-to-text OCR are excluded.
+**TAE 0.3.2 Build 1 / Toolavio 10.4.2 Build 1:** Free5 embeds the five original PDF tools on any HTTPS website without an account or domain approval. Widget and administration support 17 languages. Registered sites retain exact-origin authorisation and activation; their catalog contains 998 compatible entries including the five defaults. Other compatible tools must be explicitly selected and saved for each site. A catalog flag does not certify every input or browser. Camera capture and photo-to-text OCR are excluded.
 
 Start with **copy the generated code → paste it into a supported HTML area → publish the HTTPS page**. No customer-side application or database setup is needed. The [integration guide](../tae/README.md) explains the two modes, file limits and network requests. Processing engines and administration source remain private.
 

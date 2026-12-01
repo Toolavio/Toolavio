@@ -8,6 +8,39 @@ Try these three tasks with non-sensitive sample data. The walkthroughs describe 
 
 **Keep your originals.** The ready-to-use [CSV and JSON samples](../examples/README.md) are fictional; you do not need private documents to try the data tools.
 
+## Find a tool
+
+Choose a starting point on the [homepage](https://toolavio.com/en/):
+
+- **Search:** describe the task and open the matching suggestion.
+- **Choose directly:** select a quick action or one of the 12 category links. Each category opens its own tool list.
+- **Start with a file:** choose a file or drop it in the available area, then open a compatible tool. Check that the input appears in its workspace.
+
+Set the options, run the operation, review the result and download what you want to keep.
+
+## The 12 categories
+
+Each category is a separate direct link:
+
+- [PDF](https://toolavio.com/en/pdf/)
+- [Images](https://toolavio.com/en/images/)
+- [Spreadsheets and data](https://toolavio.com/en/spreadsheet/)
+- [Text](https://toolavio.com/en/text/)
+- [Calculators](https://toolavio.com/en/calculators/)
+- [Finance](https://toolavio.com/en/finance/)
+- [Date and time](https://toolavio.com/en/date-time/)
+- [Developer tools](https://toolavio.com/en/developer/)
+- [Web and SEO](https://toolavio.com/en/web-seo/)
+- [Media](https://toolavio.com/en/media/)
+- [Privacy and security](https://toolavio.com/en/privacy-security/)
+- [Everyday tools](https://toolavio.com/en/everyday/)
+
+## Recent tools and Favorites
+
+When your tools section is shown on the homepage, both **Recent** and **Favorites** are available, even if one list is empty. Recent tools depend on whether history is enabled.
+
+To save your first favorite, open a tool and choose **☆ Add to favorites** in its workspace. Return to the homepage and choose **Favorites**. A favorite is a shortcut to the tool; it does not save your file or result.
+
 ## 1. Turn images into one PDF
 
 **Open:** [Images to PDF](https://toolavio.com/en/images-to-pdf/).

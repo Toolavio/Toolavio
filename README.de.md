@@ -12,17 +12,31 @@ Dieses öffentliche Repository enthält Anleitungen, fiktive Beispiele und einen
 
 ## Aktuelle Version
 
+**Toolavio 10.4.2 · Build 1 und TAE 0.3.2 · Build 1. Veröffentlicht: 2026-12-01T16:58:36.496Z (UTC).** [Offizielle Release-Hinweise lesen](https://toolavio.com/de/updates.html).
+
+Die Startseite bietet für jede der 12 Kategorien einen eigenen direkten Link und übersichtlichere Werkzeugkarten. Wenn der persönliche Bereich angezeigt wird, bleiben Zuletzt verwendet und Favoriten verfügbar; die leere Favoritenansicht erklärt das erste Speichern. Seiten und Arbeitsbereiche haben ein einheitlicheres Erscheinungsbild, und Pro verwendet die klare Schaltfläche Anmelden. Free5 behält dieselben fünf PDF-Werkzeuge, denselben Einbettungscode und die 17 Sprachen.
+
+Ausgewählte Werkzeugseiten enthalten weiterhin **203 mit den Verarbeitungsmodulen geprüfte Beispiele** und **354 aus konfigurierten Einheitenumrechnungen abgeleitete Gleichungen**. Diese Prüfungen betreffen angegebene Eingaben und konfigurierte Beziehungen; sie zertifizieren nicht jede Operation und kalibrieren Umrechnungen nicht unabhängig. Lade wichtige Ergebnisse herunter, bevor du eine geöffnete Seite aktualisierst.
+
+Lade nach der Aktualisierung benötigte Offlinepakete erneut herunter. Favoriten, Vorlagen und lokale Projekte bleiben erhalten.
+
+## Zuvor dokumentierte Version
+
 **Toolavio 10.4.1 · Build 2 und TAE 0.3.1 · Build 2. Veröffentlicht: 2026-12-01T10:22:59.013Z (UTC).** [Offizielle Release-Hinweise lesen](https://toolavio.com/de/updates.html).
 
 Das Update erleichtert häufige Aufgaben: Schnellaktionen sind von optionalen erweiterten Funktionen getrennt, Formulare und Ergebnisaktionen verständlicher, und PDF Studio erklärt den Schritt vom Erstellen zum Herunterladen. Dazu kommen Korrekturen bei Eingabeprüfungen, Text- und Datumsumwandlungen, Suche und zwischengespeicherten Ressourcen. Free5 bleibt bei fünf öffentlichen PDF-Werkzeugen; weitere kompatible Werkzeuge erfordern eine ausdrückliche Auswahl je registrierter Website.
 
-Ausgewählte Werkzeugseiten enthalten weiterhin **203 mit den Verarbeitungsmodulen geprüfte Beispiele** und **354 aus konfigurierten Einheitenumrechnungen abgeleitete Gleichungen**. Diese Prüfungen betreffen angegebene Eingaben und konfigurierte Beziehungen; sie zertifizieren nicht jede Operation und kalibrieren Umrechnungen nicht unabhängig. Lade wichtige Ergebnisse herunter, bevor du eine geöffnete Seite aktualisierst.
-
 ## Eine Aufgabe erledigen
 
-1. Beschreibe dein Ziel auf der Startseite, wähle eine Kategorie oder eine Datei aus, um passende Werkzeuge zu finden.
-2. Öffne das Werkzeug und prüfe Eingaben, Einstellungen und Grenzen.
-3. Führe die Operation aus, prüfe das Ergebnis und lade herunter, was du behalten möchtest.
+Auf der [Startseite](https://toolavio.com/de/) hast du drei einfache Einstiegsmöglichkeiten:
+
+- **Suchen:** Beschreibe dein Ziel im Suchfeld und öffne den passenden Vorschlag.
+- **Direkt auswählen:** Wähle eine Schnellaktion oder eine der 12 Kategorien. Jede Kategorie öffnet ihre eigene Werkzeugliste.
+- **Mit einer Datei beginnen:** Wähle eine Datei aus oder ziehe sie in den vorgesehenen Bereich. Öffne anschließend ein Werkzeug, das dieses Format unterstützt. Prüfe im Arbeitsbereich, ob die Datei übernommen wurde.
+
+Stelle die benötigten Optionen ein, führe die Aktion aus und prüfe das Ergebnis. Lade herunter, was du behalten möchtest.
+
+[Das passende Werkzeug finden](docs/QUICK_START_DE.md)
 
 Für eine einzelne Operation musst du das Workflow-System nicht erlernen. Viele öffentliche Werkzeuge funktionieren ohne Konto.
 
@@ -41,11 +55,17 @@ Probiere die [kleinen fiktiven CSV- und JSON-Dateien](examples/README.de.md) ode
 
 Suche und Universal Drop helfen, passende Operationen zu finden. Flow verbindet unterstützte Schritte; My Toolavio bietet Favoriten und zuletzt verwendete Werkzeuge. Private Vault kann unterstützte Inhalte ausdrücklich im selben Browser speichern. Einen Workflow zu teilen übermittelt eine Vorgehensweise; das Teilen einer Ergebnisdatei ist eine separate Aktion.
 
+Wenn dein persönlicher Bereich auf der Startseite angezeigt wird, kannst du zwischen **Zuletzt verwendet** und **Favoriten** wechseln, auch wenn eine der Listen leer ist. Die zuletzt verwendeten Werkzeuge hängen davon ab, ob der Verlauf eingeschaltet ist.
+
+Öffne ein Werkzeug und wähle im Arbeitsbereich **☆ Zu Favoriten hinzufügen**. Danach findest du es auf der Startseite unter **Favoriten** wieder. Ein Favorit speichert eine Verknüpfung zum Werkzeug, nicht deine Datei oder dein Ergebnis.
+
 [Die acht Funktionen kennenlernen](docs/FEATURES_DE.md). Verfügbarkeit hängt von Operation, Format, Browser und Zugriffsrechten ab. Eine technische Prüfung bestätigt nicht automatisch jeden Aspekt des Inhalts.
 
 ## Toolavio Pro
 
 Pro bietet einen eigenen Dokumentbereich und PDF Studio: unterstützte Seitenorganisation, Text und sichtbare Unterschriften hinzufügen, Anmerkungen, Vorlagen und Dokumentabläufe.
+
+In Pro führt **Anmelden** zum Kontozugang.
 
 Bearbeite die Datei in PDF Studio, wähle **PDF erstellen**, lade die vorbereitete Datei herunter und öffne sie erneut. Die öffentliche Demo dient zum Ausprobieren des Ablaufs und schaltet kein kostenpflichtiges Konto frei.
 

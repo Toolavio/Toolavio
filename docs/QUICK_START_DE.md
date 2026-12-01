@@ -8,6 +8,39 @@ Probiere diese drei Aufgaben mit nicht vertraulichen Beispieldaten. Die Anleitun
 
 **Bewahre deine Originale auf.** Die [CSV- und JSON-Beispiele](../examples/README.de.md) sind erfunden; für die Datenwerkzeuge brauchst du keine privaten Dokumente.
 
+## Das passende Werkzeug finden
+
+Auf der [Startseite](https://toolavio.com/de/) hast du drei einfache Einstiegsmöglichkeiten:
+
+- **Suchen:** Beschreibe dein Ziel im Suchfeld und öffne den passenden Vorschlag.
+- **Direkt auswählen:** Wähle eine Schnellaktion oder eine der 12 Kategorien. Jede Kategorie öffnet ihre eigene Werkzeugliste.
+- **Mit einer Datei beginnen:** Wähle eine Datei aus oder ziehe sie in den vorgesehenen Bereich. Öffne anschließend ein Werkzeug, das dieses Format unterstützt. Prüfe im Arbeitsbereich, ob die Datei übernommen wurde.
+
+Stelle die benötigten Optionen ein, führe die Aktion aus und prüfe das Ergebnis. Lade herunter, was du behalten möchtest.
+
+## Die zwölf Kategorien
+
+Jede Kategorie hat einen eigenen direkten Link:
+
+- [PDF](https://toolavio.com/de/pdf/)
+- [Bilder](https://toolavio.com/de/images/)
+- [Tabellen und Daten](https://toolavio.com/de/spreadsheet/)
+- [Text](https://toolavio.com/de/text/)
+- [Rechner](https://toolavio.com/de/calculators/)
+- [Finanzen](https://toolavio.com/de/finance/)
+- [Datum und Uhrzeit](https://toolavio.com/de/date-time/)
+- [Entwicklerwerkzeuge](https://toolavio.com/de/developer/)
+- [Web und SEO](https://toolavio.com/de/web-seo/)
+- [Medien](https://toolavio.com/de/media/)
+- [Datenschutz und Sicherheit](https://toolavio.com/de/privacy-security/)
+- [Alltag](https://toolavio.com/de/everyday/)
+
+## Häufig verwendete Werkzeuge wiederfinden
+
+Wenn dein persönlicher Bereich auf der Startseite angezeigt wird, kannst du zwischen **Zuletzt verwendet** und **Favoriten** wechseln, auch wenn eine der Listen leer ist. Die zuletzt verwendeten Werkzeuge hängen davon ab, ob der Verlauf eingeschaltet ist.
+
+Öffne ein Werkzeug und wähle im Arbeitsbereich **☆ Zu Favoriten hinzufügen**. Danach findest du es auf der Startseite unter **Favoriten** wieder. Ein Favorit speichert eine Verknüpfung zum Werkzeug, nicht deine Datei oder dein Ergebnis.
+
 ## 1. Bilder in einem PDF zusammenfassen
 
 **Öffnen:** [PDF-Werkzeuge](https://toolavio.com/de/pdf/) und dort die Konvertierung von Bildern in PDF auswählen.
