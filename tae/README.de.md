@@ -1,6 +1,6 @@
 # Toolavio Action Engine — Integration in eine Website
 
-**Toolavio 10.4.3 Build 1 / TAE 0.3.2 Build 1. Veröffentlicht: 2026-12-01T19:18:39.542Z (UTC).** Siehe [offizielle Updates](https://toolavio.com/de/updates.html).
+**Toolavio 10.4.4 Build 1 / TAE 0.3.2 Build 1. Veröffentlicht: 2026-12-01T22:20:05.115Z (UTC).** Siehe [offizielle Updates](https://toolavio.com/de/updates.html).
 
 Die Darstellung und Bedienung folgen dem aktualisierten Toolavio-Layout. Free5 bietet weiterhin dieselben fünf PDF-Werkzeuge, denselben Einbettungscode und die bisherigen 17 Widget-Sprachen.
 

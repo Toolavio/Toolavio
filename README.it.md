@@ -12,6 +12,14 @@ Questo repository pubblico contiene guide, esempi inventati e un loader d'integr
 
 ## Versione attuale
 
+**Toolavio 10.4.4 · Build 1 e TAE 0.3.2 · Build 1. Pubblicazione: 2026-12-01T22:20:05.115Z (UTC).** [Leggi le note ufficiali](https://toolavio.com/it/updates.html).
+
+PDF Studio mantiene elementi aggiunti e aree da oscurare nella posizione scelta durante l’esportazione di pagine ruotate o ritagliate; le firme visibili sulle pagine PDF mantengono le proporzioni. Rinominare una chiave JSON con lo stesso nome conserva i dati, mentre un nome già assegnato a un’altra chiave produce un errore chiaro. Trasformazioni e confronti si fermano quando un numero perderebbe precisione, anziché arrotondarlo silenziosamente; la formattazione JSON conserva il testo originale dei numeri. Il confronto distingue array e oggetti e i nuovi messaggi spiegano come proseguire nella lingua scelta. È stata inoltre ripulita la struttura delle aree di lavoro PDF e immagini.
+
+Dopo l’aggiornamento, riscarica i pacchetti offline che utilizzi. Preferiti, preset e progetti locali vengono conservati.
+
+## Versione documentata precedente · Toolavio 10.4.3 Build 1
+
 **Toolavio 10.4.3 · Build 1 e TAE 0.3.2 · Build 1. Pubblicazione: 2026-12-01T19:18:39.542Z (UTC).** [Leggi le note ufficiali](https://toolavio.com/it/updates.html).
 
 Le spiegazioni degli strumenti e i messaggi sulla privacy sono più leggibili. Il simbolo e il nome Toolavio sono centrati sopra la sezione che descrive lo scopo dello strumento. Il footer mantiene i collegamenti esistenti in tre gruppi e Pro mostra testi di aiuto più leggibili nelle modalità chiara e scura già disponibili.

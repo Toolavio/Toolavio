@@ -12,6 +12,14 @@ This public repository contains user guides, fictional examples, and an integrat
 
 ## Current release
 
+**Toolavio 10.4.4 · Build 1 and TAE 0.3.2 · Build 1. Published: 2026-12-01T22:20:05.115Z (UTC).** [Read the official release notes](https://toolavio.com/en/updates.html).
+
+PDF Studio keeps added elements and redaction areas in the selected position when exporting rotated or cropped pages; visible signatures on PDF pages retain their proportions. Renaming a JSON key to the same name preserves its data, while an existing destination name produces a clear error. Transformations and comparisons stop when a number would lose precision instead of silently rounding it; JSON formatting preserves the original numeric text. Comparison distinguishes arrays from objects, and new errors explain how to continue in the selected language. PDF and image workspace markup has also been cleaned up.
+
+After updating, download the offline packs you use again. Favorites, presets and local projects are preserved.
+
+## Previous documented release · Toolavio 10.4.3 Build 1
+
 **Toolavio 10.4.3 · Build 1 and TAE 0.3.2 · Build 1. Published: 2026-12-01T19:18:39.542Z (UTC).** [Read the official release notes](https://toolavio.com/en/updates.html).
 
 Tool descriptions and privacy messages use clearer contrast. The Toolavio mark and name are centered above each tool’s purpose section. The footer keeps the existing links in three groups, and Pro’s existing light and dark views use more readable helper text.
