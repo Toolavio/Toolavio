@@ -12,6 +12,14 @@ Dieses öffentliche Repository enthält Anleitungen, fiktive Beispiele und einen
 
 ## Aktuelle Version
 
+**Toolavio 10.4.3 · Build 1 und TAE 0.3.2 · Build 1. Veröffentlicht: 2026-12-01T19:18:39.542Z (UTC).** [Offizielle Release-Hinweise lesen](https://toolavio.com/de/updates.html).
+
+Werkzeugbeschreibungen und Datenschutzhinweise sind kontrastreicher. Das Toolavio-Zeichen und der Name stehen mittig über der Zweckbeschreibung. Die Fußzeile fasst die vorhandenen Links in drei Bereiche zusammen; die bestehenden hellen und dunklen Pro-Ansichten zeigen besser lesbare Hilfetexte.
+
+Lade nach der Aktualisierung benötigte Offlinepakete erneut herunter. Favoriten, Vorlagen und lokale Projekte bleiben erhalten.
+
+## Zuvor dokumentierte Version · Toolavio 10.4.2 Build 1
+
 **Toolavio 10.4.2 · Build 1 und TAE 0.3.2 · Build 1. Veröffentlicht: 2026-12-01T16:58:36.496Z (UTC).** [Offizielle Release-Hinweise lesen](https://toolavio.com/de/updates.html).
 
 Die Startseite bietet für jede der 12 Kategorien einen eigenen direkten Link und übersichtlichere Werkzeugkarten. Wenn der persönliche Bereich angezeigt wird, bleiben Zuletzt verwendet und Favoriten verfügbar; die leere Favoritenansicht erklärt das erste Speichern. Seiten und Arbeitsbereiche haben ein einheitlicheres Erscheinungsbild, und Pro verwendet die klare Schaltfläche Anmelden. Free5 behält dieselben fünf PDF-Werkzeuge, denselben Einbettungscode und die 17 Sprachen.

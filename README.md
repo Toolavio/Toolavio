@@ -12,6 +12,14 @@ This public repository contains user guides, fictional examples, and an integrat
 
 ## Current release
 
+**Toolavio 10.4.3 · Build 1 and TAE 0.3.2 · Build 1. Published: 2026-12-01T19:18:39.542Z (UTC).** [Read the official release notes](https://toolavio.com/en/updates.html).
+
+Tool descriptions and privacy messages use clearer contrast. The Toolavio mark and name are centered above each tool’s purpose section. The footer keeps the existing links in three groups, and Pro’s existing light and dark views use more readable helper text.
+
+After updating, download the offline packs you use again. Favorites, presets and local projects are preserved.
+
+## Previous documented release · Toolavio 10.4.2 Build 1
+
 **Toolavio 10.4.2 · Build 1 and TAE 0.3.2 · Build 1. Published: 2026-12-01T16:58:36.496Z (UTC).** [Read the official release notes](https://toolavio.com/en/updates.html).
 
 The homepage now has a separate direct link for each of the 12 categories and clearer tool cards. Whenever your tools section is shown, both Recent and Favorites remain available, including an explanation for saving your first favorite. Page and workspace styles are more consistent, and Pro uses a clear Sign in label. Free5 retains the same five PDF tools, integration code and 17 languages.
