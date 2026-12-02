@@ -1,0 +1,57 @@
+# Previously documented Toolavio releases
+
+**English — main** · [Italiano](RELEASE_HISTORY_IT.md) · [Deutsch](RELEASE_HISTORY_DE.md)
+
+This page preserves the release text previously displayed in the main README, including its original dates. It is an archive of that documentation, not a second independently maintained product changelog. The [official Updates page](https://toolavio.com/en/updates.html) remains the reference for published product changes.
+
+[Back to the project](../README.md)
+
+## Current release
+
+**Toolavio 10.4.5 · Build 1 and TAE 0.3.2 · Build 1. Published: 2026-12-02T02:48:14.118Z (UTC).** [Read the official release notes](https://toolavio.com/en/updates.html).
+
+Clearer input errors, more relevant search and safer data conversions.
+
+- Normalized CSV column names remain unique, including names that already end in a numeric suffix.
+- Flattening JSON preserves empty objects; flattening and rebuilding nested objects reject conflicting paths. JSON conversions to CSV or XLSX stop when numbers would lose precision.
+- Invalid fields identify the relevant limit and receive keyboard focus. Editing or resetting clears the error association.
+- Improved matching of everyday requests and spelling mistakes in tool search.
+- Pro demo documents are generated in the selected language. Creating a blank page adds it to the demo without enabling personal-file imports.
+- Clarified the initial resource-loading requirement in offline metadata for the original PDF and image tools.
+- When updating footers in generated pages, the previous page is replaced only after the new page has been written completely.
+- The privacy panel takes up less space on small screens. Choices, consent settings and text size are unchanged; multiline button labels wrap without overlapping.
+
+After updating, download the offline packs you use again. Favorites, presets and local projects are preserved.
+
+## Previous documented release · Toolavio 10.4.4 Build 1
+
+**Toolavio 10.4.4 · Build 1 and TAE 0.3.2 · Build 1. Published: 2026-12-01T22:20:05.115Z (UTC).** [Read the official release notes](https://toolavio.com/en/updates.html).
+
+PDF Studio keeps added elements and redaction areas in the selected position when exporting rotated or cropped pages; visible signatures on PDF pages retain their proportions. Renaming a JSON key to the same name preserves its data, while an existing destination name produces a clear error. Transformations and comparisons stop when a number would lose precision instead of silently rounding it; JSON formatting preserves the original numeric text. Comparison distinguishes arrays from objects, and new errors explain how to continue in the selected language. PDF and image workspace markup has also been cleaned up.
+
+After updating, download the offline packs you use again. Favorites, presets and local projects are preserved.
+
+## Previous documented release · Toolavio 10.4.3 Build 1
+
+**Toolavio 10.4.3 · Build 1 and TAE 0.3.2 · Build 1. Published: 2026-12-01T19:18:39.542Z (UTC).** [Read the official release notes](https://toolavio.com/en/updates.html).
+
+Tool descriptions and privacy messages use clearer contrast. The Toolavio mark and name are centered above each tool’s purpose section. The footer keeps the existing links in three groups, and Pro’s existing light and dark views use more readable helper text.
+
+After updating, download the offline packs you use again. Favorites, presets and local projects are preserved.
+
+## Previous documented release · Toolavio 10.4.2 Build 1
+
+**Toolavio 10.4.2 · Build 1 and TAE 0.3.2 · Build 1. Published: 2026-12-01T16:58:36.496Z (UTC).** [Read the official release notes](https://toolavio.com/en/updates.html).
+
+The homepage now has a separate direct link for each of the 12 categories and clearer tool cards. Whenever your tools section is shown, both Recent and Favorites remain available, including an explanation for saving your first favorite. Page and workspace styles are more consistent, and Pro uses a clear Sign in label. Free5 retains the same five PDF tools, integration code and 17 languages.
+
+Selected tool pages also retain **203 examples checked with their processing engines** and **354 equations derived from configured unit conversions**. These checks cover stated inputs and configured relations; they do not certify every operation or independently calibrate conversions. Save important results before updating an already open page.
+
+After updating, download the offline packs you use again. Favorites, presets and local projects are preserved.
+
+## Previous documented release
+
+**Toolavio 10.4.1 · Build 2 and TAE 0.3.1 · Build 2. Published: 2026-12-01T10:22:59.013Z (UTC).** [Read the official release notes](https://toolavio.com/en/updates.html).
+
+This update makes common tasks easier to find and complete: quick actions are separated from optional advanced features, tool forms and result actions are clearer, and PDF Studio explains the create-then-download step. It also corrects input validation, text/date conversions, search and cached resources. Free5 stays five public PDF tools; registered extras still require explicit per-site selection.
+

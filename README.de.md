@@ -4,60 +4,70 @@
 
 [English — main](README.md) · [Italiano](README.it.md) · **Deutsch**
 
-Dateien konvertieren, Dokumente ordnen, Daten bereinigen und Berechnungen im Browser ausführen. Toolavio vereint rund **1.000 Operationen, 12 Kategorien und 17 Oberflächensprachen** auf einer Plattform.
+Dateien konvertieren, PDFs ordnen, Daten bereinigen und im Browser rechnen.
 
-**[Toolavio öffnen →](https://toolavio.com/de/)** · [Schnellstart](docs/QUICK_START_DE.md) · [Beispieldateien ausprobieren](examples/README.de.md)
+**[Toolavio ausprobieren →](https://toolavio.com/de/)** · **[5 kostenlose PDF-Werkzeuge ausprobieren](https://toolavio.com/tae/?lang=de)** · **[In deine Website einfügen](tae/README.de.md)**
 
-Dieses öffentliche Repository enthält Anleitungen, fiktive Beispiele und einen Integrationsloader. **Die Anwendung und ihre Verarbeitungsmodule sind nicht öffentlich.** Durch das Klonen dieses Repositorys wird Toolavio nicht installiert.
+Rund **1.000 Operationen · 12 Kategorien · 17 Oberflächensprachen**. Finde eine Operation, füge deine Eingabe hinzu, führe sie aus und lade das Ergebnis herunter oder kopiere es.
+
+## Fünf kostenlose PDF-Werkzeuge auf deiner Website
+
+PDF-Seiten zusammenführen, extrahieren, entfernen, drehen und neu ordnen. Free5 benötigt weder Konto noch Website-ID oder Domainfreigabe.
+
+```html
+<div id="toolavio-free"></div>
+<script src="https://toolavio.com/tae/embed.js" data-mode="free" data-container="toolavio-free" data-lang="de" async></script>
+```
+
+Füge beide Zeilen in einen unterstützten eigenen HTML-Bereich ein und veröffentliche die **HTTPS**-Seite. Die Website muss Toolavio-Skripte und Frames erlauben. Toolavio stellt die Werkzeuge bereit; auf deiner Website ist keine Anwendungs- oder Datenbankinstallation nötig.
+
+[Vollständige Integrationsanleitung](tae/README.de.md) · [HTML-Beispiel](tae/example.html) · [Sprache und Startwerkzeug wählen](https://toolavio.com/tae/?lang=de)
+
+Weitere kompatible Werkzeuge benötigen eine registrierte Installation und eine ausdrückliche Freigabe je Website durch den Toolavio-Operator. Ein Pro-Zugang gewährt keinen Administratorzugang.
+
+## Toolavio in der Anwendung
+
+![Toolavio-Startseite mit Suche und Dateiauswahl auf Englisch](assets/screenshots/toolavio-home-en.jpg)
+
+Toolavio-Startseite — tatsächliche englische Oberfläche.
+
+![Fünf PDF-Werkzeuge und Dateiauswahl auf der englischen öffentlichen Free5-Seite](assets/screenshots/toolavio-tae-free5-en.jpg)
+
+Free5 auf Toolavios öffentlicher Seite — tatsächliche englische Oberfläche.
+
+## Mit einer Aufgabe beginnen
+
+- **Werkzeug finden:** Suche nach deiner Aufgabe oder öffne eine Kategorie auf [Toolavio](https://toolavio.com/de/).
+- **Ein Beispiel ausprobieren:** Folge dem [Schnellstart](docs/QUICK_START_DE.md) mit [fiktiven CSV- und JSON-Dateien](examples/README.de.md).
+- **Ergebnis behalten:** Prüfe die Ausgabe und lade sie herunter oder kopiere sie. Bewahre die Originaldateien auf.
+
+## Ein Dokument mit Toolavio Pro bearbeiten
+
+[Pro kennenlernen](https://toolavio.com/pro/?lang=de) oder [PDF Studio mit einem erzeugten Demodokument ausprobieren](https://toolavio.com/pro/app/?demo=1&lang=de). Nimm unterstützte Änderungen vor, wähle **PDF erstellen**, lade das Ergebnis herunter und öffne es erneut. Die Demo erlaubt weder den Import persönlicher Dateien noch kostenpflichtigen Zugang. Sichtbare Unterschriften sind keine qualifizierten digitalen Signaturen.
 
 ## Aktuelle Version
 
-**Toolavio 10.4.5 · Build 1 und TAE 0.3.2 · Build 1. Veröffentlicht: 2026-12-02T02:48:14.118Z (UTC).** [Offizielle Release-Hinweise lesen](https://toolavio.com/de/updates.html).
+**Toolavio 10.4.5 · Build 1 / TAE 0.3.2 · Build 1.** Veröffentlicht: **2026-12-02T02:48:14.118Z (UTC)**. [Offizielle Updates](https://toolavio.com/de/updates.html) · [Zuvor dokumentierte Versionen](docs/RELEASE_HISTORY_DE.md).
 
-Klarere Eingabefehler, passendere Suchergebnisse und sicherere Datenumwandlungen.
+Klarere Eingabefehler, passendere Suchergebnisse und sicherere Datenumwandlungen. Lade nach der Aktualisierung benötigte Offlinepakete erneut herunter. Favoriten, Vorlagen und lokale Projekte bleiben erhalten.
 
-- Normalisierte CSV-Spaltennamen bleiben eindeutig, auch wenn Namen bereits ein numerisches Suffix enthalten.
-- Beim Abflachen von JSON bleiben leere Objekte erhalten. Beim Abflachen und Wiederherstellen verschachtelter Objekte werden widersprüchliche Pfade zurückgewiesen. JSON nach CSV oder XLSX wird bei drohendem Genauigkeitsverlust abgebrochen.
-- Ungültige Felder nennen die zutreffende Grenze und erhalten den Tastaturfokus. Bearbeiten oder Zurücksetzen entfernt die Fehlerzuordnung.
-- Alltägliche Anfragen und Tippfehler werden bei der Werkzeugsuche besser erkannt.
-- Pro-Demodokumente werden in der gewählten Sprache erstellt. Eine neue leere Seite wird der Demo hinzugefügt, ohne den Import persönlicher Dateien freizugeben.
-- Die Offline-Metadaten der ursprünglichen PDF- und Bildwerkzeuge erläutern den erforderlichen ersten Ressourcenabruf genauer.
-- Beim Aktualisieren der Fußzeilen in generierten Seiten wird die bisherige Seite erst ersetzt, wenn die neue vollständig geschrieben wurde.
-- Das Datenschutzfenster benötigt auf kleinen Bildschirmen weniger Platz. Auswahlmöglichkeiten, Einwilligungen und Schriftgröße bleiben unverändert; Schaltflächenbeschriftungen werden bei Bedarf ohne Überlappungen umgebrochen.
+<a id="zuvor-dokumentierte-version--toolavio-1044-build-1"></a>
+<a id="zuvor-dokumentierte-version--toolavio-1043-build-1"></a>
+<a id="zuvor-dokumentierte-version--toolavio-1042-build-1"></a>
+<a id="zuvor-dokumentierte-version"></a>
 
-Lade nach der Aktualisierung benötigte Offlinepakete erneut herunter. Favoriten, Vorlagen und lokale Projekte bleiben erhalten.
+Die früheren Versionsabschnitte stehen jetzt im [Dokumentationsarchiv](docs/RELEASE_HISTORY_DE.md).
 
-## Zuvor dokumentierte Version · Toolavio 10.4.4 Build 1
+## Anleitungen und Hilfe
 
-**Toolavio 10.4.4 · Build 1 und TAE 0.3.2 · Build 1. Veröffentlicht: 2026-12-01T22:20:05.115Z (UTC).** [Offizielle Release-Hinweise lesen](https://toolavio.com/de/updates.html).
+[Schnellstart](docs/QUICK_START_DE.md) · [Praktische Anwendungsfälle](docs/USE_CASES_DE.md) · [Funktionen](docs/FEATURES_DE.md) · [FAQ](docs/FAQ_DE.md) · [Projekt](docs/PROJECT_DE.md) · [Roadmap](docs/ROADMAP_DE.md)
 
-PDF Studio behält hinzugefügte Elemente und Schwärzungsbereiche beim Export gedrehter oder beschnittener Seiten an der gewählten Position; sichtbare Unterschriften auf PDF-Seiten behalten ihre Proportionen. Beim Umbenennen eines JSON-Schlüssels bleiben seine Daten erhalten, wenn der Name gleich bleibt. Ein bereits vergebener Zielname führt zu einer klaren Fehlermeldung. Transformationen und Vergleiche brechen ab, wenn Zahlen an Präzision verlieren würden, statt sie unbemerkt zu runden; die JSON-Formatierung erhält die ursprüngliche Zahlenschreibweise. Der Vergleich unterscheidet Arrays von Objekten, und neue Fehlermeldungen erklären in der gewählten Sprache, wie es weitergeht. Außerdem wurde die HTML-Struktur der PDF- und Bildarbeitsbereiche bereinigt.
+[Ein reproduzierbares Problem melden](https://github.com/Toolavio/Toolavio/issues/new/choose) · [Support](SUPPORT.de.md) · [Sicherheit](SECURITY.de.md) · [Mitwirken](CONTRIBUTING.de.md)
 
-Lade nach der Aktualisierung benötigte Offlinepakete erneut herunter. Favoriten, Vorlagen und lokale Projekte bleiben erhalten.
+Dieses Repository enthält öffentliche Anleitungen, fiktive Beispiele und den Integrationsloader. **Die Toolavio-Anwendung und ihre Verarbeitungsmodule bleiben nicht öffentlich.** Durch Klonen wird Toolavio nicht installiert. Veröffentliche keine privaten Dokumente oder Zugangsdaten in Issues.
 
-## Zuvor dokumentierte Version · Toolavio 10.4.3 Build 1
-
-**Toolavio 10.4.3 · Build 1 und TAE 0.3.2 · Build 1. Veröffentlicht: 2026-12-01T19:18:39.542Z (UTC).** [Offizielle Release-Hinweise lesen](https://toolavio.com/de/updates.html).
-
-Werkzeugbeschreibungen und Datenschutzhinweise sind kontrastreicher. Das Toolavio-Zeichen und der Name stehen mittig über der Zweckbeschreibung. Die Fußzeile fasst die vorhandenen Links in drei Bereiche zusammen; die bestehenden hellen und dunklen Pro-Ansichten zeigen besser lesbare Hilfetexte.
-
-Lade nach der Aktualisierung benötigte Offlinepakete erneut herunter. Favoriten, Vorlagen und lokale Projekte bleiben erhalten.
-
-## Zuvor dokumentierte Version · Toolavio 10.4.2 Build 1
-
-**Toolavio 10.4.2 · Build 1 und TAE 0.3.2 · Build 1. Veröffentlicht: 2026-12-01T16:58:36.496Z (UTC).** [Offizielle Release-Hinweise lesen](https://toolavio.com/de/updates.html).
-
-Die Startseite bietet für jede der 12 Kategorien einen eigenen direkten Link und übersichtlichere Werkzeugkarten. Wenn der persönliche Bereich angezeigt wird, bleiben Zuletzt verwendet und Favoriten verfügbar; die leere Favoritenansicht erklärt das erste Speichern. Seiten und Arbeitsbereiche haben ein einheitlicheres Erscheinungsbild, und Pro verwendet die klare Schaltfläche Anmelden. Free5 behält dieselben fünf PDF-Werkzeuge, denselben Einbettungscode und die 17 Sprachen.
-
-Ausgewählte Werkzeugseiten enthalten weiterhin **203 mit den Verarbeitungsmodulen geprüfte Beispiele** und **354 aus konfigurierten Einheitenumrechnungen abgeleitete Gleichungen**. Diese Prüfungen betreffen angegebene Eingaben und konfigurierte Beziehungen; sie zertifizieren nicht jede Operation und kalibrieren Umrechnungen nicht unabhängig. Lade wichtige Ergebnisse herunter, bevor du eine geöffnete Seite aktualisierst.
-
-Lade nach der Aktualisierung benötigte Offlinepakete erneut herunter. Favoriten, Vorlagen und lokale Projekte bleiben erhalten.
-
-## Zuvor dokumentierte Version
-
-**Toolavio 10.4.1 · Build 2 und TAE 0.3.1 · Build 2. Veröffentlicht: 2026-12-01T10:22:59.013Z (UTC).** [Offizielle Release-Hinweise lesen](https://toolavio.com/de/updates.html).
-
-Das Update erleichtert häufige Aufgaben: Schnellaktionen sind von optionalen erweiterten Funktionen getrennt, Formulare und Ergebnisaktionen verständlicher, und PDF Studio erklärt den Schritt vom Erstellen zum Herunterladen. Dazu kommen Korrekturen bei Eingabeprüfungen, Text- und Datumsumwandlungen, Suche und zwischengespeicherten Ressourcen. Free5 bleibt bei fünf öffentlichen PDF-Werkzeugen; weitere kompatible Werkzeuge erfordern eine ausdrückliche Auswahl je registrierter Website.
+<details>
+<summary>Mehr über Werkzeuge, Dateien, Pro, Integration und Datenschutz</summary>
 
 ## Eine Aufgabe erledigen
 
@@ -139,3 +149,5 @@ Bewahre Originale auf und prüfe wichtige Ergebnisse. Browserspeicher ist kein g
 [Melde ein reproduzierbares Problem](https://github.com/Toolavio/Toolavio/issues/new/choose) mit fiktiven Daten. Für Konten und vertrauliche Anliegen nutze [Support](SUPPORT.de.md). Melde mögliche Schwachstellen privat gemäß [Sicherheit](SECURITY.de.md). Veröffentliche keine Kundendateien, Zugangsdaten oder privaten Softwarearchive.
 
 Englisch ist die Hauptsprache der Dokumentation; Italienisch und Deutsch sind oben verlinkt. Dokumentationscommits sind keine Anwendungsreleases. Dieses Repository gewährt keine Open-Source-Lizenz für die nicht öffentliche Toolavio-Anwendung und verändert keine Drittanbieter-Lizenzen.
+
+</details>
