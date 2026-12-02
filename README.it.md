@@ -12,6 +12,23 @@ Questo repository pubblico contiene guide, esempi inventati e un loader d'integr
 
 ## Versione attuale
 
+**Toolavio 10.4.5 · Build 1 e TAE 0.3.2 · Build 1. Pubblicazione: 2026-12-02T02:48:14.118Z (UTC).** [Leggi le note ufficiali](https://toolavio.com/it/updates.html).
+
+Errori più chiari, ricerca più pertinente e conversioni dei dati più sicure.
+
+- I nomi normalizzati delle colonne CSV restano univoci anche quando contengono già un suffisso numerico.
+- L’appiattimento JSON conserva gli oggetti vuoti; l’appiattimento e la ricostruzione degli oggetti annidati rifiutano i percorsi in conflitto. Le conversioni JSON in CSV o XLSX si fermano se i numeri perderebbero precisione.
+- I campi non validi indicano il limite pertinente e ricevono il focus. Modifica e reimpostazione rimuovono l’associazione con l’errore.
+- Migliorato il riconoscimento delle richieste comuni e dei refusi nella ricerca degli strumenti.
+- I documenti demo Pro vengono generati nella lingua scelta. La creazione di una pagina vuota la aggiunge alla demo senza abilitare l’importazione di file personali.
+- Precisato nei metadati offline il primo caricamento delle risorse richiesto dagli strumenti PDF e immagini originali.
+- Durante l’aggiornamento dei piè di pagina nelle pagine generate, la pagina precedente viene sostituita soltanto quando la nuova è stata scritta completamente.
+- Il pannello privacy occupa meno spazio sugli schermi piccoli. Scelte, consensi e dimensioni del testo restano invariati; le etichette dei pulsanti vanno a capo senza sovrapporsi.
+
+Dopo l’aggiornamento, riscarica i pacchetti offline che utilizzi. Preferiti, preset e progetti locali vengono conservati.
+
+## Versione documentata precedente · Toolavio 10.4.4 Build 1
+
 **Toolavio 10.4.4 · Build 1 e TAE 0.3.2 · Build 1. Pubblicazione: 2026-12-01T22:20:05.115Z (UTC).** [Leggi le note ufficiali](https://toolavio.com/it/updates.html).
 
 PDF Studio mantiene elementi aggiunti e aree da oscurare nella posizione scelta durante l’esportazione di pagine ruotate o ritagliate; le firme visibili sulle pagine PDF mantengono le proporzioni. Rinominare una chiave JSON con lo stesso nome conserva i dati, mentre un nome già assegnato a un’altra chiave produce un errore chiaro. Trasformazioni e confronti si fermano quando un numero perderebbe precisione, anziché arrotondarlo silenziosamente; la formattazione JSON conserva il testo originale dei numeri. Il confronto distingue array e oggetti e i nuovi messaggi spiegano come proseguire nella lingua scelta. È stata inoltre ripulita la struttura delle aree di lavoro PDF e immagini.

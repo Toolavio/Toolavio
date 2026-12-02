@@ -12,6 +12,23 @@ Dieses öffentliche Repository enthält Anleitungen, fiktive Beispiele und einen
 
 ## Aktuelle Version
 
+**Toolavio 10.4.5 · Build 1 und TAE 0.3.2 · Build 1. Veröffentlicht: 2026-12-02T02:48:14.118Z (UTC).** [Offizielle Release-Hinweise lesen](https://toolavio.com/de/updates.html).
+
+Klarere Eingabefehler, passendere Suchergebnisse und sicherere Datenumwandlungen.
+
+- Normalisierte CSV-Spaltennamen bleiben eindeutig, auch wenn Namen bereits ein numerisches Suffix enthalten.
+- Beim Abflachen von JSON bleiben leere Objekte erhalten. Beim Abflachen und Wiederherstellen verschachtelter Objekte werden widersprüchliche Pfade zurückgewiesen. JSON nach CSV oder XLSX wird bei drohendem Genauigkeitsverlust abgebrochen.
+- Ungültige Felder nennen die zutreffende Grenze und erhalten den Tastaturfokus. Bearbeiten oder Zurücksetzen entfernt die Fehlerzuordnung.
+- Alltägliche Anfragen und Tippfehler werden bei der Werkzeugsuche besser erkannt.
+- Pro-Demodokumente werden in der gewählten Sprache erstellt. Eine neue leere Seite wird der Demo hinzugefügt, ohne den Import persönlicher Dateien freizugeben.
+- Die Offline-Metadaten der ursprünglichen PDF- und Bildwerkzeuge erläutern den erforderlichen ersten Ressourcenabruf genauer.
+- Beim Aktualisieren der Fußzeilen in generierten Seiten wird die bisherige Seite erst ersetzt, wenn die neue vollständig geschrieben wurde.
+- Das Datenschutzfenster benötigt auf kleinen Bildschirmen weniger Platz. Auswahlmöglichkeiten, Einwilligungen und Schriftgröße bleiben unverändert; Schaltflächenbeschriftungen werden bei Bedarf ohne Überlappungen umgebrochen.
+
+Lade nach der Aktualisierung benötigte Offlinepakete erneut herunter. Favoriten, Vorlagen und lokale Projekte bleiben erhalten.
+
+## Zuvor dokumentierte Version · Toolavio 10.4.4 Build 1
+
 **Toolavio 10.4.4 · Build 1 und TAE 0.3.2 · Build 1. Veröffentlicht: 2026-12-01T22:20:05.115Z (UTC).** [Offizielle Release-Hinweise lesen](https://toolavio.com/de/updates.html).
 
 PDF Studio behält hinzugefügte Elemente und Schwärzungsbereiche beim Export gedrehter oder beschnittener Seiten an der gewählten Position; sichtbare Unterschriften auf PDF-Seiten behalten ihre Proportionen. Beim Umbenennen eines JSON-Schlüssels bleiben seine Daten erhalten, wenn der Name gleich bleibt. Ein bereits vergebener Zielname führt zu einer klaren Fehlermeldung. Transformationen und Vergleiche brechen ab, wenn Zahlen an Präzision verlieren würden, statt sie unbemerkt zu runden; die JSON-Formatierung erhält die ursprüngliche Zahlenschreibweise. Der Vergleich unterscheidet Arrays von Objekten, und neue Fehlermeldungen erklären in der gewählten Sprache, wie es weitergeht. Außerdem wurde die HTML-Struktur der PDF- und Bildarbeitsbereiche bereinigt.

@@ -12,6 +12,23 @@ This public repository contains user guides, fictional examples, and an integrat
 
 ## Current release
 
+**Toolavio 10.4.5 · Build 1 and TAE 0.3.2 · Build 1. Published: 2026-12-02T02:48:14.118Z (UTC).** [Read the official release notes](https://toolavio.com/en/updates.html).
+
+Clearer input errors, more relevant search and safer data conversions.
+
+- Normalized CSV column names remain unique, including names that already end in a numeric suffix.
+- Flattening JSON preserves empty objects; flattening and rebuilding nested objects reject conflicting paths. JSON conversions to CSV or XLSX stop when numbers would lose precision.
+- Invalid fields identify the relevant limit and receive keyboard focus. Editing or resetting clears the error association.
+- Improved matching of everyday requests and spelling mistakes in tool search.
+- Pro demo documents are generated in the selected language. Creating a blank page adds it to the demo without enabling personal-file imports.
+- Clarified the initial resource-loading requirement in offline metadata for the original PDF and image tools.
+- When updating footers in generated pages, the previous page is replaced only after the new page has been written completely.
+- The privacy panel takes up less space on small screens. Choices, consent settings and text size are unchanged; multiline button labels wrap without overlapping.
+
+After updating, download the offline packs you use again. Favorites, presets and local projects are preserved.
+
+## Previous documented release · Toolavio 10.4.4 Build 1
+
 **Toolavio 10.4.4 · Build 1 and TAE 0.3.2 · Build 1. Published: 2026-12-01T22:20:05.115Z (UTC).** [Read the official release notes](https://toolavio.com/en/updates.html).
 
 PDF Studio keeps added elements and redaction areas in the selected position when exporting rotated or cropped pages; visible signatures on PDF pages retain their proportions. Renaming a JSON key to the same name preserves its data, while an existing destination name produces a clear error. Transformations and comparisons stop when a number would lose precision instead of silently rounding it; JSON formatting preserves the original numeric text. Comparison distinguishes arrays from objects, and new errors explain how to continue in the selected language. PDF and image workspace markup has also been cleaned up.
