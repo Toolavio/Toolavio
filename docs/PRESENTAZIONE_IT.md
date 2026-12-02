@@ -134,7 +134,7 @@ Il repository offre il loader pubblico d’integrazione TAE e le guide cliente, 
 
 ### Toolavio Action Engine
 
-**TAE 0.4.0 Build 1 / Toolavio 10.5.0 Build 1** offre due modalità d’installazione chiare. Free5 permette di unire, estrarre, eliminare, ruotare e riordinare pagine PDF su qualsiasi sito HTTPS senza account o autorizzazione del dominio. Un’installazione registrata viene autorizzata e attivata per l’esatta origine HTTPS dall’operatore dedicato. Le 998 voci compatibili includono i cinque predefiniti; gli altri compatibili richiedono selezione esplicita per sito. Non è una certificazione di ogni input, browser o operazione. Widget e amministrazione usano 17 lingue.
+**TAE 0.4.1 Build 2 / Toolavio 10.5.1 Build 2** offre due modalità d’installazione chiare. Free5 permette di unire, estrarre, eliminare, ruotare e riordinare pagine PDF su qualsiasi sito HTTPS senza account o autorizzazione del dominio. Un’installazione registrata viene autorizzata e attivata per l’esatta origine HTTPS dall’operatore dedicato. Le 998 voci compatibili includono i cinque predefiniti; gli altri compatibili richiedono selezione esplicita per sito. Non è una certificazione di ogni input, browser o operazione. Widget e amministrazione usano 17 lingue.
 
 Free usa `/tae/free/embed.js`; Premium usa `/tae/premium/embed.js` con le autorizzazioni esistenti per sito registrato. Il catalogo degli strumenti abilitati offre ricerca, categorie e pagine sostitutive di al massimo 12 strumenti. I codici esistenti `/tae/embed.js` restano compatibili; fatturazione e controlli di autorizzazione non cambiano.
 

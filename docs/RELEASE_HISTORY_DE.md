@@ -6,6 +6,12 @@ Diese Seite bewahrt die zuvor in der Haupt-README gezeigten Release-Texte mit ih
 
 [Zurück zum Projekt](../README.de.md)
 
+## Toolavio 10.5.0 · Build 1 / TAE 0.4.0 · Build 1
+
+**Toolavio 10.5.0 · Build 1 / TAE 0.4.0 · Build 1.** Veröffentlicht: **2026-12-02T08:59:05.329Z (UTC)**. [Offizielle Updates](https://toolavio.com/de/updates.html).
+
+Getrennte Einbettungscodes für Free und Premium und ein kompakter Premium-Katalog: Suche, verfügbare Kategorien und höchstens 12 Werkzeuge pro Seite. Vorhandene Codes funktionieren weiterhin; Abrechnung und Autorisierungsprüfungen bleiben unverändert. Lade nach der Aktualisierung benötigte Offlinepakete erneut herunter. Favoriten, Vorlagen und lokale Projekte bleiben erhalten.
+
 ## Aktuelle Version
 
 **Toolavio 10.4.5 · Build 1 und TAE 0.3.2 · Build 1. Veröffentlicht: 2026-12-02T02:48:14.118Z (UTC).** [Offizielle Release-Hinweise lesen](https://toolavio.com/de/updates.html).

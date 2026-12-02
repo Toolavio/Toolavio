@@ -49,9 +49,17 @@ Free5 on Toolavio’s public page — actual English interface.
 
 ## Current release
 
-**Toolavio 10.5.0 · Build 1 / TAE 0.4.0 · Build 1.** Published: **2026-12-02T08:59:05.329Z (UTC)**. [Official updates](https://toolavio.com/en/updates.html) · [Previously documented releases](docs/RELEASE_HISTORY.md).
+**Toolavio 10.5.1 · Build 2 / TAE 0.4.1 · Build 2.** Published: **2026-12-02T19:17:25.512Z (UTC)**. [Official updates](https://toolavio.com/en/updates.html) · [Previously documented releases](docs/RELEASE_HISTORY.md).
 
-Separate Free and Premium embedding code and a compact Premium catalog: search, enabled categories and up to 12 tools per page. Existing snippets keep working; billing and authorization checks are unchanged. After updating, download the offline packs you use again. Favorites, presets and local projects are preserved.
+A clearer Premium workspace and tool navigation.
+
+- Premium places the tool navigator beside the workspace on wide screens. On small screens, the tool list collapses while the current tool stays visible.
+- Tool choices show short descriptions. Search and category filters have a clear reset action; pages remain limited to 12 tools.
+- Selecting the current tool again preserves its input, options and result.
+- The five Free tools and existing site authorization rules are unchanged.
+- Tool selection, file controls and language selection stay disabled until the widget is ready.
+
+After updating, download the offline packs you use again. Favorites, presets and local projects are preserved.
 
 <a id="previous-documented-release--toolavio-1044-build-1"></a>
 <a id="previous-documented-release--toolavio-1043-build-1"></a>

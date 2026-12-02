@@ -49,9 +49,17 @@ Free5 nella pagina pubblica Toolavio — schermata reale dell’interfaccia ingl
 
 ## Versione attuale
 
-**Toolavio 10.5.0 · Build 1 / TAE 0.4.0 · Build 1.** Pubblicazione: **2026-12-02T08:59:05.329Z (UTC)**. [Aggiornamenti ufficiali](https://toolavio.com/it/updates.html) · [Versioni documentate in precedenza](docs/RELEASE_HISTORY_IT.md).
+**Toolavio 10.5.1 · Build 2 / TAE 0.4.1 · Build 2.** Pubblicazione: **2026-12-02T19:17:25.512Z (UTC)**. [Aggiornamenti ufficiali](https://toolavio.com/it/updates.html) · [Versioni documentate in precedenza](docs/RELEASE_HISTORY_IT.md).
 
-Codici Free e Premium separati e catalogo Premium compatto: ricerca, categorie abilitate e al massimo 12 strumenti per pagina. I codici esistenti funzionano ancora; fatturazione e controlli di autorizzazione restano invariati. Dopo l’aggiornamento, riscarica i pacchetti offline che utilizzi. Preferiti, preset e progetti locali vengono conservati.
+Spazio di lavoro Premium più chiaro e scelta degli strumenti più semplice.
+
+- Premium affianca il navigatore degli strumenti allo spazio di lavoro sugli schermi ampi. Sugli schermi piccoli, l’elenco si può richiudere e lo strumento in uso resta visibile.
+- La scelta degli strumenti include brevi descrizioni. Ricerca e filtri per categoria si possono azzerare; le pagine restano limitate a 12 strumenti.
+- Selezionare di nuovo lo strumento in uso conserva dati inseriti, opzioni e risultato.
+- I cinque strumenti Free e le regole di autorizzazione dei siti restano invariati.
+- La scelta dello strumento, i controlli dei file e la lingua restano disattivati finché il widget non è pronto.
+
+Dopo l’aggiornamento, riscarica i pacchetti offline che utilizzi. Preferiti, preset e progetti locali vengono conservati.
 
 <a id="versione-documentata-precedente--toolavio-1044-build-1"></a>
 <a id="versione-documentata-precedente--toolavio-1043-build-1"></a>

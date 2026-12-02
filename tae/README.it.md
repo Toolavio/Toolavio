@@ -1,8 +1,10 @@
 # Toolavio Action Engine — guida all'integrazione nel sito
 
-**Toolavio 10.5.0 Build 1 / TAE 0.4.0 Build 1. Pubblicazione: 2026-12-02T08:59:05.329Z (UTC).** Consulta gli [Aggiornamenti ufficiali](https://toolavio.com/it/updates.html).
+**Toolavio 10.5.1 Build 2 / TAE 0.4.1 Build 2. Pubblicazione: 2026-12-02T19:17:25.512Z (UTC).** Consulta gli [Aggiornamenti ufficiali](https://toolavio.com/it/updates.html).
 
 Free e Premium hanno codici di incorporamento separati. Free conserva i cinque strumenti PDF; Premium mostra solo quelli abilitati per il sito registrato, con ricerca, categorie abilitate e al massimo 12 risultati per pagina. I codici esistenti continuano a funzionare.
+
+Premium affianca il navigatore degli strumenti allo spazio di lavoro sugli schermi ampi. Sugli schermi piccoli, l’elenco si può richiudere e lo strumento in uso resta visibile. Selezionare di nuovo lo strumento in uso conserva dati inseriti, opzioni e risultato. La scelta dello strumento, i controlli dei file e la lingua restano disattivati finché il widget non è pronto.
 
 [English — main](README.md) · **Italiano** · [Deutsch](README.de.md)
 
