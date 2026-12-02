@@ -1,8 +1,8 @@
 # Toolavio Action Engine — Integration in eine Website
 
-**Toolavio 10.4.5 Build 1 / TAE 0.3.2 Build 1. Veröffentlicht: 2026-12-02T02:48:14.118Z (UTC).** Siehe [offizielle Updates](https://toolavio.com/de/updates.html).
+**Toolavio 10.5.0 Build 1 / TAE 0.4.0 Build 1. Veröffentlicht: 2026-12-02T08:59:05.329Z (UTC).** Siehe [offizielle Updates](https://toolavio.com/de/updates.html).
 
-Die Darstellung und Bedienung folgen dem aktualisierten Toolavio-Layout. Free5 bietet weiterhin dieselben fünf PDF-Werkzeuge, denselben Einbettungscode und die bisherigen 17 Widget-Sprachen.
+Free und Premium haben getrennte Einbettungscodes. Free behält die fünf PDF-Werkzeuge; Premium zeigt nur die für die registrierte Website freigeschalteten Werkzeuge mit Suche, verfügbaren Kategorien und höchstens 12 Ergebnissen pro Seite. Vorhandene Codes funktionieren weiterhin.
 
 [English — main](README.md) · [Italiano](README.it.md) · **Deutsch**
 
@@ -44,10 +44,10 @@ Du musst weder die Anwendung installieren noch eine Kundendatenbank einrichten. 
 
 ```html
 <div id="toolavio-free"></div>
-<script src="https://toolavio.com/tae/embed.js" data-mode="free" data-container="toolavio-free" data-lang="de" async></script>
+<script src="https://toolavio.com/tae/free/embed.js" data-container="toolavio-free" data-lang="de" async></script>
 ```
 
-- `data-mode="free"` wählt Free5. Füge weder Website-ID noch Administratorzugangsdaten hinzu.
+- `/tae/free/embed.js` begrenzt das Widget auf die fünf kostenlosen PDF-Werkzeuge. Füge weder Website-ID noch Administratorzugangsdaten hinzu. Vorhandener `/tae/embed.js`-Code mit `data-mode="free"` bleibt kompatibel.
 - `data-container` muss zur Container-ID passen. Verwende für mehrere Widgets verschiedene, jeweils passende IDs.
 - `data-lang` unterstützt `en`, `de`, `it`, `es`, `fr`, `pt`, `nl`, `pl`, `tr`, `ru`, `ja`, `zh`, `ar`, `hi`, `id`, `ko`, `sq`; bei einem unbekannten Wert wird Englisch verwendet.
 - `data-tool` ist optional und akzeptiert die fünf IDs aus der Tabelle. Es ändert nur das zuerst angezeigte Werkzeug: **alle fünf bleiben verfügbar**. Ohne dieses Attribut beginnt das Widget mit dem Zusammenführen von PDFs.
@@ -55,9 +55,15 @@ Du musst weder die Anwendung installieren noch eine Kundendatenbank einrichten. 
 Der Generator befindet sich auf Toolavios öffentlicher Seite, nicht im Kundenwidget. Ist automatisches Kopieren nicht möglich, wird der Code zum manuellen Kopieren ausgewählt. Füge das wirkliche Skript in die Seite ein, nicht maskierten HTML-Text, eine `file:`-Datei oder eine Chatvorschau.
 
 <a id="additional-tools"></a>
-## Weitere Werkzeuge: registrierte Installation
+## Premium: registrierte Installation
+
+1. **Aktivierung anfragen.** Bitte den Toolavio-Operator, die genaue HTTPS-Origin freizugeben und die Werkzeuge für die Website zu aktivieren.
+2. **Kopieren.** Verwende den vollständigen Premium-Code des Operators einschließlich der öffentlichen Website-ID.
+3. **Einfügen, veröffentlichen und testen.** Füge beide Zeilen in den unterstützten HTML-Bereich ein, veröffentliche die HTTPS-Seite und teste sie außerhalb des Editors mit fiktiven Eingaben.
 
 Der registrierte Katalog enthält **1.000 Einträge, von denen 998 als mit der eingebetteten Laufzeit kompatibel markiert sind**. Die fünf ursprünglichen PDF-Werkzeuge zählen zu diesen 998 und bleiben die einzigen Standardauswahlen. Andere kompatible Werkzeuge muss der zuständige Toolavio-Operator für jede Website ausdrücklich auswählen und speichern. Katalogkompatibilität ist keine unabhängige Zertifizierung jeder Funktion, jedes Dokuments, Browsers oder jeder Sprache. Kameraaufnahme und Texterkennung aus Fotos sind in dieser eingebetteten Aktualisierung ausgeschlossen.
+
+Es erscheinen nur die für diese Website freigeschalteten Werkzeuge. Suche und Kategorien filtern diese Werkzeuge. Jede Seite enthält höchstens 12 Ergebnisse; ein Seitenwechsel ersetzt die Liste, statt sie zu verlängern. Ausgewähltes Werkzeug und Dateien bleiben erhalten; die Navigation ändert keine Berechtigungen.
 
 Bitte den Operator, die genaue HTTPS-Origin freizugeben und die registrierte Installation zu aktivieren. Ein DNS-Besitznachweis ist nicht erforderlich; die Freigabe ist eine ausdrückliche Zugriffsentscheidung. Ein anderes Protokoll, ein anderer Hostname oder Port ist eine andere Origin. `www` ist nicht automatisch eingeschlossen. Ein Toolavio-Pro-Konto gewährt keinen Administratorzugang.
 
@@ -65,10 +71,10 @@ Verwende den vom Operator bereitgestellten registrierten Code. Der folgende Plat
 
 ```html
 <div id="toolavio-action"></div>
-<script src="https://toolavio.com/tae/embed.js" data-container="toolavio-action" data-site-id="REPLACE_WITH_SITE_ID_FROM_OPERATOR" data-lang="de" async></script>
+<script src="https://toolavio.com/tae/premium/embed.js" data-container="toolavio-action" data-site-id="REPLACE_WITH_SITE_ID_FROM_OPERATOR" data-lang="de" async></script>
 ```
 
-`data-site-id` ist eine öffentliche Installationskennung, kein Passwort. Ohne `data-mode="free"` verwendet der Code die registrierte Installation und nur deren freigeschaltete Werkzeuge. Ein optionales `data-tool` muss ein freigeschaltetes Werkzeug bezeichnen. Registrierter und Free5-Code bleiben getrennt: Eine abgewiesene oder gelöschte registrierte Installation wechselt nicht heimlich zu Free5, und kostenloser Code schaltet keine Zusatzwerkzeuge automatisch frei.
+`data-site-id` ist eine öffentliche Installationskennung, kein Passwort. `/tae/premium/embed.js` benötigt eine registrierte Installation und verwendet nur deren freigeschaltete Werkzeuge; setze nicht `data-mode="free"`. Ein optionales `data-tool` muss ein freigeschaltetes Werkzeug bezeichnen. Eine abgewiesene oder gelöschte registrierte Installation wechselt nicht heimlich zu Free. Vorhandene `/tae/embed.js`-Codes bleiben in ihrem bisherigen gültigen Free- oder registrierten Modus kompatibel. Die getrennten Integrationscodes sind kein neuer Abonnementtarif.
 
 Mit **E-Mail vorbereiten** kann der Operator die Anleitung als Entwurf bereitstellen. Er prüft und versendet sie manuell in seiner eigenen Mail-App; Kopieren ist ebenfalls möglich. Toolavio sendet die Nachricht nicht automatisch. Sperrung, Ablaufdatum, Werkzeugänderung oder **Website löschen** greifen für registrierten Code bei nachfolgenden Zugriffsprüfungen. Eine Löschung entfernt Installation und Origins, während Kunde und Aktivitätsprotokoll erhalten bleiben. Diese Maßnahmen sperren weder den getrennten öffentlichen Free5-Modus noch löschen sie heruntergeladene Dateien.
 
@@ -94,7 +100,7 @@ TAE benötigt eine Internetverbindung und ist von den Offline-Paketen der Hauptp
 
 ## Fehlerbehebung und Hilfe
 
-1. Prüfe bei Free5 HTTPS, `data-mode="free"`, passende Container-ID und das Fehlen von `data-site-id`.
+1. Prüfe bei Free HTTPS, `/tae/free/embed.js`, passende Container-ID und das Fehlen von `data-site-id`. Vorhandene generische Free-Codes benötigen weiterhin `data-mode="free"`.
 2. Prüfe bei registriertem Code mit dem Operator genaue freigegebene Origin, aktive Installation, Ablaufdatum und Werkzeuge.
 3. Prüfe Verbindung, Skript-/Frame-Richtlinie und CMS-Filter und versuche es erneut. Entferne keine Zugriffskontrollen und verschleiere eine verweigerte registrierte Installation nicht durch einen Moduswechsel.
 4. Lies bei einer abgelehnten PDF die konkrete Meldung und teste eine kleine fiktive PDF. Öffne Downloads erneut und prüfe Seitenzahl, Reihenfolge, Inhalt und Drehungen.

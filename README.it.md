@@ -16,14 +16,14 @@ Unisci, estrai, rimuovi, ruota e riordina pagine PDF. Free5 non richiede account
 
 ```html
 <div id="toolavio-free"></div>
-<script src="https://toolavio.com/tae/embed.js" data-mode="free" data-container="toolavio-free" data-lang="it" async></script>
+<script src="https://toolavio.com/tae/free/embed.js" data-container="toolavio-free" data-lang="it" async></script>
 ```
 
 Incolla entrambe le righe in un’area HTML personalizzato supportata, poi pubblica la pagina **HTTPS**. Il sito deve consentire script e iframe Toolavio. Gli strumenti sono ospitati da Toolavio: sul tuo sito non devi installare applicazione o database.
 
 [Guida completa all’integrazione](tae/README.it.md) · [Esempio HTML](tae/example.html) · [Scegli lingua e strumento iniziale](https://toolavio.com/tae/?lang=it)
 
-Gli altri strumenti compatibili richiedono un’installazione registrata e un’attivazione esplicita per sito da parte dell’operatore Toolavio. L’accesso Pro non dà accesso amministrativo.
+Premium è l’integrazione registrata: l’operatore deve autorizzare l’esatta origine HTTPS e abilitare gli strumenti per quel sito. Il catalogo offre ricerca, categorie abilitate e pagine di al massimo 12 risultati. I codici esistenti con `/tae/embed.js` continuano a funzionare. Premium non introduce un piano di abbonamento e non dà accesso amministrativo.
 
 ## Guarda Toolavio in uso
 
@@ -47,9 +47,9 @@ Free5 nella pagina pubblica Toolavio — schermata reale dell’interfaccia ingl
 
 ## Versione attuale
 
-**Toolavio 10.4.5 · Build 1 / TAE 0.3.2 · Build 1.** Pubblicazione: **2026-12-02T02:48:14.118Z (UTC)**. [Aggiornamenti ufficiali](https://toolavio.com/it/updates.html) · [Versioni documentate in precedenza](docs/RELEASE_HISTORY_IT.md).
+**Toolavio 10.5.0 · Build 1 / TAE 0.4.0 · Build 1.** Pubblicazione: **2026-12-02T08:59:05.329Z (UTC)**. [Aggiornamenti ufficiali](https://toolavio.com/it/updates.html) · [Versioni documentate in precedenza](docs/RELEASE_HISTORY_IT.md).
 
-Errori più chiari, ricerca più pertinente e conversioni dei dati più sicure. Dopo l’aggiornamento, riscarica i pacchetti offline che utilizzi. Preferiti, preset e progetti locali vengono conservati.
+Codici Free e Premium separati e catalogo Premium compatto: ricerca, categorie abilitate e al massimo 12 strumenti per pagina. I codici esistenti funzionano ancora; fatturazione e controlli di autorizzazione restano invariati. Dopo l’aggiornamento, riscarica i pacchetti offline che utilizzi. Preferiti, preset e progetti locali vengono conservati.
 
 <a id="versione-documentata-precedente--toolavio-1044-build-1"></a>
 <a id="versione-documentata-precedente--toolavio-1043-build-1"></a>

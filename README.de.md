@@ -16,14 +16,14 @@ PDF-Seiten zusammenführen, extrahieren, entfernen, drehen und neu ordnen. Free5
 
 ```html
 <div id="toolavio-free"></div>
-<script src="https://toolavio.com/tae/embed.js" data-mode="free" data-container="toolavio-free" data-lang="de" async></script>
+<script src="https://toolavio.com/tae/free/embed.js" data-container="toolavio-free" data-lang="de" async></script>
 ```
 
 Füge beide Zeilen in einen unterstützten eigenen HTML-Bereich ein und veröffentliche die **HTTPS**-Seite. Die Website muss Toolavio-Skripte und Frames erlauben. Toolavio stellt die Werkzeuge bereit; auf deiner Website ist keine Anwendungs- oder Datenbankinstallation nötig.
 
 [Vollständige Integrationsanleitung](tae/README.de.md) · [HTML-Beispiel](tae/example.html) · [Sprache und Startwerkzeug wählen](https://toolavio.com/tae/?lang=de)
 
-Weitere kompatible Werkzeuge benötigen eine registrierte Installation und eine ausdrückliche Freigabe je Website durch den Toolavio-Operator. Ein Pro-Zugang gewährt keinen Administratorzugang.
+Premium ist die registrierte Integration: Der Operator muss die genaue HTTPS-Origin freigeben und die Werkzeuge für diese Website aktivieren. Der Katalog bietet Suche, verfügbare Kategorien und Seiten mit höchstens 12 Ergebnissen. Vorhandene `/tae/embed.js`-Codes funktionieren weiterhin. Premium führt keinen neuen Abonnementtarif ein und gewährt keinen Administratorzugang.
 
 ## Toolavio in der Anwendung
 
@@ -47,9 +47,9 @@ Free5 auf Toolavios öffentlicher Seite — tatsächliche englische Oberfläche.
 
 ## Aktuelle Version
 
-**Toolavio 10.4.5 · Build 1 / TAE 0.3.2 · Build 1.** Veröffentlicht: **2026-12-02T02:48:14.118Z (UTC)**. [Offizielle Updates](https://toolavio.com/de/updates.html) · [Zuvor dokumentierte Versionen](docs/RELEASE_HISTORY_DE.md).
+**Toolavio 10.5.0 · Build 1 / TAE 0.4.0 · Build 1.** Veröffentlicht: **2026-12-02T08:59:05.329Z (UTC)**. [Offizielle Updates](https://toolavio.com/de/updates.html) · [Zuvor dokumentierte Versionen](docs/RELEASE_HISTORY_DE.md).
 
-Klarere Eingabefehler, passendere Suchergebnisse und sicherere Datenumwandlungen. Lade nach der Aktualisierung benötigte Offlinepakete erneut herunter. Favoriten, Vorlagen und lokale Projekte bleiben erhalten.
+Getrennte Einbettungscodes für Free und Premium und ein kompakter Premium-Katalog: Suche, verfügbare Kategorien und höchstens 12 Werkzeuge pro Seite. Vorhandene Codes funktionieren weiterhin; Abrechnung und Autorisierungsprüfungen bleiben unverändert. Lade nach der Aktualisierung benötigte Offlinepakete erneut herunter. Favoriten, Vorlagen und lokale Projekte bleiben erhalten.
 
 <a id="zuvor-dokumentierte-version--toolavio-1044-build-1"></a>
 <a id="zuvor-dokumentierte-version--toolavio-1043-build-1"></a>

@@ -32,7 +32,9 @@ Prima di descriverlo come disponibile, un modulo autonomo deve avere contratti d
 
 ## Toolavio Action Engine — integrazione attuale
 
-**TAE 0.3.2 Build 1 / Toolavio 10.4.5 Build 1:** Free5 incorpora i cinque strumenti PDF originali in qualsiasi sito HTTPS senza account o autorizzazione del dominio. Widget e amministrazione supportano 17 lingue. I siti registrati conservano autorizzazione dell’esatta origine e attivazione; il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili vanno scelti e salvati esplicitamente per ciascun sito. La compatibilità a catalogo non certifica ogni input o browser. Fotocamera e OCR del testo fotografato sono esclusi.
+**TAE 0.4.0 Build 1 / Toolavio 10.5.0 Build 1:** Free5 incorpora i cinque strumenti PDF originali in qualsiasi sito HTTPS senza account o autorizzazione del dominio. Widget e amministrazione supportano 17 lingue. I siti registrati conservano autorizzazione dell’esatta origine e attivazione; il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili vanno scelti e salvati esplicitamente per ciascun sito. La compatibilità a catalogo non certifica ogni input o browser. Fotocamera e OCR del testo fotografato sono esclusi.
+
+Free usa `/tae/free/embed.js`; Premium usa `/tae/premium/embed.js` con le autorizzazioni esistenti per sito registrato. Il catalogo degli strumenti abilitati offre ricerca, categorie e pagine sostitutive di al massimo 12 strumenti. I codici esistenti `/tae/embed.js` restano compatibili; fatturazione e controlli di autorizzazione non cambiano.
 
 Parti da **copia il codice generato → incollalo in un’area HTML supportata → pubblica la pagina HTTPS**. Non serve installare applicazione o database sul sito cliente. La [guida d’integrazione](../tae/README.it.md) spiega le due modalità, i limiti e le richieste di rete. Motori e codice amministrativo restano privati.
 

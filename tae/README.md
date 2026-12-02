@@ -1,8 +1,8 @@
 # Toolavio Action Engine — website integration guide
 
-**Toolavio 10.4.5 Build 1 / TAE 0.3.2 Build 1. Published: 2026-12-02T02:48:14.118Z (UTC).** See [official Updates](https://toolavio.com/en/updates.html).
+**Toolavio 10.5.0 Build 1 / TAE 0.4.0 Build 1. Published: 2026-12-02T08:59:05.329Z (UTC).** See [official Updates](https://toolavio.com/en/updates.html).
 
-The presentation and controls use the updated Toolavio layout. Free5 still offers the same five PDF tools with the same integration code and the existing 17 widget languages.
+Free and Premium have separate embedding code. Free keeps the five PDF tools; Premium shows only tools enabled for the registered site, with search, enabled categories and up to 12 results per page. Existing snippets keep working.
 
 **English — main** · [Italiano](README.it.md) · [Deutsch](README.de.md)
 
@@ -44,10 +44,10 @@ You do not install the application or set up a customer database. Free5 needs an
 
 ```html
 <div id="toolavio-free"></div>
-<script src="https://toolavio.com/tae/embed.js" data-mode="free" data-container="toolavio-free" data-lang="en" async></script>
+<script src="https://toolavio.com/tae/free/embed.js" data-container="toolavio-free" data-lang="en" async></script>
 ```
 
-- `data-mode="free"` selects Free5. Do not add a site ID or administrator credentials.
+- `/tae/free/embed.js` fixes the widget to the five Free PDF tools. Do not add a site ID or administrator credentials. Existing `/tae/embed.js` code with `data-mode="free"` remains compatible.
 - `data-container` must match the container ID. Use distinct matching IDs for multiple widgets.
 - `data-lang` supports `en`, `de`, `it`, `es`, `fr`, `pt`, `nl`, `pl`, `tr`, `ru`, `ja`, `zh`, `ar`, `hi`, `id`, `ko`, `sq`; an unsupported value falls back to English.
 - `data-tool` is optional and accepts the five IDs in the table. It changes the first displayed tool; **all five remain available**. Omitting it starts with Merge PDFs.
@@ -55,9 +55,15 @@ You do not install the application or set up a customer database. Free5 needs an
 The generator is on Toolavio's public page, not inside the customer widget. If automatic copying is unavailable, the code is selected for manual copying. Place the actual script in the page, not escaped HTML text, `file:` or a chat preview.
 
 <a id="additional-tools"></a>
-## Additional tools: registered installation
+## Premium: registered installation
+
+1. **Request activation.** Ask the Toolavio operator to authorize the exact HTTPS origin and enable the tools for your site.
+2. **Copy.** Use the complete Premium code supplied by the operator, including the public site ID.
+3. **Paste, publish and try.** Add both lines to the supported HTML area, publish the HTTPS page and test outside the editor with fictional input.
 
 The registered catalog contains **1,000 entries, of which 998 are marked compatible with the embedded runtime**. The five original PDF tools are included in those 998 and remain the only defaults. Other compatible tools must be explicitly selected and saved for each site by its dedicated Toolavio operator. Catalog compatibility is not independent certification of every function, document, browser or language. Camera capture and photo-to-text OCR are excluded from this embedded update.
+
+Only the tools enabled for this site appear. Search and categories filter those enabled tools. Each page contains up to 12 results; moving between pages replaces the list instead of extending it. The selected tool and files stay in place, and browsing does not change permissions.
 
 Ask the operator to authorise your exact HTTPS origin and activate the registered installation. No DNS ownership check is required; this is an explicit access decision. A different scheme, hostname or port is a different origin, and `www` is not included automatically. A Toolavio Pro account does not grant administrator access.
 
@@ -65,10 +71,10 @@ Use the registered code supplied by the operator. This placeholder is deliberate
 
 ```html
 <div id="toolavio-action"></div>
-<script src="https://toolavio.com/tae/embed.js" data-container="toolavio-action" data-site-id="REPLACE_WITH_SITE_ID_FROM_OPERATOR" data-lang="en" async></script>
+<script src="https://toolavio.com/tae/premium/embed.js" data-container="toolavio-action" data-site-id="REPLACE_WITH_SITE_ID_FROM_OPERATOR" data-lang="en" async></script>
 ```
 
-`data-site-id` is a public installation identifier, not a password. Without `data-mode="free"`, this code uses the registered installation and only its enabled tools. An optional `data-tool` must identify an enabled tool. Registered and Free5 code are distinct: a denied or deleted registered installation does not silently fall back to Free5, and free code does not automatically unlock extras.
+`data-site-id` is a public installation identifier, not a password. `/tae/premium/embed.js` requires a registered installation and uses only its enabled tools; do not set `data-mode="free"`. An optional `data-tool` must identify an enabled tool. A denied or deleted registered installation does not silently fall back to Free. Existing `/tae/embed.js` snippets remain compatible in their original valid Free or registered mode. This is separate integration code, not a new subscription plan.
 
 The operator can provide instructions through **Prepare email**, which creates a draft for manual review and sending in their own mail app; a copy fallback is available. Toolavio does not automatically send the message. Suspension, expiry, tool changes or **Delete site** affect the registered code at subsequent access checks. Deletion removes the installation and its origins while retaining the customer and audit history. These controls do not revoke the separate public Free5 mode or erase downloaded files.
 
@@ -94,7 +100,7 @@ TAE requires an Internet connection and is separate from the main platform's off
 
 ## Troubleshooting and help
 
-1. For Free5, check HTTPS, `data-mode="free"`, the matching container and the absence of `data-site-id`.
+1. For Free, check HTTPS, `/tae/free/embed.js`, a matching container and no `data-site-id`. Existing generic Free snippets still require `data-mode="free"`.
 2. For registered code, check the exact authorised origin, active installation, expiry and enabled tools with the operator.
 3. Check connectivity, script/frame policy and CMS sanitisation, then retry. Do not remove access controls or use a different mode to disguise a refused registered installation.
 4. For a rejected PDF, read the specific reason and test a small fictional PDF. Reopen downloads to check page count, order, content and rotations.

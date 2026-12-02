@@ -1,8 +1,8 @@
 # Toolavio Action Engine — guida all'integrazione nel sito
 
-**Toolavio 10.4.5 Build 1 / TAE 0.3.2 Build 1. Pubblicazione: 2026-12-02T02:48:14.118Z (UTC).** Consulta gli [Aggiornamenti ufficiali](https://toolavio.com/it/updates.html).
+**Toolavio 10.5.0 Build 1 / TAE 0.4.0 Build 1. Pubblicazione: 2026-12-02T08:59:05.329Z (UTC).** Consulta gli [Aggiornamenti ufficiali](https://toolavio.com/it/updates.html).
 
-La presentazione e i controlli seguono il nuovo stile di Toolavio. Free5 mantiene gli stessi cinque strumenti PDF, lo stesso codice di integrazione e le 17 lingue già disponibili per il widget.
+Free e Premium hanno codici di incorporamento separati. Free conserva i cinque strumenti PDF; Premium mostra solo quelli abilitati per il sito registrato, con ricerca, categorie abilitate e al massimo 12 risultati per pagina. I codici esistenti continuano a funzionare.
 
 [English — main](README.md) · **Italiano** · [Deutsch](README.de.md)
 
@@ -44,10 +44,10 @@ Non devi installare l’applicazione o configurare un database per il cliente. F
 
 ```html
 <div id="toolavio-free"></div>
-<script src="https://toolavio.com/tae/embed.js" data-mode="free" data-container="toolavio-free" data-lang="it" async></script>
+<script src="https://toolavio.com/tae/free/embed.js" data-container="toolavio-free" data-lang="it" async></script>
 ```
 
-- `data-mode="free"` seleziona Free5. Non aggiungere identificativi del sito o credenziali amministrative.
+- `/tae/free/embed.js` mantiene il widget limitato ai cinque PDF Free. Non aggiungere identificativi del sito o credenziali amministrative. Il codice esistente `/tae/embed.js` con `data-mode="free"` rimane compatibile.
 - `data-container` deve coincidere con l'ID del contenitore. Per più widget usa ID distinti e corrispondenti.
 - `data-lang` supporta `en`, `de`, `it`, `es`, `fr`, `pt`, `nl`, `pl`, `tr`, `ru`, `ja`, `zh`, `ar`, `hi`, `id`, `ko`, `sq`; un valore non supportato usa l'inglese.
 - `data-tool` è facoltativo e ammette i cinque identificativi della tabella. Cambia soltanto lo strumento iniziale: **tutti e cinque restano disponibili**. Se omesso, apre Unisci PDF.
@@ -55,9 +55,15 @@ Non devi installare l’applicazione o configurare un database per il cliente. F
 Il generatore si trova sulla pagina pubblica Toolavio, non nel widget del cliente. Se la copia automatica non è disponibile, il codice viene selezionato per copiarlo manualmente. Inserisci lo script effettivo nella pagina, non HTML convertito in testo, un file `file:` o un'anteprima di chat.
 
 <a id="additional-tools"></a>
-## Strumenti aggiuntivi: installazione registrata
+## Premium: installazione registrata
+
+1. **Richiedi l’attivazione.** Chiedi all’operatore Toolavio di autorizzare l’esatta origine HTTPS e abilitare gli strumenti per il sito.
+2. **Copia.** Usa il codice Premium completo fornito dall’operatore, incluso l’identificativo pubblico del sito.
+3. **Incolla, pubblica e prova.** Inserisci entrambe le righe nell’area HTML supportata, pubblica la pagina HTTPS e prova fuori dall’editor con dati inventati.
 
 Il catalogo registrato contiene **1.000 voci, di cui 998 indicate come compatibili con il runtime incorporato**. I cinque strumenti PDF originali sono inclusi nei 998 e restano gli unici predefiniti. Gli altri strumenti compatibili devono essere scelti e salvati esplicitamente per ciascun sito dall'operatore Toolavio dedicato. La compatibilità del catalogo non certifica indipendentemente ogni funzione, documento, browser o lingua. Acquisizione dalla fotocamera e OCR del testo fotografato sono esclusi da questo aggiornamento incorporato.
+
+Compaiono soltanto gli strumenti abilitati per questo sito. Ricerca e categorie filtrano questi strumenti. Ogni pagina contiene al massimo 12 risultati; cambiare pagina sostituisce l’elenco senza allungarlo. Strumento selezionato e file restano disponibili e la navigazione non modifica i permessi.
 
 Chiedi all'operatore di autorizzare l'esatta origine HTTPS e attivare l'installazione registrata. Non serve una verifica DNS di proprietà: è una concessione esplicita di accesso. Protocollo, nome host o porta differenti identificano un'origine diversa; `www` non è incluso automaticamente. Un account Toolavio Pro non dà accesso amministrativo.
 
@@ -65,10 +71,10 @@ Usa il codice registrato fornito dall'operatore. Il segnaposto seguente non è u
 
 ```html
 <div id="toolavio-action"></div>
-<script src="https://toolavio.com/tae/embed.js" data-container="toolavio-action" data-site-id="REPLACE_WITH_SITE_ID_FROM_OPERATOR" data-lang="it" async></script>
+<script src="https://toolavio.com/tae/premium/embed.js" data-container="toolavio-action" data-site-id="REPLACE_WITH_SITE_ID_FROM_OPERATOR" data-lang="it" async></script>
 ```
 
-`data-site-id` è un identificativo pubblico dell'installazione, non una password. Senza `data-mode="free"`, il codice usa l'installazione registrata e solo gli strumenti abilitati. Un eventuale `data-tool` deve identificare uno strumento abilitato. Codice registrato e Free5 sono distinti: un'installazione registrata rifiutata o eliminata non passa automaticamente a Free5 e il codice gratuito non sblocca gli strumenti aggiuntivi.
+`data-site-id` è un identificativo pubblico dell’installazione, non una password. `/tae/premium/embed.js` richiede un’installazione registrata e usa solo i suoi strumenti abilitati: non impostare `data-mode="free"`. Un eventuale `data-tool` deve identificare uno strumento abilitato. Un’installazione registrata rifiutata o eliminata non passa automaticamente a Free. I codici esistenti `/tae/embed.js` restano compatibili nella loro modalità Free o registrata valida. Sono codici di integrazione separati, non un nuovo piano di abbonamento.
 
 L'operatore può fornire istruzioni con **Prepara email**: una bozza da controllare e inviare manualmente con la propria app, con alternativa di copia. Toolavio non invia automaticamente il messaggio. Sospensione, scadenza, modifiche agli strumenti o **Elimina sito** hanno effetto sul codice registrato ai successivi controlli. L'eliminazione rimuove installazione e origini, conservando cliente e registro attività. Questi controlli non revocano la modalità pubblica Free5 separata e non cancellano i file scaricati.
 
@@ -94,7 +100,7 @@ TAE richiede una connessione Internet ed è separato dai pacchetti offline della
 
 ## Problemi e assistenza
 
-1. Per Free5 verifica HTTPS, `data-mode="free"`, contenitore corrispondente e assenza di `data-site-id`.
+1. Per Free verifica HTTPS, `/tae/free/embed.js`, contenitore corrispondente e assenza di `data-site-id`. I codici Free generici esistenti richiedono ancora `data-mode="free"`.
 2. Per il codice registrato verifica con l'operatore origine autorizzata, installazione attiva, scadenza e strumenti abilitati.
 3. Controlla connessione, politica per script/iframe e filtri CMS, poi riprova. Non rimuovere i controlli di accesso o cambiare modalità per mascherare un rifiuto dell'installazione registrata.
 4. Per un PDF rifiutato leggi il motivo specifico e prova un piccolo PDF inventato. Riapri i file scaricati e controlla numero di pagine, ordine, contenuto e rotazioni.

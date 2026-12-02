@@ -16,14 +16,14 @@ Merge, extract, remove, rotate and reorder PDF pages. Free5 needs no account, si
 
 ```html
 <div id="toolavio-free"></div>
-<script src="https://toolavio.com/tae/embed.js" data-mode="free" data-container="toolavio-free" data-lang="en" async></script>
+<script src="https://toolavio.com/tae/free/embed.js" data-container="toolavio-free" data-lang="en" async></script>
 ```
 
 Paste both lines into a supported custom HTML area, then publish the **HTTPS** page. Your site must allow Toolavio scripts and frames. Toolavio hosts the tools; no application or database installation is needed on your website.
 
 [Full installation guide](tae/README.md) · [HTML example](tae/example.html) · [Choose the widget language and first tool](https://toolavio.com/tae/?lang=en)
 
-Additional compatible tools require a registered installation and explicit per-site activation by the Toolavio operator. Pro access does not grant administrator access.
+Premium is the registered integration: the operator must authorize the exact HTTPS origin and enable tools for that site. Its catalog offers search, enabled categories and pages of up to 12 results. Existing `/tae/embed.js` snippets keep working. Premium does not introduce a subscription plan or grant administrator access.
 
 ## See Toolavio in use
 
@@ -47,9 +47,9 @@ Free5 on Toolavio’s public page — actual English interface.
 
 ## Current release
 
-**Toolavio 10.4.5 · Build 1 / TAE 0.3.2 · Build 1.** Published: **2026-12-02T02:48:14.118Z (UTC)**. [Official updates](https://toolavio.com/en/updates.html) · [Previously documented releases](docs/RELEASE_HISTORY.md).
+**Toolavio 10.5.0 · Build 1 / TAE 0.4.0 · Build 1.** Published: **2026-12-02T08:59:05.329Z (UTC)**. [Official updates](https://toolavio.com/en/updates.html) · [Previously documented releases](docs/RELEASE_HISTORY.md).
 
-Clearer input errors, more relevant search and safer data conversions. After updating, download the offline packs you use again. Favorites, presets and local projects are preserved.
+Separate Free and Premium embedding code and a compact Premium catalog: search, enabled categories and up to 12 tools per page. Existing snippets keep working; billing and authorization checks are unchanged. After updating, download the offline packs you use again. Favorites, presets and local projects are preserved.
 
 <a id="previous-documented-release--toolavio-1044-build-1"></a>
 <a id="previous-documented-release--toolavio-1043-build-1"></a>
