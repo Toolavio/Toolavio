@@ -10,6 +10,8 @@ Free und Premium haben getrennte Einbettungscodes. Free behält die fünf PDF-We
 
 [Die fünf Werkzeuge sofort nutzen](#use-now) · [In deine Website einfügen](#copy-installation) · [Weitere Werkzeuge anfragen](#additional-tools)
 
+**Demo auf einer externen Website:** [Free und Premium auf einer unabhängigen Seite ausprobieren](https://toolavio.github.io/Toolavio/tae/example.html?lang=de&mode=premium#demo). Die Seite lädt die offiziellen Toolavio-Widgets, wenn du Öffnen wählst. Ihre eigene Premium-Installation enthält zwölf ausgewählte Werkzeuge und ist auf die Demo-Origin beschränkt; sie schaltet keine Werkzeuge für deine eigene Website frei.
+
 <a id="use-now"></a>
 ## Die fünf Werkzeuge sofort nutzen
 

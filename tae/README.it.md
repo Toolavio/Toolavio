@@ -10,6 +10,8 @@ Free e Premium hanno codici di incorporamento separati. Free conserva i cinque s
 
 [Usa subito i cinque strumenti](#use-now) · [Aggiungili al tuo sito](#copy-installation) · [Richiedi altri strumenti](#additional-tools)
 
+**Demo su un sito esterno:** [Prova Free e Premium su una pagina indipendente](https://toolavio.github.io/Toolavio/tae/example.html?lang=it&mode=premium#demo). La pagina carica i widget ufficiali Toolavio quando scegli Apri. La sua installazione Premium dedicata ha dodici strumenti selezionati ed è limitata all’origine della demo; non attiva strumenti sul tuo sito.
+
 <a id="use-now"></a>
 ## Usa subito i cinque strumenti
 

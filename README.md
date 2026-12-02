@@ -23,6 +23,8 @@ Paste both lines into a supported custom HTML area, then publish the **HTTPS** p
 
 [Full installation guide](tae/README.md) · [HTML example](tae/example.html) · [Choose the widget language and first tool](https://toolavio.com/tae/?lang=en)
 
+**External website demonstration:** [Try Free and Premium on an independent page](https://toolavio.github.io/Toolavio/tae/example.html?lang=en&mode=premium#demo). The page loads the official Toolavio widgets when you choose Open. Its dedicated Premium installation has twelve selected tools and is restricted to the demo origin; it does not activate tools for your own website.
+
 Premium is the registered integration: the operator must authorize the exact HTTPS origin and enable tools for that site. Its catalog offers search, enabled categories and pages of up to 12 results. Existing `/tae/embed.js` snippets keep working. Premium does not introduce a subscription plan or grant administrator access.
 
 ## See Toolavio in use
