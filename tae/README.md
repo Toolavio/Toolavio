@@ -12,7 +12,7 @@ Premium places the tool navigator beside the workspace on wide screens. On small
 
 [Use the five tools now](#use-now) · [Add them to your website](#copy-installation) · [Request more tools](#additional-tools)
 
-**External website demonstration:** [Try Free and Premium on an independent page](https://toolavio.github.io/Toolavio/tae/example.html?lang=en&mode=premium#demo). The page loads the official Toolavio widgets when you choose Open. Its dedicated Premium installation has twelve selected tools and is restricted to the demo origin; it does not activate tools for your own website.
+**External website demonstration:** [Try Free and Premium on an independent page](https://toolavio.github.io/Toolavio/tae/example.html?lang=en&mode=premium#demo). The page loads the official Toolavio widgets when you choose Open. Its dedicated Premium installation offers a selection of enabled tools and is restricted to the demo origin; it does not activate tools for your own website.
 
 <a id="use-now"></a>
 ## Use the five tools now

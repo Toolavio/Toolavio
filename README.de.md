@@ -23,7 +23,7 @@ Füge beide Zeilen in einen unterstützten eigenen HTML-Bereich ein und veröffe
 
 [Vollständige Integrationsanleitung](tae/README.de.md) · [HTML-Beispiel](tae/example.html) · [Sprache und Startwerkzeug wählen](https://toolavio.com/tae/?lang=de)
 
-**Demo auf einer externen Website:** [Free und Premium auf einer unabhängigen Seite ausprobieren](https://toolavio.github.io/Toolavio/tae/example.html?lang=de&mode=premium#demo). Die Seite lädt die offiziellen Toolavio-Widgets, wenn du Öffnen wählst. Ihre eigene Premium-Installation enthält zwölf ausgewählte Werkzeuge und ist auf die Demo-Origin beschränkt; sie schaltet keine Werkzeuge für deine eigene Website frei.
+**Demo auf einer externen Website:** [Free und Premium auf einer unabhängigen Seite ausprobieren](https://toolavio.github.io/Toolavio/tae/example.html?lang=de&mode=premium#demo). Die Seite lädt die offiziellen Toolavio-Widgets, wenn du Öffnen wählst. Ihre eigene Premium-Installation bietet eine Auswahl freigeschalteter Werkzeuge und ist auf die Demo-Origin beschränkt; sie schaltet keine Werkzeuge für deine eigene Website frei.
 
 Premium ist die registrierte Integration: Der Operator muss die genaue HTTPS-Origin freigeben und die Werkzeuge für diese Website aktivieren. Der Katalog bietet Suche, verfügbare Kategorien und Seiten mit höchstens 12 Ergebnissen. Vorhandene `/tae/embed.js`-Codes funktionieren weiterhin. Premium führt keinen neuen Abonnementtarif ein und gewährt keinen Administratorzugang.
 
