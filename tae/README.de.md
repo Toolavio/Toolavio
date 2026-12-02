@@ -100,3 +100,9 @@ TAE benötigt eine Internetverbindung und ist von den Offline-Paketen der Hauptp
 4. Lies bei einer abgelehnten PDF die konkrete Meldung und teste eine kleine fiktive PDF. Öffne Downloads erneut und prüfe Seitenzahl, Reihenfolge, Inhalt und Drehungen.
 
 Wende dich mit der öffentlichen Seiten-URL, dem Modus und nicht vertraulichen Reproduktionsschritten an deinen Operator oder [contact@toolavio.com](mailto:contact@toolavio.com). Füge den vom CMS tatsächlich gespeicherten öffentlichen Einbettungscode, Browser und Gerät sowie die sichtbare Meldung oder einen Screenshot hinzu. Keine Passwörter, Anmeldelinks oder Kundendateien. Eine öffentliche Website-ID ist nur im registrierten Modus relevant. Veröffentliche keine Zugangsdaten, Kundendokumente oder privaten Softwarearchive. Eine erfolgreiche eigenständige Nutzung zertifiziert nicht die Integration eines bestimmten Kunden.
+
+## Lizenz der öffentlichen Integrationsdateien
+
+Die [MIT-Lizenz](LICENSE) gilt ausschließlich für diese fünf öffentlichen Integrationsdateien: `embed.js`, `example.html`, `README.md`, `README.it.md` und `README.de.md`. Sie erlaubt Wiederverwendung, Änderung und kommerzielle Weiterverbreitung unter Beibehaltung der vorgeschriebenen Hinweise.
+
+Nicht umfasst sind die private Toolavio-Anwendung, Verarbeitungsmodule, Server- oder Verwaltungscode, der gehostete Dienst, Komponenten Dritter und Markenmaterial außerhalb dieser fünf Dateien. Sie gewährt weder Dienstzugang noch Aktivierungen oder Abonnementrechte und impliziert keine Billigung einer Markennutzung. Die Zugangsregeln für Free5 und registrierte Installationen bleiben unverändert.

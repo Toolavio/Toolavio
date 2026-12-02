@@ -66,6 +66,12 @@ Le sezioni delle versioni precedenti continuano nell’[archivio della documenta
 
 Questo repository contiene guide pubbliche, esempi inventati e il loader d’integrazione. **L’applicazione Toolavio e i motori di elaborazione sono riservati.** Clonare il repository non installa Toolavio. Non inserire documenti privati o credenziali nelle segnalazioni pubbliche.
 
+## Licenza MIT dei file pubblici di integrazione
+
+La [licenza MIT](tae/LICENSE) copre soltanto questi cinque file: [`tae/embed.js`](tae/embed.js), [`tae/example.html`](tae/example.html), [`tae/README.md`](tae/README.md), [`tae/README.it.md`](tae/README.it.md) e [`tae/README.de.md`](tae/README.de.md).
+
+L’applicazione Toolavio, i motori di elaborazione, il codice server e di amministrazione, il servizio ospitato e gli elementi del marchio sono esclusi. Le regole di accesso Free5 e delle installazioni registrate restano invariate; la licenza non attiva strumenti o abbonamenti.
+
 <details>
 <summary>Altre informazioni su strumenti, file, Pro, integrazione e privacy</summary>
 

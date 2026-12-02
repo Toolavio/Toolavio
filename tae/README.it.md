@@ -100,3 +100,9 @@ TAE richiede una connessione Internet ed è separato dai pacchetti offline della
 4. Per un PDF rifiutato leggi il motivo specifico e prova un piccolo PDF inventato. Riapri i file scaricati e controlla numero di pagine, ordine, contenuto e rotazioni.
 
 Contatta l'operatore oppure [contact@toolavio.com](mailto:contact@toolavio.com) indicando URL pubblico, modalità e passaggi senza dati riservati. Includi il codice pubblico d’integrazione effettivamente salvato dal CMS, il browser/dispositivo e il messaggio visibile o una schermata. Non includere password, collegamenti di accesso o documenti dei clienti. Includi l'ID pubblico solo per la modalità registrata. Non pubblicare credenziali, documenti dei clienti o archivi software privati. Un utilizzo autonomo riuscito non certifica l'integrazione del singolo cliente.
+
+## Licenza dei file pubblici di integrazione
+
+La [licenza MIT](LICENSE) si applica soltanto a questi cinque file pubblici di integrazione: `embed.js`, `example.html`, `README.md`, `README.it.md` e `README.de.md`. Consente riuso, modifica e redistribuzione commerciale, conservando gli avvisi richiesti.
+
+Non riguarda l’applicazione privata Toolavio, i motori di elaborazione, il codice server o di amministrazione, il servizio ospitato, i componenti di terzi o gli elementi del marchio esterni a questi cinque file. Non concede accesso al servizio, attivazioni o diritti di abbonamento e non implica approvazione all’uso del marchio. Le regole di accesso Free5 e delle installazioni registrate restano invariate.

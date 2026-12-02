@@ -100,3 +100,9 @@ TAE requires an Internet connection and is separate from the main platform's off
 4. For a rejected PDF, read the specific reason and test a small fictional PDF. Reopen downloads to check page count, order, content and rotations.
 
 Contact your operator or [contact@toolavio.com](mailto:contact@toolavio.com) with the public page URL, mode and non-sensitive reproduction steps. Include the public integration snippet actually saved by the CMS, the browser/device and the visible message or screenshot. Do not include passwords, login links or customer files. Include a public site ID only for registered mode. Never publish credentials, customer documents or private software archives. Successful standalone use does not certify a particular customer's integration.
+
+## Licence for the public integration files
+
+The [MIT licence](LICENSE) applies only to these five public integration files: `embed.js`, `example.html`, `README.md`, `README.it.md` and `README.de.md`. It permits reuse, modification and commercial redistribution under its notice requirement.
+
+It does not cover the private Toolavio application, processing engines, server or administration code, the hosted service, third-party components, or brand assets outside these five files. It grants no service access, activation or subscription entitlement and implies no trademark endorsement. Free5 and registered-installation access rules remain unchanged.

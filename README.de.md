@@ -66,6 +66,12 @@ Die früheren Versionsabschnitte stehen jetzt im [Dokumentationsarchiv](docs/REL
 
 Dieses Repository enthält öffentliche Anleitungen, fiktive Beispiele und den Integrationsloader. **Die Toolavio-Anwendung und ihre Verarbeitungsmodule bleiben nicht öffentlich.** Durch Klonen wird Toolavio nicht installiert. Veröffentliche keine privaten Dokumente oder Zugangsdaten in Issues.
 
+## MIT-Lizenz der öffentlichen Integrationsdateien
+
+Die [MIT-Lizenz](tae/LICENSE) gilt ausschließlich für diese fünf Dateien: [`tae/embed.js`](tae/embed.js), [`tae/example.html`](tae/example.html), [`tae/README.md`](tae/README.md), [`tae/README.it.md`](tae/README.it.md) und [`tae/README.de.md`](tae/README.de.md).
+
+Die Toolavio-Anwendung, Verarbeitungsmodule, Server- und Verwaltungscode, der gehostete Dienst und Markenmaterial sind von dieser Freigabe ausgenommen. Die Zugangsregeln für Free5 und registrierte Installationen bleiben unverändert; die Lizenz aktiviert weder Werkzeuge noch Abonnements.
+
 <details>
 <summary>Mehr über Werkzeuge, Dateien, Pro, Integration und Datenschutz</summary>
 

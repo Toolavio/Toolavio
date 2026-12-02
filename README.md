@@ -66,6 +66,12 @@ Earlier release sections now continue in the [documentation archive](docs/RELEAS
 
 This repository contains public guides, fictional examples and the integration loader. **The Toolavio application and processing engines are private.** Cloning this repository does not install Toolavio. Keep private documents and credentials out of public issues.
 
+## MIT license for the public integration files
+
+The [MIT license](tae/LICENSE) covers only these five files: [`tae/embed.js`](tae/embed.js), [`tae/example.html`](tae/example.html), [`tae/README.md`](tae/README.md), [`tae/README.it.md`](tae/README.it.md) and [`tae/README.de.md`](tae/README.de.md).
+
+The Toolavio application, processing engines, server and administration code, hosted service and brand assets are outside this grant. Free5 and registered-installation access rules stay unchanged; the license does not activate tools or subscriptions.
+
 <details>
 <summary>More about tools, files, Pro, integration and privacy</summary>
 
