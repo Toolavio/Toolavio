@@ -6,13 +6,28 @@ This page preserves the release text previously displayed in the main README, in
 
 [Back to the project](../README.md)
 
+## Toolavio 10.5.1 · Build 2 / TAE 0.4.1 · Build 2
+
+**Toolavio 10.5.1 · Build 2 / TAE 0.4.1 · Build 2.** Published: **2026-12-02T19:17:25.512Z (UTC)**. [Official updates](https://toolavio.com/en/updates.html)
+
+A clearer Premium workspace and tool navigation.
+
+- Premium places the tool navigator beside the workspace on wide screens. On small screens, the tool list collapses while the current tool stays visible.
+- Tool choices show short descriptions. Search and category filters have a clear reset action; pages remain limited to 12 tools.
+- Selecting the current tool again preserves its input, options and result.
+- The five Free tools and existing site authorization rules are unchanged.
+- Tool selection, file controls and language selection stay disabled until the widget is ready.
+
+After updating, download the offline packs you use again. Favorites, presets and local projects are preserved.
+
 ## Toolavio 10.5.0 · Build 1 / TAE 0.4.0 · Build 1
 
 **Toolavio 10.5.0 · Build 1 / TAE 0.4.0 · Build 1.** Published: **2026-12-02T08:59:05.329Z (UTC)**. [Official updates](https://toolavio.com/en/updates.html).
 
 Separate Free and Premium embedding code and a compact Premium catalog: search, enabled categories and up to 12 tools per page. Existing snippets keep working; billing and authorization checks are unchanged. After updating, download the offline packs you use again. Favorites, presets and local projects are preserved.
 
-## Current release
+<a id="current-release"></a>
+## Previous documented release · Toolavio 10.4.5 Build 1
 
 **Toolavio 10.4.5 · Build 1 and TAE 0.3.2 · Build 1. Published: 2026-12-02T02:48:14.118Z (UTC).** [Read the official release notes](https://toolavio.com/en/updates.html).
 

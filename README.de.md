@@ -49,15 +49,16 @@ Free5 auf Toolavios öffentlicher Seite — tatsächliche englische Oberfläche.
 
 ## Aktuelle Version
 
-**Toolavio 10.5.1 · Build 2 / TAE 0.4.1 · Build 2.** Veröffentlicht: **2026-12-02T19:17:25.512Z (UTC)**. [Offizielle Updates](https://toolavio.com/de/updates.html) · [Zuvor dokumentierte Versionen](docs/RELEASE_HISTORY_DE.md).
+**Toolavio 10.5.2 · Build 1.** Veröffentlicht: **2026-12-02T23:44:50.689Z (UTC)**. [Offizielle Updates](https://toolavio.com/de/updates.html) · [Zuvor dokumentierte Versionen](docs/RELEASE_HISTORY_DE.md).
 
-Ein übersichtlicherer Premium-Arbeitsbereich mit klarerer Werkzeugauswahl.
+Die TAE-Integration bleibt bei **0.4.1 · Build 2** mit dem ursprünglichen Veröffentlichungsdatum **2026-12-02T19:17:25.512Z (UTC)**.
 
-- Premium zeigt die Werkzeugnavigation auf breiten Bildschirmen neben dem Arbeitsbereich. Auf kleinen Bildschirmen lässt sich die Werkzeugliste einklappen; das aktuelle Werkzeug bleibt sichtbar.
-- Kurze Beschreibungen erleichtern die Werkzeugauswahl. Suche und Kategoriefilter lassen sich zurücksetzen; jede Seite zeigt weiterhin höchstens 12 Werkzeuge.
-- Ein erneuter Klick auf das aktuelle Werkzeug erhält Eingaben, Optionen und Ergebnis.
-- Die fünf Free-Werkzeuge und die bestehenden Zugriffsregeln für Websites bleiben unverändert.
-- Werkzeugauswahl, Dateifunktionen und Sprachauswahl bleiben deaktiviert, bis das Widget bereit ist.
+Passendere Ergebnisse bei der Fotosuche, klarere Umrechnungserklärungen und ein leichterer Einstieg in Pro.
+
+- Suchanfragen zum Verkleinern von Fotos zeigen zuverlässiger Werkzeuge für Bildgröße und Komprimierung.
+- Einheitenumrechnungen erklären den Rechenweg klarer. Beschreibungen von Tabellenergebnissen sind natürlicher formuliert.
+- Pro-Demo und Dokumenteneinstieg stehen vor den Preisen. Hinweise erklären Zugang, Ergebnisdownload und den Erhalt unveränderter Originale deutlicher.
+- Statistiken zu öffentlichen Suchergebnissen und geöffneten Arbeitsbereichen beachten die bestehende Analyse-Einwilligung. Suchtexte und Dokumentinhalte werden dabei nicht übertragen.
 
 Lade nach der Aktualisierung benötigte Offlinepakete erneut herunter. Favoriten, Vorlagen und lokale Projekte bleiben erhalten.
 

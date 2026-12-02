@@ -49,15 +49,16 @@ Free5 on Toolavio’s public page — actual English interface.
 
 ## Current release
 
-**Toolavio 10.5.1 · Build 2 / TAE 0.4.1 · Build 2.** Published: **2026-12-02T19:17:25.512Z (UTC)**. [Official updates](https://toolavio.com/en/updates.html) · [Previously documented releases](docs/RELEASE_HISTORY.md).
+**Toolavio 10.5.2 · Build 1.** Published: **2026-12-02T23:44:50.689Z (UTC)**. [Official updates](https://toolavio.com/en/updates.html) · [Previously documented releases](docs/RELEASE_HISTORY.md).
 
-A clearer Premium workspace and tool navigation.
+The TAE integration remains **0.4.1 · Build 2**, originally published on **2026-12-02T19:17:25.512Z (UTC)**.
 
-- Premium places the tool navigator beside the workspace on wide screens. On small screens, the tool list collapses while the current tool stays visible.
-- Tool choices show short descriptions. Search and category filters have a clear reset action; pages remain limited to 12 tools.
-- Selecting the current tool again preserves its input, options and result.
-- The five Free tools and existing site authorization rules are unchanged.
-- Tool selection, file controls and language selection stay disabled until the widget is ready.
+More relevant photo searches, clearer conversion explanations and an easier way to try Pro.
+
+- Searches about reducing photos more reliably surface resizing and compression tools.
+- Unit conversions explain the calculation more clearly, and table-result descriptions use more natural wording.
+- The Pro demo and document-opening entry appear before pricing, with clearer guidance on access, downloading results and keeping originals unchanged.
+- Public search-result and workspace-opening statistics respect the existing analytics consent, without sending search text or document content.
 
 After updating, download the offline packs you use again. Favorites, presets and local projects are preserved.
 

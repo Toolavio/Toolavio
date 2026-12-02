@@ -6,13 +6,28 @@ Diese Seite bewahrt die zuvor in der Haupt-README gezeigten Release-Texte mit ih
 
 [Zurück zum Projekt](../README.de.md)
 
+## Toolavio 10.5.1 · Build 2 / TAE 0.4.1 · Build 2
+
+**Toolavio 10.5.1 · Build 2 / TAE 0.4.1 · Build 2.** Veröffentlicht: **2026-12-02T19:17:25.512Z (UTC)**. [Offizielle Updates](https://toolavio.com/de/updates.html)
+
+Ein übersichtlicherer Premium-Arbeitsbereich mit klarerer Werkzeugauswahl.
+
+- Premium zeigt die Werkzeugnavigation auf breiten Bildschirmen neben dem Arbeitsbereich. Auf kleinen Bildschirmen lässt sich die Werkzeugliste einklappen; das aktuelle Werkzeug bleibt sichtbar.
+- Kurze Beschreibungen erleichtern die Werkzeugauswahl. Suche und Kategoriefilter lassen sich zurücksetzen; jede Seite zeigt weiterhin höchstens 12 Werkzeuge.
+- Ein erneuter Klick auf das aktuelle Werkzeug erhält Eingaben, Optionen und Ergebnis.
+- Die fünf Free-Werkzeuge und die bestehenden Zugriffsregeln für Websites bleiben unverändert.
+- Werkzeugauswahl, Dateifunktionen und Sprachauswahl bleiben deaktiviert, bis das Widget bereit ist.
+
+Lade nach der Aktualisierung benötigte Offlinepakete erneut herunter. Favoriten, Vorlagen und lokale Projekte bleiben erhalten.
+
 ## Toolavio 10.5.0 · Build 1 / TAE 0.4.0 · Build 1
 
 **Toolavio 10.5.0 · Build 1 / TAE 0.4.0 · Build 1.** Veröffentlicht: **2026-12-02T08:59:05.329Z (UTC)**. [Offizielle Updates](https://toolavio.com/de/updates.html).
 
 Getrennte Einbettungscodes für Free und Premium und ein kompakter Premium-Katalog: Suche, verfügbare Kategorien und höchstens 12 Werkzeuge pro Seite. Vorhandene Codes funktionieren weiterhin; Abrechnung und Autorisierungsprüfungen bleiben unverändert. Lade nach der Aktualisierung benötigte Offlinepakete erneut herunter. Favoriten, Vorlagen und lokale Projekte bleiben erhalten.
 
-## Aktuelle Version
+<a id="aktuelle-version"></a>
+## Zuvor dokumentierte Version · Toolavio 10.4.5 Build 1
 
 **Toolavio 10.4.5 · Build 1 und TAE 0.3.2 · Build 1. Veröffentlicht: 2026-12-02T02:48:14.118Z (UTC).** [Offizielle Release-Hinweise lesen](https://toolavio.com/de/updates.html).
 

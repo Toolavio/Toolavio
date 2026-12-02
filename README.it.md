@@ -49,15 +49,16 @@ Free5 nella pagina pubblica Toolavio — schermata reale dell’interfaccia ingl
 
 ## Versione attuale
 
-**Toolavio 10.5.1 · Build 2 / TAE 0.4.1 · Build 2.** Pubblicazione: **2026-12-02T19:17:25.512Z (UTC)**. [Aggiornamenti ufficiali](https://toolavio.com/it/updates.html) · [Versioni documentate in precedenza](docs/RELEASE_HISTORY_IT.md).
+**Toolavio 10.5.2 · Build 1.** Pubblicazione: **2026-12-02T23:44:50.689Z (UTC)**. [Aggiornamenti ufficiali](https://toolavio.com/it/updates.html) · [Versioni documentate in precedenza](docs/RELEASE_HISTORY_IT.md).
 
-Spazio di lavoro Premium più chiaro e scelta degli strumenti più semplice.
+L’integrazione TAE resta alla versione **0.4.1 · Build 2**, pubblicata originariamente il **2026-12-02T19:17:25.512Z (UTC)**.
 
-- Premium affianca il navigatore degli strumenti allo spazio di lavoro sugli schermi ampi. Sugli schermi piccoli, l’elenco si può richiudere e lo strumento in uso resta visibile.
-- La scelta degli strumenti include brevi descrizioni. Ricerca e filtri per categoria si possono azzerare; le pagine restano limitate a 12 strumenti.
-- Selezionare di nuovo lo strumento in uso conserva dati inseriti, opzioni e risultato.
-- I cinque strumenti Free e le regole di autorizzazione dei siti restano invariati.
-- La scelta dello strumento, i controlli dei file e la lingua restano disattivati finché il widget non è pronto.
+Ricerche sulle foto più pertinenti, spiegazioni delle conversioni più chiare e un accesso più semplice alla demo Pro.
+
+- Le ricerche sulla riduzione delle foto mostrano con maggiore pertinenza gli strumenti per ridimensionare e comprimere le immagini.
+- Le conversioni di unità spiegano il calcolo con maggiore chiarezza e le descrizioni dei risultati delle tabelle usano formulazioni più naturali.
+- La demo Pro e l'apertura dei documenti precedono i prezzi, con indicazioni più chiare sull'accesso, sul download dei risultati e sugli originali che restano invariati.
+- Le statistiche pubbliche sui risultati delle ricerche e sull'apertura degli spazi di lavoro rispettano il consenso alle analisi già previsto, senza inviare il testo cercato o il contenuto dei documenti.
 
 Dopo l’aggiornamento, riscarica i pacchetti offline che utilizzi. Preferiti, preset e progetti locali vengono conservati.
 
