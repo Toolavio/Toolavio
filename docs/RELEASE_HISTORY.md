@@ -6,6 +6,26 @@ This page preserves the release text previously displayed in the main README, in
 
 [Back to the project](../README.md)
 
+**Current version:** Toolavio 11.0.0 · Build 2, published 2026-12-03T16:32:37.959Z and verified 2026-12-03T16:32:57.483Z (UTC). The sections below preserve earlier releases; the official Updates page remains authoritative.
+
+## Toolavio 10.5.3 · Build 1
+
+**Published: 2026-12-03T04:49:11.035Z (UTC); verified: 2026-12-03T04:49:29.404Z (UTC).** More reliable spreadsheet exports, text tools and calculations.
+
+- Fixed spreadsheet date display and duplicate sheet filenames in ZIP exports. Sheet splitting or extraction stops when formula references cannot be preserved safely.
+- SQL and CSS formatting preserves quoted text. Input checks more clearly reject invalid values and unsupported XML/YAML structures.
+- Fixed decimal rounding in tile and wallpaper counts and improved averages and distances with very large or very small numbers.
+- New validation and file-processing errors are shown in the selected language.
+
+## Toolavio 10.5.2 · Build 1
+
+**Published: 2026-12-02T23:44:50.689Z (UTC); verified: 2026-12-02T23:45:08.775Z (UTC).** More relevant photo searches, clearer conversion explanations and an easier way to try Pro.
+
+- Searches about reducing photos more reliably surface resizing and compression tools.
+- Unit conversions explain the calculation more clearly, and table-result descriptions use more natural wording.
+- The Pro demo and document-opening entry appear before pricing, with clearer guidance on access, downloading results and keeping originals unchanged.
+- Public search-result and workspace-opening statistics respect the existing analytics consent, without sending search text or document content.
+
 ## Toolavio 10.5.1 · Build 2 / TAE 0.4.1 · Build 2
 
 **Toolavio 10.5.1 · Build 2 / TAE 0.4.1 · Build 2.** Published: **2026-12-02T19:17:25.512Z (UTC)**. [Official updates](https://toolavio.com/en/updates.html)

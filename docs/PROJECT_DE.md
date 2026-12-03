@@ -91,7 +91,7 @@ Bei Werkzeugen mit lokaler Verarbeitung werden **Dateiinhalte im Browser verarbe
 
 Davon zu unterscheiden sind Verbindungen zum Laden der Website, Bibliotheken, Ressourcen oder Kontodienste. Lokale Verarbeitung bedeutet nicht, dass jede Funktion ohne Verbindung verfügbar ist.
 
-Für die Offline-Nutzung müssen Ressourcen zuvor online vorbereitet werden. Lokal gespeicherte Dateien hängen vom Browser ab und können durch das Löschen von Website-Daten oder die Freigabe von Gerätespeicher verloren gehen. Lokaler Browserspeicher für Projekte ersetzt kein Backup.
+Für die Offline-Nutzung müssen Ressourcen online vorbereitet werden. Toolavio 11.0.0 erhält ältere Pakete, markiert sie aber als veraltet; die neue App nutzt ein Paket erst nach einem ausdrücklichen, vollständigen Ersatz. Bei Abbruch oder Fehler bleibt die vorige Kopie gespeichert. Lokale Dateien hängen weiterhin vom Browserspeicher ab und sind kein Backup.
 
 Einen Werkzeug- oder Ablauf-Link zu teilen ist etwas anderes, als ein Ergebnis zu teilen. Eine Datei darf nur auf ausdrückliche Entscheidung der nutzenden Person geteilt werden.
 
@@ -134,7 +134,7 @@ Dieses Repository bietet den öffentlichen TAE-Integrationsloader und Kundenanle
 
 ### Toolavio Action Engine
 
-**TAE 0.4.1 Build 2 / Toolavio 10.5.1 Build 2** bietet zwei klare Installationsarten. Free5 ermöglicht das Zusammenführen, Extrahieren, Entfernen, Drehen und Neuordnen von PDF-Seiten auf jeder HTTPS-Website ohne Konto oder Domainfreigabe. Eine registrierte Installation wird vom zuständigen Operator für ihre genaue HTTPS-Origin freigegeben und aktiviert. Die 998 kompatiblen Katalogeinträge enthalten die fünf Standardwerkzeuge; weitere kompatible Werkzeuge erfordern eine ausdrückliche Auswahl pro Website. Das zertifiziert nicht jede Eingabe, jeden Browser oder jede Operation. Widget und Verwaltung nutzen 17 Sprachen.
+**TAE 0.4.2 Build 1 / Toolavio 11.0.0 Build 2** bietet zwei klare Installationsarten. Free5 ermöglicht Zusammenführen, Extrahieren, Entfernen, Drehen und Neuordnen von PDF-Seiten auf jeder HTTPS-Website ohne Konto oder Domainfreigabe. Eine registrierte Installation wird vom zuständigen Operator für ihre genaue HTTPS-Origin freigegeben und aktiviert. Die 998 kompatiblen Katalogeinträge enthalten die fünf Standardwerkzeuge; weitere kompatible Werkzeuge erfordern eine ausdrückliche Auswahl pro Website. Das zertifiziert nicht jede Eingabe, jeden Browser oder jede Operation. Widget und Verwaltung nutzen 17 Sprachen. Die [TAE-Updates-Seite](https://toolavio.com/tae/updates.html?lang=de&return_lang=de) zeigt Komponentenversionen und bestätigten Veröffentlichungsstatus; die Versionsprüfung im Footer betrifft nur die fünf kostenlosen PDF-Werkzeuge.
 
 Free verwendet `/tae/free/embed.js`; Premium verwendet `/tae/premium/embed.js` mit den bestehenden Berechtigungen der registrierten Website. Der Katalog freigeschalteter Werkzeuge bietet Suche, Kategorien und ersetzende Seiten mit höchstens 12 Werkzeugen. Vorhandene `/tae/embed.js`-Codes bleiben kompatibel; Abrechnung und Autorisierungsprüfungen ändern sich nicht.
 
@@ -172,4 +172,4 @@ Hilfreich sind Vorschläge zu Anleitungen, Bedienbarkeit, Übersetzungen und rep
 
 [Werkzeuge auf Toolavio.com entdecken →](https://toolavio.com/)
 
-*Erste Projektvorstellung: 15. November 2026. Dokumentation aktualisiert: 1. Dezember 2026. Künftige Vorhaben sind Entwicklungsziele, keine Zusagen über Verfügbarkeit oder universelle Kompatibilität.*
+*Erste Projektvorstellung: 15. November 2026. Dokumentation aktualisiert: 2026-12-03T16:32:57.483Z (UTC). Künftige Vorhaben sind Entwicklungsziele, keine Zusagen über Verfügbarkeit oder universelle Kompatibilität.*

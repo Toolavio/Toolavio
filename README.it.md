@@ -49,18 +49,17 @@ Free5 nella pagina pubblica Toolavio — schermata reale dell’interfaccia ingl
 
 ## Versione attuale
 
-**Toolavio 10.5.2 · Build 1.** Pubblicazione: **2026-12-02T23:44:50.689Z (UTC)**. [Aggiornamenti ufficiali](https://toolavio.com/it/updates.html) · [Versioni documentate in precedenza](docs/RELEASE_HISTORY_IT.md).
+**Toolavio 11.0.0 · Build 2.** Pubblicazione: **2026-12-03T16:32:37.959Z (UTC)**; verifica: **2026-12-03T16:32:57.483Z (UTC)**. [Aggiornamenti ufficiali](https://toolavio.com/it/updates.html) · [Versioni documentate in precedenza](docs/RELEASE_HISTORY_IT.md).
 
-L’integrazione TAE resta alla versione **0.4.1 · Build 2**, pubblicata originariamente il **2026-12-02T19:17:25.512Z (UTC)**.
+L'integrazione **TAE 0.4.2 · Build 1** ha una [pagina Aggiornamenti dedicata](https://toolavio.com/tae/updates.html?lang=it&return_lang=it) che mostra versioni dei componenti e stato di pubblicazione confermato.
 
-Ricerche sulle foto più pertinenti, spiegazioni delle conversioni più chiare e un accesso più semplice alla demo Pro.
+Pagine degli strumenti coerenti, risposte dei pulsanti più chiare, generatori locali più sicuri e aggiornamenti offline controllati.
 
-- Le ricerche sulla riduzione delle foto mostrano con maggiore pertinenza gli strumenti per ridimensionare e comprimere le immagini.
-- Le conversioni di unità spiegano il calcolo con maggiore chiarezza e le descrizioni dei risultati delle tabelle usano formulazioni più naturali.
-- La demo Pro e l'apertura dei documenti precedono i prezzi, con indicazioni più chiare sull'accesso, sul download dei risultati e sugli originali che restano invariati.
-- Le statistiche pubbliche sui risultati delle ricerche e sull'apertura degli spazi di lavoro rispettano il consenso alle analisi già previsto, senza inviare il testo cercato o il contenuto dei documenti.
-
-Dopo l’aggiornamento, riscarica i pacchetti offline che utilizzi. Preferiti, preset e progetti locali vengono conservati.
+- Le 46 pagine esistenti e le 954 generate condividono navigazione, breadcrumb, area introduttiva, spiegazioni sulla privacy e spaziature.
+- La generazione di password e frasi di accesso si ferma se la casualità sicura non è disponibile; gli alfabeti con meno di due caratteri distinti vengono rifiutati.
+- Gli spazi di lavoro TAE per PDF e immagini mantengono contenuti e controlli lontani dai bordi su mobile e desktop. Il controllo versione nel footer riguarda soltanto i cinque strumenti PDF TAE Free.
+- L'aggiornamento dei dispositivi Pro mostra avanzamento, completamento o un messaggio per riprovare; il limite visualizzato proviene dal servizio account.
+- I pacchetti offline scaricati restano memorizzati durante l'aggiornamento dell'app. Quelli precedenti vengono indicati come non aggiornati e richiedono una sostituzione esplicita e verificata prima dell'uso con la nuova app. Se il download viene annullato o fallisce, la copia precedente resta memorizzata. Preferiti, preset e progetti locali vengono conservati.
 
 <a id="versione-documentata-precedente--toolavio-1044-build-1"></a>
 <a id="versione-documentata-precedente--toolavio-1043-build-1"></a>

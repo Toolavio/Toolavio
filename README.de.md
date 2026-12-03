@@ -49,18 +49,17 @@ Free5 auf Toolavios öffentlicher Seite — tatsächliche englische Oberfläche.
 
 ## Aktuelle Version
 
-**Toolavio 10.5.2 · Build 1.** Veröffentlicht: **2026-12-02T23:44:50.689Z (UTC)**. [Offizielle Updates](https://toolavio.com/de/updates.html) · [Zuvor dokumentierte Versionen](docs/RELEASE_HISTORY_DE.md).
+**Toolavio 11.0.0 · Build 2.** Veröffentlicht: **2026-12-03T16:32:37.959Z (UTC)**; verifiziert: **2026-12-03T16:32:57.483Z (UTC)**. [Offizielle Updates](https://toolavio.com/de/updates.html) · [Zuvor dokumentierte Versionen](docs/RELEASE_HISTORY_DE.md).
 
-Die TAE-Integration bleibt bei **0.4.1 · Build 2** mit dem ursprünglichen Veröffentlichungsdatum **2026-12-02T19:17:25.512Z (UTC)**.
+Die Integration **TAE 0.4.2 · Build 1** hat eine [eigene Updates-Seite](https://toolavio.com/tae/updates.html?lang=de&return_lang=de), die Komponentenversionen und den bestätigten Veröffentlichungsstatus zeigt.
 
-Passendere Ergebnisse bei der Fotosuche, klarere Umrechnungserklärungen und ein leichterer Einstieg in Pro.
+Einheitliche Werkzeugseiten, klarere Rückmeldungen der Schaltflächen, sicherere lokale Generatoren und kontrollierte Offline-Updates.
 
-- Suchanfragen zum Verkleinern von Fotos zeigen zuverlässiger Werkzeuge für Bildgröße und Komprimierung.
-- Einheitenumrechnungen erklären den Rechenweg klarer. Beschreibungen von Tabellenergebnissen sind natürlicher formuliert.
-- Pro-Demo und Dokumenteneinstieg stehen vor den Preisen. Hinweise erklären Zugang, Ergebnisdownload und den Erhalt unveränderter Originale deutlicher.
-- Statistiken zu öffentlichen Suchergebnissen und geöffneten Arbeitsbereichen beachten die bestehende Analyse-Einwilligung. Suchtexte und Dokumentinhalte werden dabei nicht übertragen.
-
-Lade nach der Aktualisierung benötigte Offlinepakete erneut herunter. Favoriten, Vorlagen und lokale Projekte bleiben erhalten.
+- Die 46 bestehenden und 954 erzeugten öffentlichen Werkzeugseiten verwenden gemeinsame Navigation, Breadcrumbs, Einstiegsinformationen, Datenschutzhinweise und Abstände.
+- Die Passwort- und Passphrasenerzeugung stoppt, wenn sichere Zufallszahlen nicht verfügbar sind; Passwortalphabete mit weniger als zwei verschiedenen Zeichen werden abgelehnt.
+- TAE-Arbeitsbereiche für PDF und Bilder halten Inhalte auf Smartphone und Desktop von den Rändern fern. Die Versionsprüfung im Footer betrifft ausschließlich die fünf PDF-Werkzeuge von TAE Free.
+- Beim Aktualisieren der Pro-Geräteliste werden Fortschritt, Abschluss oder ein Hinweis zum erneuten Versuch angezeigt; die angezeigte Grenze stammt vom Kontodienst.
+- Heruntergeladene Offlinepakete bleiben bei einem App-Update gespeichert. Ältere Pakete werden als veraltet markiert und brauchen einen ausdrücklichen, verifizierten Ersatz, bevor sie mit der neuen App verwendet werden können. Bei Abbruch oder Fehler bleibt die vorherige Kopie gespeichert. Favoriten, Vorlagen und lokale Projekte bleiben erhalten.
 
 <a id="zuvor-dokumentierte-version--toolavio-1044-build-1"></a>
 <a id="zuvor-dokumentierte-version--toolavio-1043-build-1"></a>

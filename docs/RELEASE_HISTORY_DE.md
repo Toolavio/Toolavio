@@ -6,6 +6,26 @@ Diese Seite bewahrt die zuvor in der Haupt-README gezeigten Release-Texte mit ih
 
 [Zurück zum Projekt](../README.de.md)
 
+**Aktuelle Version:** Toolavio 11.0.0 · Build 2, veröffentlicht am 2026-12-03T16:32:37.959Z und verifiziert am 2026-12-03T16:32:57.483Z (UTC). Die folgenden Abschnitte bewahren frühere Versionen; die offizielle Updates-Seite bleibt maßgeblich.
+
+## Toolavio 10.5.3 · Build 1
+
+**Veröffentlicht: 2026-12-03T04:49:11.035Z (UTC); verifiziert: 2026-12-03T04:49:29.404Z (UTC).** Zuverlässigere Tabellenexporte, Textwerkzeuge und Berechnungen.
+
+- Datumsanzeige in Tabellen und doppelte Blattdateinamen in ZIP-Exporten korrigiert. Aufteilen und Extrahieren stoppen, wenn Formelbezüge nicht sicher erhalten werden können.
+- Die SQL- und CSS-Formatierung erhält Text in Anführungszeichen. Eingabeprüfungen weisen ungültige Werte und nicht unterstützte XML-/YAML-Strukturen deutlicher zurück.
+- Rundungsfehler bei Fliesen und Tapetenrollen korrigiert und Mittelwerte sowie Abstände mit sehr großen oder kleinen Zahlen verbessert.
+- Neue Fehler bei Eingabeprüfung und Dateiverarbeitung werden in der ausgewählten Sprache angezeigt.
+
+## Toolavio 10.5.2 · Build 1
+
+**Veröffentlicht: 2026-12-02T23:44:50.689Z (UTC); verifiziert: 2026-12-02T23:45:08.775Z (UTC).** Passendere Fotosuche, klarere Umrechnungserklärungen und ein leichterer Einstieg in Pro.
+
+- Suchanfragen zum Verkleinern von Fotos zeigen zuverlässiger Werkzeuge für Bildgröße und Komprimierung.
+- Einheitenumrechnungen erklären den Rechenweg klarer; Beschreibungen von Tabellenergebnissen sind natürlicher formuliert.
+- Pro-Demo und Dokumenteneinstieg stehen vor den Preisen, mit klareren Hinweisen zu Zugang, Download und unveränderten Originalen.
+- Statistiken zu öffentlichen Suchergebnissen und geöffneten Arbeitsbereichen beachten die bestehende Analyse-Einwilligung, ohne Suchtexte oder Dokumentinhalte zu übertragen.
+
 ## Toolavio 10.5.1 · Build 2 / TAE 0.4.1 · Build 2
 
 **Toolavio 10.5.1 · Build 2 / TAE 0.4.1 · Build 2.** Veröffentlicht: **2026-12-02T19:17:25.512Z (UTC)**. [Offizielle Updates](https://toolavio.com/de/updates.html)

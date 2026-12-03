@@ -32,7 +32,7 @@ A standalone module must have clear input/output contracts, documented limitatio
 
 ## Toolavio Action Engine — current integration
 
-**TAE 0.4.1 Build 2 / Toolavio 10.5.1 Build 2:** Free5 embeds the five original PDF tools on any HTTPS website without an account or domain approval. Widget and administration support 17 languages. Registered sites retain exact-origin authorisation and activation; their catalog contains 998 compatible entries including the five defaults. Other compatible tools must be explicitly selected and saved for each site. A catalog flag does not certify every input or browser. Camera capture and photo-to-text OCR are excluded.
+**TAE 0.4.2 Build 1 / Toolavio 11.0.0 Build 2:** Free5 embeds the five original PDF tools on any HTTPS website without an account or domain approval. Widget and administration support 17 languages. Registered sites retain exact-origin authorisation and activation; their catalog contains 998 compatible entries including the five defaults. Other compatible tools must be explicitly selected and saved for each site. A catalog flag does not certify every input or browser. Camera capture and photo-to-text OCR are excluded. The [TAE Updates page](https://toolavio.com/tae/updates.html?lang=en&return_lang=en) shows component versions and confirmed publication status. The footer version check covers the five Free PDF tools only.
 
 Free uses `/tae/free/embed.js`; Premium uses `/tae/premium/embed.js` and the existing registered-site permissions. Its enabled-tool catalog offers search, categories and replacing pages of up to 12 tools. Existing `/tae/embed.js` snippets remain compatible; billing and authorization checks do not change.
 

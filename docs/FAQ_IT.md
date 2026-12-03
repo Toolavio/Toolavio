@@ -16,7 +16,7 @@ Ciascuna delle 12 schede apre direttamente la propria categoria. Scegli un’azi
 
 ## Come aggiorno una pagina già aperta?
 
-Conserva gli originali e scarica prima i risultati importanti. Quando sei pronto, usa il comando di aggiornamento del sito e ricarica una vecchia pagina se necessario. L'aggiornamento non richiede di cancellare i dati del sito nel browser. Se Toolavio segnala un pacchetto offline non aggiornato, preparalo nuovamente mentre sei online. Lo spazio del browser conserva i propri limiti e non è un backup.
+Conserva gli originali e scarica prima i risultati importanti. Quando sei pronto, usa il comando di aggiornamento del sito e ricarica una vecchia pagina se necessario. Toolavio 11.0.0 conserva i pacchetti offline scaricati, ma quelli preparati per un'app precedente restano memorizzati come non aggiornati e non sono pronti per la nuova app finché non li aggiorni esplicitamente online. Se il download viene annullato o fallisce, resta la copia precedente. Lo spazio del browser conserva i propri limiti e non è un backup.
 
 Per esempio, se il formattatore JSON segnala un JSON non valido, correggi il testo ed esegui di nuovo: input e impostazione dell’indentazione restano disponibili. Scarica il lavoro importante prima di aggiornare la pagina. Un errore di validazione non è un risultato riuscito.
 
@@ -54,7 +54,7 @@ Toolavio è progettato per browser desktop e mobili. Installazione della web app
 
 ## Funziona tutto offline?
 
-No. Prepara i pacchetti supportati mentre sei online e verifica gli strumenti che intendi usare. Le risorse più grandi possono richiedere download specifici. I servizi dell'account e le operazioni che richiedono rete rimangono distinti dagli strumenti disponibili localmente.
+No. Prepara online i pacchetti supportati e verifica gli strumenti che vuoi usare. In Toolavio 11.0.0 i pacchetti precedenti restano memorizzati, ma devono essere aggiornati esplicitamente prima dell'uso con la nuova app; soltanto un download completo e verificato sostituisce la copia precedente. Le risorse più grandi possono richiedere un download separato. I servizi account e le operazioni dipendenti dalla rete restano separati dagli strumenti locali.
 
 ## Cosa dimostra un controllo del risultato superato?
 
@@ -68,7 +68,7 @@ Soltanto le verifiche effettivamente eseguite, per esempio la sintassi JSON vali
 
 Toolavio Core resta un progetto di sviluppo separato; qui non è offerto un pacchetto Core installabile. TAE è un’integrazione ospitata, non un’applicazione da installare sul tuo server.
 
-**TAE 0.4.1 Build 2 / Toolavio 10.5.1 Build 2:** Free5 incorpora i cinque strumenti PDF originali in qualsiasi sito HTTPS senza account o autorizzazione del dominio. Widget e amministrazione supportano 17 lingue. I siti registrati conservano autorizzazione dell’esatta origine e attivazione; il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili vanno scelti e salvati esplicitamente per ciascun sito. La compatibilità a catalogo non certifica ogni input o browser. Fotocamera e OCR del testo fotografato sono esclusi.
+**TAE 0.4.2 Build 1 / Toolavio 11.0.0 Build 2:** Free5 incorpora i cinque strumenti PDF originali in qualsiasi sito HTTPS senza account o autorizzazione del dominio. Widget e amministrazione supportano 17 lingue. I siti registrati conservano l'autorizzazione dell'esatta origine e l'attivazione; il catalogo conta 998 voci compatibili, inclusi i cinque predefiniti. Gli altri compatibili vanno scelti e salvati esplicitamente per ciascun sito. La compatibilità a catalogo non certifica ogni input o browser. Fotocamera e OCR del testo fotografato sono esclusi. La [pagina Aggiornamenti TAE](https://toolavio.com/tae/updates.html?lang=it&return_lang=it) mostra versioni dei componenti e stato di pubblicazione confermato. Il controllo versione nel footer riguarda soltanto i cinque strumenti PDF Free.
 
 Free usa `/tae/free/embed.js`; Premium usa `/tae/premium/embed.js` con le autorizzazioni esistenti per sito registrato. Il catalogo degli strumenti abilitati offre ricerca, categorie e pagine sostitutive di al massimo 12 strumenti. I codici esistenti `/tae/embed.js` restano compatibili; fatturazione e controlli di autorizzazione non cambiano.
 

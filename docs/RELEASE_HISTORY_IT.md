@@ -6,6 +6,26 @@ Questa pagina conserva i testi delle versioni precedentemente mostrati nel READM
 
 [Torna al progetto](../README.it.md)
 
+**Versione attuale:** Toolavio 11.0.0 · Build 2, pubblicata il 2026-12-03T16:32:37.959Z e verificata il 2026-12-03T16:32:57.483Z (UTC). Le sezioni seguenti conservano le versioni precedenti; la pagina Aggiornamenti ufficiale resta il riferimento.
+
+## Toolavio 10.5.3 · Build 1
+
+**Pubblicazione: 2026-12-03T04:49:11.035Z (UTC); verifica: 2026-12-03T04:49:29.404Z (UTC).** Esportazioni dei fogli di calcolo, strumenti di testo e calcoli più affidabili.
+
+- Corretta la visualizzazione delle date nei fogli e i nomi duplicati negli archivi ZIP. Divisione ed estrazione si fermano quando i riferimenti delle formule non possono essere conservati in sicurezza.
+- La formattazione SQL e CSS conserva i testi tra virgolette. I controlli rifiutano con maggiore chiarezza valori non validi e strutture XML/YAML non supportate.
+- Corretti gli arrotondamenti nel conteggio di piastrelle e carta da parati e migliorati medie e distanze con numeri molto grandi o molto piccoli.
+- I nuovi errori di validazione e di elaborazione dei file sono mostrati nella lingua selezionata.
+
+## Toolavio 10.5.2 · Build 1
+
+**Pubblicazione: 2026-12-02T23:44:50.689Z (UTC); verifica: 2026-12-02T23:45:08.775Z (UTC).** Ricerche sulle foto più pertinenti, spiegazioni delle conversioni più chiare e un accesso più semplice alla demo Pro.
+
+- Le ricerche sulla riduzione delle foto mostrano con maggiore pertinenza gli strumenti per ridimensionare e comprimere le immagini.
+- Le conversioni di unità spiegano il calcolo con maggiore chiarezza e le descrizioni dei risultati delle tabelle usano formulazioni più naturali.
+- La demo Pro e l'apertura dei documenti precedono i prezzi, con indicazioni più chiare su accesso, download e originali invariati.
+- Le statistiche pubbliche sui risultati delle ricerche e sull'apertura degli spazi di lavoro rispettano il consenso alle analisi, senza inviare testo cercato o contenuto dei documenti.
+
 ## Toolavio 10.5.1 · Build 2 / TAE 0.4.1 · Build 2
 
 **Toolavio 10.5.1 · Build 2 / TAE 0.4.1 · Build 2.** Pubblicazione: **2026-12-02T19:17:25.512Z (UTC)**. [Aggiornamenti ufficiali](https://toolavio.com/it/updates.html)

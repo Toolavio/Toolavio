@@ -16,7 +16,7 @@ Jede der 12 Karten öffnet direkt ihre eigene Kategorie. Wähle eine Schnellakti
 
 ## Wie aktualisiere ich eine geöffnete Seite?
 
-Bewahre die Originale auf und lade wichtige Ergebnisse zuerst herunter. Nutze die Aktualisierungsfunktion der Website, wenn du bereit bist, und lade eine ältere Seite bei Bedarf neu. Ein Update erfordert nicht das Löschen der Website-Daten im Browser. Wenn Toolavio ein Offline-Paket als veraltet kennzeichnet, bereite es online erneut vor. Der Browserspeicher unterliegt weiterhin seinen normalen Grenzen und ist kein Backup.
+Bewahre Originale auf und lade wichtige Ergebnisse zuerst herunter. Nutze die Aktualisierungsfunktion der Website, wenn du bereit bist, und lade eine ältere Seite bei Bedarf neu. Toolavio 11.0.0 erhält heruntergeladene Offlinepakete, doch Pakete einer älteren App bleiben als veraltet gespeichert und sind für die neue App erst nach einem ausdrücklichen Online-Update bereit. Bei Abbruch oder Fehler bleibt die vorherige Kopie gespeichert. Der Browserspeicher unterliegt seinen normalen Grenzen und ist kein Backup.
 
 Meldet der JSON-Formatierer beispielsweise ungültiges JSON, korrigiere den Text und starte erneut; Eingabe und Einrückungseinstellung bleiben verfügbar. Lade wichtige Arbeit vor einem Seitenupdate herunter. Ein Eingabefehler ist kein erfolgreiches Ergebnis.
 
@@ -54,7 +54,7 @@ Toolavio ist für Desktop- und Mobilbrowser ausgelegt. Web-App-Installation und 
 
 ## Funktioniert alles offline?
 
-Nein. Bereite unterstützte Pakete online vor und teste die Werkzeuge, die du verwenden möchtest. Größere Ressourcen benötigen möglicherweise einen eigenen Download. Kontodienste und netzwerkabhängige Operationen bleiben von lokal verfügbaren Werkzeugen getrennt.
+Nein. Bereite unterstützte Pakete online vor und prüfe die Werkzeuge, die du verwenden möchtest. In Toolavio 11.0.0 bleiben ältere Pakete gespeichert, müssen aber vor der Nutzung mit der neuen App ausdrücklich aktualisiert werden; nur ein vollständiger, verifizierter Download ersetzt die vorige Kopie. Größere Ressourcen können einen eigenen Download benötigen. Kontodienste und netzabhängige Operationen bleiben von lokalen Werkzeugen getrennt.
 
 ## Was belegt eine erfolgreiche Ergebnisprüfung?
 
@@ -68,7 +68,7 @@ Nur die tatsächlich ausgeführten Prüfungen, etwa gültige JSON-Syntax oder ei
 
 Toolavio Core bleibt ein separates Entwicklungsvorhaben; hier wird kein installierbares Core-Paket angeboten. TAE ist eine gehostete Integration, keine Anwendung zur Installation auf deinem Server.
 
-**TAE 0.4.1 Build 2 / Toolavio 10.5.1 Build 2:** Free5 bettet die fünf ursprünglichen PDF-Werkzeuge in jede HTTPS-Website ohne Konto oder Domainfreigabe ein. Widget und Verwaltung unterstützen 17 Sprachen. Registrierte Websites behalten die Freigabe ihrer genauen Origin und die Aktivierung; ihr Katalog enthält 998 kompatible Einträge einschließlich der fünf Standardwerkzeuge. Weitere kompatible Werkzeuge müssen für jede Website ausdrücklich ausgewählt und gespeichert werden. Die Katalogkennzeichnung zertifiziert nicht jede Eingabe oder jeden Browser. Kameraaufnahme und Texterkennung aus Fotos sind ausgeschlossen.
+**TAE 0.4.2 Build 1 / Toolavio 11.0.0 Build 2:** Free5 bettet die fünf ursprünglichen PDF-Werkzeuge in jede HTTPS-Website ohne Konto oder Domainfreigabe ein. Widget und Verwaltung unterstützen 17 Sprachen. Registrierte Websites behalten die Freigabe ihrer genauen Origin und die Aktivierung; ihr Katalog enthält 998 kompatible Einträge einschließlich der fünf Standardwerkzeuge. Weitere kompatible Werkzeuge müssen für jede Website ausdrücklich ausgewählt und gespeichert werden. Die Katalogkennzeichnung zertifiziert nicht jede Eingabe oder jeden Browser. Kameraaufnahme und Texterkennung aus Fotos sind ausgeschlossen. Die [TAE-Updates-Seite](https://toolavio.com/tae/updates.html?lang=de&return_lang=de) zeigt Komponentenversionen und bestätigten Veröffentlichungsstatus. Die Versionsprüfung im Footer betrifft nur die fünf kostenlosen PDF-Werkzeuge.
 
 Free verwendet `/tae/free/embed.js`; Premium verwendet `/tae/premium/embed.js` mit den bestehenden Berechtigungen der registrierten Website. Der Katalog freigeschalteter Werkzeuge bietet Suche, Kategorien und ersetzende Seiten mit höchstens 12 Werkzeugen. Vorhandene `/tae/embed.js`-Codes bleiben kompatibel; Abrechnung und Autorisierungsprüfungen ändern sich nicht.
 

@@ -119,9 +119,9 @@ Flow verbindet kompatible Operationen, keine beliebigen Kombinationen. Verfügba
 
 ## Offline-Nutzung und Installation
 
-Öffne [Offline-Pakete](https://toolavio.com/de/offline/) mit bestehender Verbindung, bereite das benötigte Paket vor und folge den Hinweisen für deinen Browser. Teste das konkrete Werkzeug, bevor du dich offline darauf verlässt.
+Öffne [Offline-Pakete](https://toolavio.com/de/offline/) mit bestehender Verbindung und bereite das benötigte Paket vor. In Toolavio 11.0.0 bleiben ältere Pakete gespeichert, werden aber als veraltet markiert und sind für die neue App erst nach einem ausdrücklichen Update bereit. Nur ein vollständiger, verifizierter Download ersetzt die vorige Kopie; Abbruch oder Fehler erhalten diese Kopie.
 
-Eine installierte Web-App macht nicht jede Funktion ohne Verbindung verfügbar. Browserunterstützung, heruntergeladene Ressourcen, Updates und Speicher beeinflussen die Verfügbarkeit. Lade wichtige Ergebnisse herunter, statt Browserspeicher als Backup zu behandeln.
+Teste das konkrete Werkzeug, bevor du dich offline darauf verlässt. Die Installation der Web-App macht nicht jede Funktion ohne Netzwerk verfügbar. Browserspeicher, heruntergeladene Ressourcen, Updates und Kontodienste bleiben relevant. Favoriten, Vorlagen und lokale Projekte bleiben erhalten, aber Browserspeicher ist kein Backup.
 
 ## Free5 in drei Schritten
 

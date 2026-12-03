@@ -119,9 +119,9 @@ Open [Format JSON](https://toolavio.com/en/developer/json-format/), paste [sampl
 
 ## Offline use and installation
 
-Open [Offline toolkits](https://toolavio.com/en/offline/) while connected, prepare the toolkit you need, and follow the instructions offered for your browser. Test the specific tool before relying on it offline.
+Open [Offline toolkits](https://toolavio.com/en/offline/) while connected and prepare the toolkit you need. In Toolavio 11.0.0, older packs remain stored but are marked outdated and are not ready for use with the new app until you explicitly update them. Only a complete verified download replaces the previous copy; cancel or failure keeps that stored copy.
 
-An installed web app does not make every function available without a connection. Browser support, downloaded resources, updates, and storage affect availability. Download important results rather than treating browser storage as a backup.
+Test the specific tool before relying on it offline. Installing the web app does not make every function available without a network. Browser storage, downloaded resources, updates and account services still matter. Favorites, presets and local projects are preserved, but browser storage is not a backup.
 
 ## Free5 in three steps
 

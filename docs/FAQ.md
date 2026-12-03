@@ -16,7 +16,7 @@ Each of the 12 category cards opens that category directly. Use a quick action f
 
 ## How do I update an already open page?
 
-Keep originals and download important results first. Follow the site's update control when you are ready, then reload an old page if needed. Preparing an update does not require clearing browser site data. If Toolavio marks an offline toolkit as outdated, prepare it again while online. Browser storage remains subject to its normal limits and is not a backup.
+Keep originals and download important results first. Follow the site's update control when you are ready, then reload an old page if needed. Toolavio 11.0.0 retains downloaded offline packs, but packs prepared for an older app remain stored as outdated and are not ready for the new app until you explicitly update them online. A cancelled or failed download keeps the previous stored copy. Browser storage remains subject to its normal limits and is not a backup.
 
 For example, if the JSON formatter reports invalid JSON, correct the text and run it again; its input and indentation setting remain available. Download important work before a page update. A validation error is not a successful output.
 
@@ -54,7 +54,7 @@ Toolavio is designed for desktop and mobile browsers. Web-app installation and f
 
 ## Does everything work offline?
 
-No. Prepare supported toolkits while online and verify the tools you intend to use. Larger resources may need their own download. Account services and any operation that requires a network remain separate from locally available tools.
+No. Prepare supported toolkits while online and verify the tools you intend to use. In Toolavio 11.0.0, older packs remain stored but must be explicitly updated before use with the new app; a verified complete download replaces the previous copy. Larger resources may need their own download. Account services and network-dependent operations remain separate from locally available tools.
 
 ## What does a successful result check prove?
 
@@ -68,7 +68,7 @@ Only the checks actually performed, such as valid JSON syntax or a readable imag
 
 Toolavio Core remains a separate development initiative; no installable Core package is offered here. TAE is a hosted integration, not an application to install on your server.
 
-**TAE 0.4.1 Build 2 / Toolavio 10.5.1 Build 2:** Free5 embeds the five original PDF tools on any HTTPS website without an account or domain approval. Widget and administration support 17 languages. Registered sites retain exact-origin authorisation and activation; their catalog contains 998 compatible entries including the five defaults. Other compatible tools must be explicitly selected and saved for each site. A catalog flag does not certify every input or browser. Camera capture and photo-to-text OCR are excluded.
+**TAE 0.4.2 Build 1 / Toolavio 11.0.0 Build 2:** Free5 embeds the five original PDF tools on any HTTPS website without an account or domain approval. Widget and administration support 17 languages. Registered sites retain exact-origin authorisation and activation; their catalog contains 998 compatible entries including the five defaults. Other compatible tools must be explicitly selected and saved for each site. A catalog flag does not certify every input or browser. Camera capture and photo-to-text OCR are excluded. The [TAE Updates page](https://toolavio.com/tae/updates.html?lang=en&return_lang=en) shows component versions and confirmed publication status. The footer version check covers the five Free PDF tools only.
 
 Free uses `/tae/free/embed.js`; Premium uses `/tae/premium/embed.js` and the existing registered-site permissions. Its enabled-tool catalog offers search, categories and replacing pages of up to 12 tools. Existing `/tae/embed.js` snippets remain compatible; billing and authorization checks do not change.
 

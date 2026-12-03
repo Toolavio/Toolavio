@@ -91,7 +91,7 @@ Per gli strumenti che supportano l'elaborazione locale, **il contenuto dei file 
 
 Questo è distinto dalle connessioni necessarie a caricare il sito, le librerie, le risorse o i servizi dell'account. L'elaborazione locale non significa che ogni funzione sia disponibile senza connessione.
 
-L'uso offline richiede la preparazione delle risorse mentre si è online. I file salvati nello spazio locale dipendono dal browser e possono essere rimossi se l'utente cancella i dati del sito o se il dispositivo libera spazio. Lo spazio locale non sostituisce un backup.
+L'uso offline richiede di preparare le risorse mentre si è online. Toolavio 11.0.0 conserva i pacchetti precedenti ma li indica come non aggiornati; la nuova app usa un pacchetto soltanto dopo una sostituzione esplicita e completa. Se annulli o l'aggiornamento fallisce, resta memorizzata la copia precedente. I file locali dipendono comunque dallo spazio del browser e non sono un backup.
 
 Condividere il collegamento a uno strumento o a una procedura è diverso dal condividere il risultato. La condivisione di un file deve essere una scelta esplicita dell'utente.
 
@@ -134,7 +134,7 @@ Il repository offre il loader pubblico d’integrazione TAE e le guide cliente, 
 
 ### Toolavio Action Engine
 
-**TAE 0.4.1 Build 2 / Toolavio 10.5.1 Build 2** offre due modalità d’installazione chiare. Free5 permette di unire, estrarre, eliminare, ruotare e riordinare pagine PDF su qualsiasi sito HTTPS senza account o autorizzazione del dominio. Un’installazione registrata viene autorizzata e attivata per l’esatta origine HTTPS dall’operatore dedicato. Le 998 voci compatibili includono i cinque predefiniti; gli altri compatibili richiedono selezione esplicita per sito. Non è una certificazione di ogni input, browser o operazione. Widget e amministrazione usano 17 lingue.
+**TAE 0.4.2 Build 1 / Toolavio 11.0.0 Build 2** offre due modalità d'installazione chiare. Free5 permette di unire, estrarre, eliminare, ruotare e riordinare pagine PDF su qualsiasi sito HTTPS senza account o autorizzazione del dominio. Un'installazione registrata viene autorizzata e attivata per l'esatta origine HTTPS dall'operatore dedicato. Le 998 voci compatibili includono i cinque predefiniti; gli altri compatibili richiedono una selezione esplicita per sito. Non è una certificazione di ogni input, browser o operazione. Widget e amministrazione usano 17 lingue. La [pagina Aggiornamenti TAE](https://toolavio.com/tae/updates.html?lang=it&return_lang=it) riporta versioni dei componenti e stato di pubblicazione confermato; il controllo versione nel footer riguarda soltanto i cinque strumenti PDF Free.
 
 Free usa `/tae/free/embed.js`; Premium usa `/tae/premium/embed.js` con le autorizzazioni esistenti per sito registrato. Il catalogo degli strumenti abilitati offre ricerca, categorie e pagine sostitutive di al massimo 12 strumenti. I codici esistenti `/tae/embed.js` restano compatibili; fatturazione e controlli di autorizzazione non cambiano.
 
@@ -172,4 +172,4 @@ Sono utili suggerimenti su chiarezza delle istruzioni, facilità d'uso, traduzio
 
 [Scopri gli strumenti su Toolavio.com →](https://toolavio.com/)
 
-*Presentazione iniziale del progetto: 15 novembre 2026. Documentazione aggiornata: 1 dicembre 2026. Le iniziative future sono obiettivi di sviluppo, non promesse di disponibilità o compatibilità universale.*
+*Presentazione iniziale del progetto: 15 novembre 2026. Documentazione aggiornata: 2026-12-03T16:32:57.483Z (UTC). Le iniziative future sono obiettivi di sviluppo, non promesse di disponibilità o compatibilità universale.*

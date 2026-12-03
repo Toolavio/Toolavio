@@ -119,9 +119,9 @@ Apri [Formatta JSON](https://toolavio.com/it/developer/json-format/), incolla [s
 
 ## Uso offline e installazione
 
-Apri [Pacchetti offline](https://toolavio.com/it/offline/) con una connessione attiva, prepara il pacchetto necessario e segui le indicazioni per il tuo browser. Prova lo strumento prima di utilizzarlo offline.
+Apri [Pacchetti offline](https://toolavio.com/it/offline/) con una connessione attiva e prepara il pacchetto necessario. In Toolavio 11.0.0, i pacchetti precedenti restano memorizzati ma vengono contrassegnati come non aggiornati e non sono pronti per la nuova app finché non li aggiorni esplicitamente. Soltanto un download completo e verificato sostituisce la copia precedente; annullamento o errore mantengono quella copia.
 
-Installare la web app non rende ogni funzione disponibile senza rete. Browser, risorse scaricate, aggiornamenti e spazio locale influiscono sulla disponibilità. Scarica i risultati importanti invece di trattare lo spazio del browser come un backup.
+Prova lo strumento prima di utilizzarlo offline. Installare la web app non rende ogni funzione disponibile senza rete. Spazio del browser, risorse scaricate, aggiornamenti e servizi account restano rilevanti. Preferiti, preset e progetti locali vengono conservati, ma lo spazio del browser non è un backup.
 
 ## Free5 in tre passi
 

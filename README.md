@@ -49,18 +49,17 @@ Free5 on Toolavio’s public page — actual English interface.
 
 ## Current release
 
-**Toolavio 10.5.2 · Build 1.** Published: **2026-12-02T23:44:50.689Z (UTC)**. [Official updates](https://toolavio.com/en/updates.html) · [Previously documented releases](docs/RELEASE_HISTORY.md).
+**Toolavio 11.0.0 · Build 2.** Published: **2026-12-03T16:32:37.959Z (UTC)**; verified: **2026-12-03T16:32:57.483Z (UTC)**. [Official updates](https://toolavio.com/en/updates.html) · [Previously documented releases](docs/RELEASE_HISTORY.md).
 
-The TAE integration remains **0.4.1 · Build 2**, originally published on **2026-12-02T19:17:25.512Z (UTC)**.
+The **TAE 0.4.2 · Build 1** integration has a [dedicated Updates page](https://toolavio.com/tae/updates.html?lang=en&return_lang=en) that reports component versions and confirmed publication status.
 
-More relevant photo searches, clearer conversion explanations and an easier way to try Pro.
+Consistent public tool pages, clearer button feedback, safer local generators and controlled offline updates.
 
-- Searches about reducing photos more reliably surface resizing and compression tools.
-- Unit conversions explain the calculation more clearly, and table-result descriptions use more natural wording.
-- The Pro demo and document-opening entry appear before pricing, with clearer guidance on access, downloading results and keeping originals unchanged.
-- Public search-result and workspace-opening statistics respect the existing analytics consent, without sending search text or document content.
-
-After updating, download the offline packs you use again. Favorites, presets and local projects are preserved.
+- The 46 existing and 954 generated public tool pages share navigation, breadcrumbs, introductory information, privacy explanations and spacing.
+- Password and passphrase generation stops when secure randomness is unavailable; password alphabets with fewer than two distinct characters are rejected.
+- TAE PDF and image workspaces keep their content clear of the edges on mobile and desktop. The footer version check reports progress and outcome for the five TAE Free PDF tools only.
+- Pro device-list refresh now shows progress, completion or a retry message; the displayed limit comes from the account service.
+- Downloaded offline packs remain stored during an app update. Older packs are marked outdated and require an explicit verified replacement before the new app can use them. A cancelled or failed download keeps the previous stored copy. Favorites, presets and local projects are preserved.
 
 <a id="previous-documented-release--toolavio-1044-build-1"></a>
 <a id="previous-documented-release--toolavio-1043-build-1"></a>

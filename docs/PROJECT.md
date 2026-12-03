@@ -91,7 +91,7 @@ For tools that support local processing, **file contents are handled in the brow
 
 This is separate from connections required to load the website, libraries, resources, or account services. Local processing does not mean every function is available without a connection.
 
-Offline use requires resources to be prepared while online. Locally saved files depend on the browser and may be removed when the user clears site data or the device frees storage. Local workspace storage is not a backup.
+Offline use requires resources to be prepared while online. Toolavio 11.0.0 retains older downloaded packs but marks them outdated; the new app uses a pack only after an explicit complete replacement. Cancelling or failing an update keeps the prior stored copy. Locally saved files still depend on browser storage and are not a backup.
 
 Sharing a tool or procedure link differs from sharing an output. Sharing a file must be an explicit user choice.
 
@@ -134,7 +134,7 @@ This repository offers the public TAE integration loader and client guides, not 
 
 ### Toolavio Action Engine
 
-**TAE 0.4.1 Build 2 / Toolavio 10.5.1 Build 2** offers two clear installation modes. Free5 provides merge, extract, remove, rotate and reorder PDF pages on any HTTPS website without an account or domain approval. A registered installation is authorised and activated for its exact HTTPS origin by the dedicated operator. Its 998 compatible catalog entries include the five defaults; additional compatible tools require explicit per-site selection. This is not a certification of every input, browser or operation. Widget and administration use 17 languages.
+**TAE 0.4.2 Build 1 / Toolavio 11.0.0 Build 2** offers two clear installation modes. Free5 provides merge, extract, remove, rotate and reorder PDF pages on any HTTPS website without an account or domain approval. A registered installation is authorised and activated for its exact HTTPS origin by the dedicated operator. Its 998 compatible catalog entries include the five defaults; additional compatible tools require explicit per-site selection. This is not a certification of every input, browser or operation. Widget and administration use 17 languages. The [TAE Updates page](https://toolavio.com/tae/updates.html?lang=en&return_lang=en) reports component versions and confirmed publication status; the footer version check covers the five Free PDF tools only.
 
 Free uses `/tae/free/embed.js`; Premium uses `/tae/premium/embed.js` and the existing registered-site permissions. Its enabled-tool catalog offers search, categories and replacing pages of up to 12 tools. Existing `/tae/embed.js` snippets remain compatible; billing and authorization checks do not change.
 
@@ -172,4 +172,4 @@ Suggestions about instructions, usability, translations, and reproducible proble
 
 [Discover the tools on Toolavio.com →](https://toolavio.com/)
 
-*Initial project presentation: 15 November 2026. Documentation updated: 1 December 2026. Future initiatives are development goals, not promises of availability or universal compatibility.*
+*Initial project presentation: 15 November 2026. Documentation updated: 2026-12-03T16:32:57.483Z (UTC). Future initiatives are development goals, not promises of availability or universal compatibility.*

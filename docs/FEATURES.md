@@ -91,9 +91,9 @@ Always distinguish three actions: sharing a tool sends a link; sharing a workflo
 
 **When it helps:** you want easier access to the platform or selected functions without a connection.
 
-Open [Offline](https://toolavio.com/en/offline/) while connected. Follow the guidance for your browser and prepare the resources needed by your tools. Test an operation before relying on it offline.
+Open [Offline](https://toolavio.com/en/offline/) while connected. Prepare and test the resources needed by your tools. Toolavio 11.0.0 keeps older downloaded packs stored, marks them outdated and replaces one only after a complete verified update; cancelling or failing the download keeps the previous stored copy.
 
-Installing the web app is not installing a separate native program distributed by this repository. It does not guarantee that every tool works without a network: downloaded resources, account services, the browser, and local storage still matter.
+Installing the web app is not installing a separate native program distributed by this repository. Older stored packs are not ready for the new app until updated. Account services, the browser, local storage and network-dependent resources still matter; local storage is not a backup.
 
 ## Three choices that keep things simple
 
@@ -107,7 +107,7 @@ Installing the web app is not installing a separate native program distributed b
 
 Toolavio Core remains a separate development initiative; no installable Core package is offered here. TAE is a hosted integration, not an application to install on your server.
 
-**TAE 0.4.1 Build 2 / Toolavio 10.5.1 Build 2:** Free5 embeds the five original PDF tools on any HTTPS website without an account or domain approval. Widget and administration support 17 languages. Registered sites retain exact-origin authorisation and activation; their catalog contains 998 compatible entries including the five defaults. Other compatible tools must be explicitly selected and saved for each site. A catalog flag does not certify every input or browser. Camera capture and photo-to-text OCR are excluded.
+**TAE 0.4.2 Build 1 / Toolavio 11.0.0 Build 2:** Free5 embeds the five original PDF tools on any HTTPS website without an account or domain approval. Widget and administration support 17 languages. Registered sites retain exact-origin authorisation and activation; their catalog contains 998 compatible entries including the five defaults. Other compatible tools must be explicitly selected and saved for each site. A catalog flag does not certify every input or browser. Camera capture and photo-to-text OCR are excluded. The [TAE Updates page](https://toolavio.com/tae/updates.html?lang=en&return_lang=en) shows component versions and confirmed publication status. The footer version check covers the five Free PDF tools only.
 
 Free uses `/tae/free/embed.js`; Premium uses `/tae/premium/embed.js` and the existing registered-site permissions. Its enabled-tool catalog offers search, categories and replacing pages of up to 12 tools. Existing `/tae/embed.js` snippets remain compatible; billing and authorization checks do not change.
 

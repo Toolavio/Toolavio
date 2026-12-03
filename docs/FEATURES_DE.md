@@ -91,9 +91,9 @@ Unterscheide drei Aktionen: Ein Werkzeug zu teilen übermittelt einen Link; eine
 
 **Wann es hilft:** Du möchtest bequemer auf die Plattform zugreifen oder ausgewählte Funktionen ohne Verbindung verwenden.
 
-Öffne [Offline](https://toolavio.com/de/offline/), solange du online bist. Folge den Hinweisen für deinen Browser und bereite die benötigten Werkzeugressourcen vor. Prüfe eine Beispieloperation, bevor du dich auf den Offline-Betrieb verlässt.
+Öffne [Offline](https://toolavio.com/de/offline/), solange du online bist. Bereite die benötigten Ressourcen vor und teste sie. Toolavio 11.0.0 erhält ältere Pakete, markiert sie als veraltet und ersetzt eines erst nach einer vollständigen, verifizierten Aktualisierung; bei Abbruch oder Fehler bleibt die vorige Kopie gespeichert.
 
-Die Installation der Web-App ist keine Installation eines gesonderten nativen Programms aus diesem Repository. Sie garantiert nicht, dass jedes Werkzeug ohne Netzwerk funktioniert: Heruntergeladene Ressourcen, Kontodienste, Browser und lokaler Speicher bleiben relevant.
+Die Installation der Web-App ist kein gesondertes natives Programm aus diesem Repository. Ältere gespeicherte Pakete sind für die neue App erst nach ihrer Aktualisierung bereit. Kontodienste, Browser, lokaler Speicher und netzabhängige Ressourcen bleiben relevant; lokaler Speicher ist kein Backup.
 
 ## Drei Entscheidungen für weniger Aufwand
 
@@ -107,7 +107,7 @@ Die Installation der Web-App ist keine Installation eines gesonderten nativen Pr
 
 Toolavio Core bleibt ein separates Entwicklungsvorhaben; hier wird kein installierbares Core-Paket angeboten. TAE ist eine gehostete Integration, keine Anwendung zur Installation auf deinem Server.
 
-**TAE 0.4.1 Build 2 / Toolavio 10.5.1 Build 2:** Free5 bettet die fünf ursprünglichen PDF-Werkzeuge in jede HTTPS-Website ohne Konto oder Domainfreigabe ein. Widget und Verwaltung unterstützen 17 Sprachen. Registrierte Websites behalten die Freigabe ihrer genauen Origin und die Aktivierung; ihr Katalog enthält 998 kompatible Einträge einschließlich der fünf Standardwerkzeuge. Weitere kompatible Werkzeuge müssen für jede Website ausdrücklich ausgewählt und gespeichert werden. Die Katalogkennzeichnung zertifiziert nicht jede Eingabe oder jeden Browser. Kameraaufnahme und Texterkennung aus Fotos sind ausgeschlossen.
+**TAE 0.4.2 Build 1 / Toolavio 11.0.0 Build 2:** Free5 bettet die fünf ursprünglichen PDF-Werkzeuge in jede HTTPS-Website ohne Konto oder Domainfreigabe ein. Widget und Verwaltung unterstützen 17 Sprachen. Registrierte Websites behalten die Freigabe ihrer genauen Origin und die Aktivierung; ihr Katalog enthält 998 kompatible Einträge einschließlich der fünf Standardwerkzeuge. Weitere kompatible Werkzeuge müssen für jede Website ausdrücklich ausgewählt und gespeichert werden. Die Katalogkennzeichnung zertifiziert nicht jede Eingabe oder jeden Browser. Kameraaufnahme und Texterkennung aus Fotos sind ausgeschlossen. Die [TAE-Updates-Seite](https://toolavio.com/tae/updates.html?lang=de&return_lang=de) zeigt Komponentenversionen und bestätigten Veröffentlichungsstatus. Die Versionsprüfung im Footer betrifft nur die fünf kostenlosen PDF-Werkzeuge.
 
 Free verwendet `/tae/free/embed.js`; Premium verwendet `/tae/premium/embed.js` mit den bestehenden Berechtigungen der registrierten Website. Der Katalog freigeschalteter Werkzeuge bietet Suche, Kategorien und ersetzende Seiten mit höchstens 12 Werkzeugen. Vorhandene `/tae/embed.js`-Codes bleiben kompatibel; Abrechnung und Autorisierungsprüfungen ändern sich nicht.
 
