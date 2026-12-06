@@ -49,7 +49,7 @@ Free5 on Toolavio’s public page — actual English interface.
 
 ## Current release
 
-**Toolavio 11.0.0 · Build 2.** Published: **2026-12-03T16:32:37.959Z (UTC)**; verified: **2026-12-03T16:32:57.483Z (UTC)**. [Official updates](https://toolavio.com/en/updates.html) · [Previously documented releases](docs/RELEASE_HISTORY.md).
+**Toolavio 11.0.1 · Build 1.** Published: **2026-12-06T09:54:42.012Z (UTC)**; verified: **2026-12-06T09:54:58.016Z (UTC)**. [Official updates](https://toolavio.com/en/updates.html) · [Previously documented releases](docs/RELEASE_HISTORY.md).
 
 The **TAE 0.4.2 · Build 1** integration has a [dedicated Updates page](https://toolavio.com/tae/updates.html?lang=en&return_lang=en) that reports component versions and confirmed publication status.
 
