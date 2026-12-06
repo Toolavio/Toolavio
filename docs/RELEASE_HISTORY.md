@@ -6,7 +6,7 @@ This page preserves the release text previously displayed in the main README, in
 
 [Back to the project](../README.md)
 
-**Current version:** Toolavio 11.0.0 · Build 2, published 2026-12-03T16:32:37.959Z and verified 2026-12-03T16:32:57.483Z (UTC). The sections below preserve earlier releases; the official Updates page remains authoritative.
+**Version at the time of this archived snapshot:** Toolavio 11.0.0 · Build 2, published 2026-12-03T16:32:37.959Z and verified 2026-12-03T16:32:57.483Z (UTC). The sections below preserve earlier releases; the official Updates page remains authoritative.
 
 ## Toolavio 10.5.3 · Build 1
 

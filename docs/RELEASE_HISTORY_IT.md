@@ -6,7 +6,7 @@ Questa pagina conserva i testi delle versioni precedentemente mostrati nel READM
 
 [Torna al progetto](../README.it.md)
 
-**Versione attuale:** Toolavio 11.0.0 · Build 2, pubblicata il 2026-12-03T16:32:37.959Z e verificata il 2026-12-03T16:32:57.483Z (UTC). Le sezioni seguenti conservano le versioni precedenti; la pagina Aggiornamenti ufficiale resta il riferimento.
+**Versione al momento dell’archiviazione:** Toolavio 11.0.0 · Build 2, pubblicata il 2026-12-03T16:32:37.959Z e verificata il 2026-12-03T16:32:57.483Z (UTC). Le sezioni seguenti conservano le versioni precedenti; la pagina Aggiornamenti ufficiale resta il riferimento.
 
 ## Toolavio 10.5.3 · Build 1
 
