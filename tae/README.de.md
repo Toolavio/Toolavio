@@ -1,6 +1,6 @@
 # Toolavio Action Engine — Integration in eine Website
 
-**Toolavio 11.0.1 Build 1 / TAE 0.4.2 Build 1. Veröffentlicht: 2026-12-06T09:54:42.012Z (UTC); verifiziert: 2026-12-06T09:54:58.016Z (UTC).** Siehe [Toolavio-Updates](https://toolavio.com/de/updates.html) und [TAE-Updates](https://toolavio.com/tae/updates.html?lang=de&return_lang=de).
+**Toolavio 11.0.1 Build 2 / TAE 0.4.2 Build 1. Veröffentlicht: 2026-12-06T16:29:26.811Z (UTC); verifiziert: 2026-12-06T16:29:44.500Z (UTC).** Siehe [Toolavio-Updates](https://toolavio.com/de/updates.html) und [TAE-Updates](https://toolavio.com/tae/updates.html?lang=de&return_lang=de).
 
 Free und Premium haben getrennte Einbettungscodes. Free behält die fünf PDF-Werkzeuge; Premium zeigt nur die für die registrierte Website freigeschalteten Werkzeuge mit Suche, verfügbaren Kategorien und höchstens 12 Ergebnissen pro Seite. Vorhandene Codes funktionieren weiterhin.
 
